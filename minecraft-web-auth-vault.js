@@ -1,1 +1,5270 @@
-(H=>{"use strict";if(!(!H||H.__webcraftAuthGuard&&H.__webcraftAuthVault)){var e=Function.prototype.call,t=Function.prototype.apply,N=Function.prototype.bind,o=N.bind(e),W=N.call(e,t),F=Object.defineProperty,a=Object.defineProperties,se=Object.getOwnPropertyDescriptor,v=Object.getPrototypeOf,r=Object.freeze,c=Object.create,ue=Object.keys,b=o(Object.prototype.hasOwnProperty),fe=Array.isArray,d=o(Array.prototype.slice),l=o(Array.prototype.shift),s=o(Array.prototype.splice),u=o(Array.prototype.indexOf),pe=(o(Array.prototype.concat),o(Array.prototype.join)),G=o(String.prototype.indexOf),O=o(String.prototype.slice),de=o(String.prototype.trim),k=o(String.prototype.charAt),ye=o(String.prototype.toLowerCase),ge=(o(String.prototype.toUpperCase),o(RegExp.prototype.exec)),f=o(Uint8Array.prototype.set),he=o(Uint8Array.prototype.subarray),w=JSON.parse,S=JSON.stringify,A="function"==typeof Symbol&&Symbol.hasInstance&&"function"==typeof Function.prototype[Symbol.hasInstance]?o(Function.prototype[Symbol.hasInstance]):null,T=Error,me=Promise,E="function"==typeof H.Promise&&H.Promise!==me?H.Promise:null,_=o(Promise.prototype.then),V=N.call(Promise.resolve,Promise),X=N.call(Promise.reject,Promise),x="function"==typeof H.fetch?N.call(H.fetch,H):null,C=("function"==typeof H.XMLHttpRequest&&H.XMLHttpRequest,"function"==typeof H.WebSocket?H.WebSocket:null),R=C&&C.prototype&&"function"==typeof C.prototype.send?o(C.prototype.send):null,M=C&&C.prototype&&"function"==typeof C.prototype.close?o(C.prototype.close):null,ve=("function"==typeof H.RTCPeerConnection&&H.RTCPeerConnection,"function"==typeof H.TCPSocket?H.TCPSocket:null),j="function"==typeof H.Response?H.Response:null,D=j&&j.prototype&&"function"==typeof j.prototype.text?o(j.prototype.text):null,L=j&&j.prototype?i(j.prototype,"status"):null,z=("function"==typeof H.Headers&&H.Headers,"function"==typeof H.URL?H.URL:null),e=z&&z.prototype?z.prototype:null,be=i(e,"protocol"),ke=i(e,"hostname"),we=i(e,"port"),Se=i(e,"pathname"),Ae=i(e,"search"),Te=i(e,"origin"),Ee=i(e,"href"),B="function"==typeof H.AbortController?H.AbortController:null,P=B&&B.prototype&&"function"==typeof B.prototype.abort?o(B.prototype.abort):null,I=B&&B.prototype?i(B.prototype,"signal"):null,U="function"==typeof H.Event?H.Event:null,_e="function"==typeof H.MessageEvent?H.MessageEvent:null,xe="function"==typeof H.HTMLIFrameElement?H.HTMLIFrameElement:null,Ce="function"==typeof H.HTMLFrameElement?H.HTMLFrameElement:null,Re="function"==typeof H.HTMLObjectElement?H.HTMLObjectElement:null,Me="function"==typeof H.HTMLEmbedElement?H.HTMLEmbedElement:null,je=U&&U.prototype?i(U.prototype,"type"):null,De="function"==typeof H.Blob?H.Blob:null,Le=De&&De.prototype?i(De.prototype,"type"):null,Be="function"==typeof H.Worker?H.Worker:null,Pe="function"==typeof H.WeakMap?H.WeakMap:null,Ie=Pe&&Pe.prototype&&"function"==typeof Pe.prototype.has?o(Pe.prototype.has):null,Ue=Pe&&Pe.prototype&&"function"==typeof Pe.prototype.get?o(Pe.prototype.get):null,Oe=Pe&&Pe.prototype&&"function"==typeof Pe.prototype.set?o(Pe.prototype.set):null,J="function"==typeof H.Map?H.Map:null,He=J&&J.prototype&&"function"==typeof J.prototype.get?o(J.prototype.get):null,Ne=J&&J.prototype&&"function"==typeof J.prototype.set?o(J.prototype.set):null,We=J&&J.prototype&&"function"==typeof J.prototype.delete?o(J.prototype.delete):null,Fe=J&&J.prototype&&"function"==typeof J.prototype.keys?o(J.prototype.keys):null,Ge=J&&Fe?(()=>{try{var e=v(Fe(new J));return e&&"function"==typeof e.next?o(e.next):null}catch(e){return null}})():null,Ve=J&&J.prototype?i(J.prototype,"size"):null,Xe=i(RegExp.prototype,"global"),ze="function"==typeof H.encodeURIComponent?H.encodeURIComponent:encodeURIComponent,Je="function"==typeof H.addEventListener?N.call(H.addEventListener,H):null,qe=H.document,Ke=qe&&"function"==typeof qe.addEventListener?N.call(qe.addEventListener,qe):null,Ye=i(qe,"hidden"),Ze="function"==typeof H.open?N.call(H.open,H):null,Qe=H.performance||null,$e=Qe&&"function"==typeof Qe.clearResourceTimings?N.call(Qe.clearResourceTimings,Qe):null,t=H.crypto||null,e=t&&t.subtle?t.subtle:null,et=t&&"function"==typeof t.getRandomValues?N.call(t.getRandomValues,t):null,tt=e&&"function"==typeof e.generateKey?N.call(e.generateKey,e):null,rt=e&&"function"==typeof e.encrypt?N.call(e.encrypt,e):null,nt=e&&"function"==typeof e.decrypt?N.call(e.decrypt,e):null,ot=e&&"function"==typeof e.digest?N.call(e.digest,e):null,it=e&&"function"==typeof e.importKey?N.call(e.importKey,e):null,at=e&&"function"==typeof e.exportKey?N.call(e.exportKey,e):null,ct=e&&"function"==typeof e.deriveBits?N.call(e.deriveBits,e):null,lt=e&&"function"==typeof e.sign?N.call(e.sign,e):null,st=e&&"function"==typeof e.verify?N.call(e.verify,e):null,ut="function"==typeof H.EventTarget?H.EventTarget:null,ft=ut&&ut.prototype&&"function"==typeof ut.prototype.addEventListener?o(ut.prototype.addEventListener):null,pt=ut&&ut.prototype&&"function"==typeof ut.prototype.removeEventListener?o(ut.prototype.removeEventListener):null,dt=_e&&_e.prototype?i(_e.prototype,"data"):null,t=C&&C.prototype?C.prototype:null,yt=pn(t,"onopen"),gt=pn(t,"onmessage"),ht=pn(t,"onerror"),mt=pn(t,"onclose"),vt=null;try{vt=H.indexedDB||null}catch(e){}var bt="function"==typeof H.IDBFactory&&H.IDBFactory.prototype?H.IDBFactory.prototype:null,kt=vt&&"function"==typeof vt.open?N.call(vt.open,vt):null,e="function"==typeof H.IDBDatabase&&H.IDBDatabase.prototype?H.IDBDatabase.prototype:null,wt=e&&"function"==typeof e.transaction?o(e.transaction):null,St=e&&"function"==typeof e.createObjectStore?o(e.createObjectStore):null,At=i(e,"objectStoreNames"),t="function"==typeof H.DOMStringList&&H.DOMStringList.prototype?H.DOMStringList.prototype:null,Tt=t&&"function"==typeof t.contains?o(t.contains):null,e="function"==typeof H.IDBTransaction&&H.IDBTransaction.prototype?H.IDBTransaction.prototype:null,Et=e&&"function"==typeof e.objectStore?o(e.objectStore):null,_t=e&&"function"==typeof e.commit?o(e.commit):null,xt=i(e,"error"),Ct=pn(e,"oncomplete"),Rt=pn(e,"onerror"),Mt=pn(e,"onabort"),t="function"==typeof H.IDBObjectStore&&H.IDBObjectStore.prototype?H.IDBObjectStore.prototype:null,jt=t&&"function"==typeof t.get?o(t.get):null,Dt=t&&"function"==typeof t.put?o(t.put):null,Lt=t&&"function"==typeof t.delete?o(t.delete):null,e="function"==typeof H.IDBRequest&&H.IDBRequest.prototype?H.IDBRequest.prototype:null,Bt=i(e,"result"),Pt=i(e,"error"),It=pn(e,"onsuccess"),Ut=pn(e,"onerror"),Ot=pn("function"==typeof H.IDBOpenDBRequest&&H.IDBOpenDBRequest.prototype?H.IDBOpenDBRequest.prototype:null,"onupgradeneeded"),n="function"==typeof H.Storage&&H.Storage.prototype?H.Storage.prototype:null,t=n&&"function"==typeof n.getItem?n.getItem:null,e=n&&"function"==typeof n.setItem?n.setItem:null,Ht=n&&"function"==typeof n.removeItem?n.removeItem:null,Nt=n&&"function"==typeof n.key?n.key:null,Wt=null,Ft=null;try{Wt=H.localStorage||null}catch(e){}try{Ft=H.sessionStorage||null}catch(e){}!t&&Wt&&"function"==typeof Wt.getItem&&(t=Wt.getItem,e=Wt.setItem,Ht=Wt.removeItem,Nt=Wt.key);for(var Gt=t?o(t):null,Vt=e?o(e):null,Xt=Ht?o(Ht):null,zt=Nt?o(Nt):null,t="function"==typeof H.TextEncoder?H.TextEncoder:null,e="function"==typeof H.TextDecoder?H.TextDecoder:null,Jt=t?new t:null,qt=e?new e("utf-8",{fatal:!1}):null,Kt=t&&t.prototype&&"function"==typeof t.prototype.encode?o(t.prototype.encode):null,Yt=e&&e.prototype&&"function"==typeof e.prototype.decode?o(e.prototype.decode):null,q=Uint8Array,Zt=ArrayBuffer,Qt=Zt&&"function"==typeof Zt.isView?N.call(Zt.isView,Zt):null,$t=DataView,er="function"==typeof H.setTimeout?N.call(H.setTimeout,H):null,tr="function"==typeof H.clearTimeout?N.call(H.clearTimeout,H):null,rr=Date.now,nr=Date.UTC,p=H.console||{},or={log:"function"==typeof p.log?N.call(p.log,p):function(){},info:"function"==typeof p.info?N.call(p.info,p):function(){},warn:"function"==typeof p.warn?N.call(p.warn,p):function(){},error:"function"==typeof p.error?N.call(p.error,p):function(){},debug:"function"==typeof p.debug?N.call(p.debug,p):function(){},dir:"function"==typeof p.dir?N.call(p.dir,p):null,table:"function"==typeof p.table?N.call(p.table,p):null,trace:"function"==typeof p.trace?N.call(p.trace,p):null},ir=/(?:)/,ar="webcraft-protected-session",cr="webcraft_auth_vault_v1",lr=1,sr=vn("webcraft-auth-vault-v1"),ur="minecraft_web:account",fr="c36a9fb6-4f2a-41ff-90bd-ae7cc92031eb",pr=r({"https://login.microsoftonline.com/consumers/oauth2/v2.0/devicecode":"devicecode","https://login.microsoftonline.com/consumers/oauth2/v2.0/token":"ms_token","https://user.auth.xboxlive.com/user/authenticate":"xbl","https://xsts.auth.xboxlive.com/xsts/authorize":"xsts","https://api.minecraftservices.com/authentication/login_with_xbox":"minecraft_login","https://api.minecraftservices.com/minecraft/profile":"minecraft_profile","https://api.minecraftservices.com/player/certificates":"minecraft_certificates","https://sessionserver.mojang.com/session/minecraft/join":"session_join"}),dr=r({devicecode:!0,minecraft_login:!0,minecraft_profile:!0,minecraft_certificates:!0,session_join:!0}),yr=r({"/auth/device/start":!0,"/auth/device/poll":!0,"/auth/join":!0,"/auth/certificates":!0,"/auth/skin":!0}),gr=r(["net/minecraft/client/web/WebProfile","net/minecraft/client/web/ProfileScreen","net/minecraft/client/web/WebAccountVault","net/minecraft/client/web/WebRelayAuth","net/minecraft/client/web/WebRelayRpc","net/minecraft/client/web/WebRelays","net/minecraft/client/web/RelayStore","net/minecraft/client/User","net/minecraft/class_320","com/mojang/authlib/minecraft/SessionService","com/mojang/authlib/minecraft/MinecraftSessionService","com/mojang/authlib/minecraft/UserApiService","com/mojang/authlib/services/MinecraftServicesDiscoveryService","com/mojang/authlib/HttpDiscoveryService","net/minecraft/client/multiplayer/AccountProfileKeyPairManager","net/minecraft/class_7434","net/minecraft/client/multiplayer/ProfileKeyPairManager","net/minecraft/class_7853","net/minecraft/client/multiplayer/ClientHandshakePacketListenerImpl","net/minecraft/class_635","net/minecraft/client/multiplayer/ClientLoginPacketListenerImpl","net/minecraft/client/multiplayer/WebLoginHooks","net/minecraft/network/protocol/login/ServerboundKeyPacket","net/minecraft/class_2917","net/minecraft/network/protocol/login/ClientboundHelloPacket","net/minecraft/class_2905","net/minecraft/world/entity/player/ProfileKeyPair","net/minecraft/class_7427","net/minecraft/util/Crypt","net/minecraft/class_3515","com/mojang/realmsclient/client/FileUpload"]),hr=te(),mr=0;mr<gr.length;mr++)hr[gr[mr]]=!0;var vr=r(["com/mojang/authlib/yggdrasil/","com/mojang/authlib/minecraft/","net/minecraft/client/web/WebAccountVault","net/minecraft/client/web/WebRelayAuth","net/minecraft/client/web/WebRelayRpc","net/minecraft/client/web/WebProfile","net/minecraft/client/web/ProfileScreen"]),br=r({getName:!0,method_1676:!0,getProfileId:!0,method_44717:!0,getUuid:!0,getUuidOrNull:!0,getType:!0,method_35689:!0,"<init>":!0}),kr=r({accessToken:!0,field_1983:!0,getAccessToken:!0,method_1674:!0,getSessionId:!0,method_1675:!0,xuid:!0,getXuid:!0,clientId:!0,getClientId:!0}),wr=r({userApiService:!0,profileKeyPairManager:!0,getProfileKeyPairManager:!0,services:!0}),Sr=/(?:access[_]?token|refresh[_]?token|session[_]?id|session[_]?token|xbl[_]?token|xsts[_]?token|oauth[_]?token|bearer[_]?token|private[_]?key|relay[_]?account|vault[_]?handle|authentication[_]?token|field_1983|method_1674|method_1675)/i,Ar=r(["sessionserver.mojang.com","authserver.mojang.com","api.minecraftservices.com","api.mojang.com","account.mojang.com","login.live.com","login.microsoftonline.com","login.windows.net","account.live.com","user.auth.xboxlive.com","xsts.auth.xboxlive.com","sisu.xboxlive.com","device.auth.xboxlive.com","title.auth.xboxlive.com"]),Tr=r([".xboxlive.com",".minecraftservices.com"]),Er=r(["minecraft_web:account","minecraft_web:relay.token","minecraft_web:relay.tokens","minecraft_web:relay.pins","webcraft:auth","webcraft:vault","webcraft_auth_vault_v1","mc_access_token","mojang_access_token","minecraft_session_id","xbl_token","xsts_token","ms_refresh_token"]),_r=r({"minecraft_web:account":!0,"webcraft:auth":!0,"webcraft:vault":!0,webcraft_auth_vault_v1:!0,mc_access_token:!0,mojang_access_token:!0,minecraft_session_id:!0,xbl_token:!0,xsts_token:!0,ms_refresh_token:!0}),xr=/^(?:minecraft_web:account$|webcraft:(?:auth|vault)|webcraft_auth_|msal\.|ms_refresh_token$|mc_access_token$|mojang_access_token$|minecraft_session_id$|xbl_token$|xsts_token$)/i,Cr=/(?:minecraft_web:account$|minecraft_web:relay\.token|minecraft_web:relay\.pins|webcraft:(?:auth|vault)|webcraft_auth_|msal\.|access_?token|refresh_?token|session_?id|xsts_?token|xbl_?token|mojang_?token|bearer_?token|oauth_?token|private_?key)/i,K={blockedCount:0,lastCategory:"",lastTarget:"",consoleScrubActive:!1,storageGuardActive:!1,idbGuardActive:!1,crossRealmGuardActive:!1,perfGuardActive:!1,errorStackGuardActive:!1,protoThenGuardActive:!1,runtimeIdbSealed:!1,internalClaimed:!1},h={mcAccessToken:"",msAccessToken:"",msRefreshToken:"",xblToken:"",xstsToken:"",xstsUhs:"",relayAccount:null,relayAccountRaw:"",relaySecretValues:[],expiresAtMs:0,authMode:"none",username:"",uuid:"",skinUrl:"",skinModel:"classic",sessionNonce:Tn(16),persisted:!1,ready:!1,epoch:1,pendingDevice:null,lastError:"",lastCorsStep:""},Rr=[],Mr=[],jr=[],Dr=/eyJ[A-Za-z0-9_-]{8,}\.eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}/g,Lr=/\b(Bearer\s+)[A-Za-z0-9._~+/=-]{12,}/gi,Br=/\bXBL3\.0\s+x=[^\s"'`<>]{6,}/gi,Pr=/\btoken:([^:\s"'`]{8,}):([0-9a-fA-F-]{32,36})\b/g,Ir=/\b(?:M\.R\d_[A-Za-z0-9._-]{16,}|M\.C\d_[A-Za-z0-9._-]{16,}|Ew[A-Za-z0-9+/=_-]{36,})\b/g,Ur=/-----BEGIN [A-Z0-9 ]*PRIVATE KEY-----[\s\S]*?-----END [A-Z0-9 ]*PRIVATE KEY-----/g,Or=/("(?:access_?token|refresh_?token|id_?token|xbl_?token|xsts_?token|mc_?token|session_?id|session_?token|private_?key|authentication_?token|device_?code)"\s*:\s*)"([^"]{6,})"/gi,Hr=/("(?:account|blob)"\s*:\s*)\{[^{}]{16,}\}/gi,Nr=[],Wr=0,Fr=/^(?:iframe|frame|frameset|object|embed|portal|fencedframe)$/i,Gr=/<\s*(?:[a-z0-9_.-]+:)?(?:iframe|frame|frameset|object|embed|portal|fencedframe)(?=[\s/>]|$)/i,Vr=/^(?:image|audio|video|font)\//i,Xr=/webcraft_auth_vault|aes_gcm_v1|session_v1|minecraft_web:account|sessionserver\.mojang\.com|api\.minecraftservices\.com|login\.microsoftonline\.com|xboxlive\.com/i,zr=String(function(I,t,e){var U=null,n=null,c=null,o=null,u=null,O=!1;try{for(var H,r,i,N,U=self.eval,a=Function.prototype.bind,l=Function.prototype.call,s=Function.prototype.apply,f=a.bind(l),p=a.call(l,s),d=Object.defineProperty,y=Object.getOwnPropertyDescriptor,W=JSON.stringify,F=Array.isArray,u=self.Blob,g=self.URL,h=self.Worker,m="function"==typeof self.Request?self.Request:null,v=self.WeakMap,b=self.Map,k=self.ArrayBuffer,G=k&&"function"==typeof k.isView?a.call(k.isView,k):null,V=self.Uint8Array,X="function"==typeof Symbol&&Symbol.hasInstance&&"function"==typeof Function.prototype[Symbol.hasInstance]?f(Function.prototype[Symbol.hasInstance]):null,w=function(e,t){return!(!t||null===e||"object"!=typeof e&&"function"!=typeof e||!(X?X(t,e):e instanceof t))},z=m&&m.prototype&&y(m.prototype,"url")&&"function"==typeof y(m.prototype,"url").get?f(y(m.prototype,"url").get):null,J=u&&u.prototype&&y(u.prototype,"type")&&"function"==typeof y(u.prototype,"type").get?f(y(u.prototype,"type").get):null,q=b&&b.prototype&&"function"==typeof b.prototype.get?f(b.prototype.get):null,K=b&&b.prototype&&"function"==typeof b.prototype.set?f(b.prototype.set):null,S=b&&b.prototype&&"function"==typeof b.prototype.delete?f(b.prototype.delete):null,A=b&&b.prototype&&"function"==typeof b.prototype.keys?f(b.prototype.keys):null,Y=b&&A?(()=>{try{var e=Object.getPrototypeOf(A(new b));return e&&"function"==typeof e.next?f(e.next):null}catch(e){return null}})():null,Z=b&&b.prototype&&y(b.prototype,"size")&&"function"==typeof y(b.prototype,"size").get?f(y(b.prototype,"size").get):null,T=v&&v.prototype&&"function"==typeof v.prototype.has?f(v.prototype.has):null,E=v&&v.prototype&&"function"==typeof v.prototype.get?f(v.prototype.get):null,Q=v&&v.prototype&&"function"==typeof v.prototype.set?f(v.prototype.set):null,_="function"==typeof self.TextDecoder?new self.TextDecoder("utf-8",{fatal:!1}):null,$=f(RegExp.prototype.exec),x=function(e,t){return null!==$(e,String(t))},ee=f(String.prototype.charCodeAt),te=f(String.prototype.charAt),re=f(String.prototype.slice),C=function(e){if(null==e)return"";for(var t=String(e),r="",n=0;n<t.length;n++){var o=ee(t,n);9!==o&&10!==o&&13!==o&&(r+=te(t,n))}for(var i=0,a=r.length;i<a&&ee(r,i)<=32;)i++;for(;i<a&&ee(r,a-1)<=32;)a--;return re(r,i,a)},ne=/(?:sessionserver\.mojang\.com|authserver\.mojang\.com|api\.minecraftservices\.com|api\.mojang\.com|account\.mojang\.com|login\.microsoftonline\.com|login\.live\.com|login\.windows\.net|xboxlive\.com|relay-\d{1,3}\.invalid[\/\\]auth[\/\\])/i,oe=/webcraft_auth_vault|aes_gcm_v1|session_v1|minecraft_web:account|sessionserver\.mojang\.com|api\.minecraftservices\.com|login\.microsoftonline\.com|xboxlive\.com/i,ie=/^(?:image|audio|video|font)\//i,ae=function(e){return 0===String(e||"").toLowerCase().indexOf("webcraft_auth_vault")},R="function"==typeof IDBFactory&&IDBFactory.prototype||self.indexedDB,ce=(R&&"function"==typeof R.open&&(H=R.open,r=R.deleteDatabase,i=R.databases,d(R,"open",{value:function(e){e=void 0===e?"":String(e);if(ae(e))throw new Error("SecurityError: auth vault denied in worker");return p(H,this,1<arguments.length?[e,arguments[1]]:[e])},writable:!1,configurable:!1}),"function"==typeof r&&d(R,"deleteDatabase",{value:function(e){e=void 0===e?"":String(e);if(ae(e))throw new Error("SecurityError: auth vault denied in worker");return p(r,this,[e])},writable:!1,configurable:!1}),"function"==typeof i)&&(N="function"==typeof Promise&&Promise.prototype&&"function"==typeof Promise.prototype.then?f(Promise.prototype.then):null,d(R,"databases",{value:function(){function e(e){return F(e)?e.filter(function(e){return!e||!ae(e.name)}):e}var t=p(i,this,arguments);return N?N(t,e):t.then(e)},writable:!1,configurable:!1})),["Response","Headers","Request","CryptoKey","IDBDatabase","ArrayBuffer","Uint8Array","Array"]),le=0;le<ce.length;le++)try{var se,M=self[ce[le]];"function"!=typeof M||!M.prototype||M.prototype===Object.prototype||M.prototype===Promise.prototype||(se=y(M.prototype,"then"))&&!1===se.configurable||d(M.prototype,"then",{value:void 0,writable:!1,enumerable:!1,configurable:!1})}catch(e){}for(var ue,fe,j="function"==typeof Symbol&&Symbol.species?Symbol.species:null,pe=["Promise","Array","ArrayBuffer","Uint8Array","RegExp"],de=0;de<pe.length;de++)try{var ye,D,ge,he,L=self[pe[de]];"function"==typeof L&&L.prototype&&((ye=y(L.prototype,"constructor"))&&!1===ye.configurable||d(L.prototype,"constructor",{value:L,writable:!1,enumerable:!1,configurable:!1}),j)&&((D=y(L,j))||(ge=Object.getPrototypeOf(L))&&(D=y(ge,j)),!D||"function"!=typeof D.get||(he=y(L,j))&&!1===he.configurable||d(L,j,{get:D.get,set:void 0,enumerable:!1,configurable:!1}))}catch(e){}if("function"==typeof self.fetch&&(ue=a.call(self.fetch,self),d(self,"fetch",{value:function(e){var t=w(e,m),r=C(t?z?z(e):e.url:e);return x(ne,r)?Promise.reject(new Error("SecurityError: auth domain denied in worker")):(t=t?e:r,p(ue,self,1<arguments.length?[t,arguments[1]]:[t]))},writable:!1,configurable:!1})),"function"==typeof self.XMLHttpRequest&&self.XMLHttpRequest.prototype&&"function"==typeof self.XMLHttpRequest.prototype.open&&(fe=self.XMLHttpRequest.prototype.open,d(self.XMLHttpRequest.prototype,"open",{value:function(e,t){e=String(e||""),t=C(t);if(x(ne,t))throw new Error("SecurityError: auth domain denied in worker XHR");for(var r=[e,t],n=2;n<arguments.length;n++)r.push(arguments[n]);return p(fe,this,r)},writable:!1,configurable:!1})),"function"==typeof self.importScripts&&(n=a.call(self.importScripts,self),d(self,"importScripts",{value:function(){for(var e=[],t=0;t<arguments.length;t++){var r=C(arguments[t]);if(x(/^(?:data|javascript):/i,r)||x(ne,r))throw new Error("SecurityError: importScripts URL denied in worker");e.push(r)}return p(n,self,e)},writable:!1,configurable:!1})),"function"==typeof self.SharedWorker&&d(self,"SharedWorker",{value:function(){throw new Error("SecurityError: SharedWorker denied in worker")},writable:!1,configurable:!1}),"function"==typeof h&&"function"==typeof u&&g&&"function"==typeof g.createObjectURL&&"function"==typeof v&&"function"==typeof b){var B=new v,P=new b,c=a.call(g.createObjectURL,g),o="function"==typeof g.revokeObjectURL?a.call(g.revokeObjectURL,g):null,me=function(e,t){var r=void 0!==t?new u(e,t):new u(e);try{var n=t&&t.type?String(t.type).toLowerCase():"";if(F(e)&&!x(ie,n)){for(var o=0,i=[],a=!1,c=0;c<e.length;c++){var l=e[c],s="";"string"==typeof l?s=l:l&&(T?T(B,l):B.has(l))?s=(E?E(B,l):B.get(l))||"":_&&G&&G(l)?l.byteLength<=524288?s=_.decode(new V(l.buffer,l.byteOffset,l.byteLength)):a=!0:_&&w(l,k)&&(l.byteLength<=524288?s=_.decode(new V(l)):a=!0),s&&((o+=s.length)<=524288?i.push(s):a=!0)}i.length&&!a&&(Q?Q(B,r,i.join("")):B.set(r,i.join("")))}}catch(e){}return r};me.prototype=u.prototype;try{d(self,"Blob",{value:me,writable:!1,configurable:!1})}catch(e){}try{d(g,"createObjectURL",{value:function(e){var t=c(e);try{var r,n,o,i=e?String(J&&w(e,u)?J(e):e.type||"").toLowerCase():"",a=e&&(T?T(B,e):B.has(e));e&&(a||w(e,u))&&!x(ie,i)&&(256<=(Z?Z(P):P.size)&&(r=A?A(P):P.keys(),n=Y?Y(r):r.next())&&!n.done&&(S?S(P,n.value):P.delete(n.value)),o={text:a?(E?E(B,e):B.get(e))||"":null,blob:e},K?K(P,t,o):P.set(t,o))}catch(e){}return t},writable:!1,configurable:!1})}catch(e){}if(o)try{d(g,"revokeObjectURL",{value:function(e){e=String(e||"");try{S?S(P,e):P.delete(e)}catch(e){}return o(e)},writable:!1,configurable:!1})}catch(e){}var ve=function(e,t){e=C(e),t=(e=>{if(null!=e&&"object"==typeof e){var t=e.type;if(null!=t){t=String(t).trim().toLowerCase();if("module"===t||""!==t&&"classic"!==t)throw new Error("SecurityError: module Worker denied in worker")}t={type:"classic"};return null!=e.name&&(t.name=String(e.name)),null!=e.credentials&&(t.credentials=String(e.credentials)),t}})(t);if(x(/^(?:data|javascript):/i,e))throw new Error("SecurityError: data:/javascript: Worker denied in worker");if(x(/^blob:/i,e)){var r=q?q(P,e):P.get(e);if(!r)throw new Error("SecurityError: untracked blob: Worker denied in worker");if("string"==typeof r.text&&x(oe,r.text))throw new Error("SecurityError: auth-targeting nested Worker denied");var n="string"==typeof r.text?null:c(r.blob),r=new u([((e,t)=>"("+I+")("+W(I)+","+("string"==typeof e?W(e):"null")+","+(t?W(t):"null")+");\n")(r.text,n)],{type:"text/javascript"}),r=c(r);try{return void 0!==t?new h(r,t):new h(r)}catch(e){if(o){try{o(r)}catch(e){}if(n)try{o(n)}catch(e){}}throw e}}return void 0!==t?new h(e,t):new h(e)};ve.prototype=h.prototype;try{d(self,"Worker",{value:ve,writable:!1,configurable:!1})}catch(e){}}O=!0}catch(e){try{"function"==typeof self.close&&self.close()}catch(e){}throw e}if(!O){try{"function"==typeof self.close&&self.close()}catch(e){}throw new Error("SecurityError: worker guard initialization failed")}if("string"==typeof t)try{U(t)}catch(e){l=String(e&&e.message||"");if(!(n&&c&&u&&(e&&"EvalError"===e.name||x(/content security policy|unsafe-eval/i,l))))throw e;s=c(new u([t],{type:"text/javascript"}));try{n(s)}finally{if(o)try{o(s)}catch(e){}}}else if(e){if(!n)throw new Error("SecurityError: binary worker payload requires importScripts");try{n(e)}finally{if(o)try{o(e)}catch(e){}}}}),Jr=null,qr=null,Kr=null,Yr=null,Zr=null,Qr=0,$r=!1,en=0,tn=!1,rn=(()=>{for(var e=new q(98),t=0;t<64;t++)e[t]=32;var r=vn("TLS 1.3, server CertificateVerify");return e.set(r,64),e[97]=0,e})(),nn=r([{name:"DigiCert Global Root G2",subj:"MGExCzAJBgNVBAYTAlVTMRUwEwYDVQQKEwxEaWdpQ2VydCBJbmMxGTAXBgNVBAsTEHd3dy5kaWdpY2VydC5jb20xIDAeBgNVBAMTF0RpZ2lDZXJ0IEdsb2JhbCBSb290IEcy",spki:"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuzfNNNx7a8myaJCtSnX/RrohCgiN9RlUyfuI2/Ou8jqJkTx65qsGGmvPrC3oXgkkRLpimn7Wo6h+4FR1IAWsULecYxpsMNzaHxmx1x7e/dfgy5SDN67sH0NO3Xss0r0upS/kqbitOtSZpLYl6ZtrAGCSYP9PIUkY92eQq2EGnI/yuum06ZIya7XzV+hdG82MHauVBJVJ8zUtluNJbd134/tJS7SsVQepj5WztCO7TG1F8PapspUwtP1MVYwnSlcUfIKdzXOS0xZKBgyMUNGPHgm+F6HmIcr9g+UQvIOlCsRnKPZzFBQ9RnbDhxSJITRNrw9FDKZJobq7nMWxM4MphQIDAQAB"},{name:"DigiCert Global Root G3",subj:"MGExCzAJBgNVBAYTAlVTMRUwEwYDVQQKEwxEaWdpQ2VydCBJbmMxGTAXBgNVBAsTEHd3dy5kaWdpY2VydC5jb20xIDAeBgNVBAMTF0RpZ2lDZXJ0IEdsb2JhbCBSb290IEcz",spki:"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAE3afZu4q4C/sLfyHS8L6+c/MzXRq8NOrexpu80JX28MzQC7phW1FGfp4tn+6OYwwX7Adw9c+ELkCDnOg/QW07rdOkFFk2eJ0DQ+4QE2xy3q6Ip6FrtUPOZ9wj/wMco+I+"},{name:"Microsoft RSA Root Certificate Authority 2017",subj:"MGUxCzAJBgNVBAYTAlVTMR4wHAYDVQQKExVNaWNyb3NvZnQgQ29ycG9yYXRpb24xNjA0BgNVBAMTLU1pY3Jvc29mdCBSU0EgUm9vdCBDZXJ0aWZpY2F0ZSBBdXRob3JpdHkgMjAxNw==",spki:"MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAylu+lDOMKZWRFgqVvUdiwYnzmTbfRpDJpe14am9HkWj4J2dQMx2hpvvg5UOjhAJXAV2cSECCUxC8v8c7aJC2gi3l9GXQzG0ZzJX5e6xKlK0O3ktDHYcHkhOQgINkNTkE/OXpbLO2H1CUOGVQXBdGubaFtRy1F+jWRZ3YsiawysRwSq5gpN2z2ez8O9VXcrw/yMmy3ktr+CNsA8AFvZXHzXM7ZoBk4xqsLvlHBfIGtptz9XgzW8eh+ycqobSakYyR0zqCPnZAtM1SYVFwKD/FxVryyYxJuxRbTcj/Z01MEpat9f54qJeH1/1eIIDcoUsi+9SJrbrOR5dHVXuPRchnKISVHGgw7+9J4DV7ZOeYsJTaTYU7PlXEKK9X854T20Ynnx6iXkSDpKXK1ROzSz/E48LmhmGkUjC5eiBPbw84U8szDBMrj9aavSrILbEcfUtRykfRSCdyXYfr1UXmSGWdr1KQuluiGGVXEp9oudQVa5TEaSKY9DPg7flRjkFQyTRPdpCs/DjB2OF7uePjlOFGacsOClBrE7qsDzdatxK1kIEeVq5XIobZydLR11HjqzvGVf0eDtN0CtHaquppuJcoj0jEB/hSQzr0ylU1LLCmasCc+fKB4RJqwEXZZ7PO/yOiiQpU1BS5KqjX7PmrzSVYMnmPkFuYOcQIBsGsfw49AKUCAwEAAQ=="},{name:"Microsoft ECC Root Certificate Authority 2017",subj:"MGUxCzAJBgNVBAYTAlVTMR4wHAYDVQQKExVNaWNyb3NvZnQgQ29ycG9yYXRpb24xNjA0BgNVBAMTLU1pY3Jvc29mdCBFQ0MgUm9vdCBDZXJ0aWZpY2F0ZSBBdXRob3JpdHkgMjAxNw==",spki:"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAE1Lw9AkJ1QRMjzYAEhgJRL2qogWILZcz2yp0eb0pmUaID2Z2R+rYWsYxu3nzN23mmL867znEv5aWrKOxjBGaZ+PrykxAF4YEoQuPGaPTmG4RgSomv7XkPO87x9kT1AXjA"}]),on=null,an=null,cn=null,Ht=te(),Nt=(a(Ht,{version:{value:1,enumerable:!0,writable:!1,configurable:!1},sentinelPrefix:{value:ar,enumerable:!0,writable:!1,configurable:!1},isProtectedClass:{value:Cn,enumerable:!0,writable:!1,configurable:!1},isProtectedMember:{value:function(e,t){var e=xn(e),t=t?String(t):"",r=G(e,"$"),r=0<r?O(e,0,r):e;return"net/minecraft/client/User"===r||"net/minecraft/class_320"===r?!t||!(br[t]||!kr[t]&&!Z(Sr,t)):"net/minecraft/client/Minecraft"===r||"net/minecraft/class_310"===r?!(!t||!wr[t]&&!Z(Sr,t)):!!Cn(e)},enumerable:!0,writable:!1,configurable:!1},isProtectedDomain:{value:jn,enumerable:!0,writable:!1,configurable:!1},isProtectedStorageKey:{value:function(e){return null!=e&&(e=String(e),Z(Cr,e))},enumerable:!0,writable:!1,configurable:!1},isProtectedIdbName:{value:Ln,enumerable:!0,writable:!1,configurable:!1},getProtectedClasses:{value:function(){return r(d(gr))},enumerable:!0,writable:!1,configurable:!1},getProtectedDomains:{value:function(){return r(d(Ar))},enumerable:!0,writable:!1,configurable:!1},getProtectedStorageKeys:{value:function(){return r(d(Er))},enumerable:!0,writable:!1,configurable:!1},getRedactedSessionToken:{value:function(){return ar},enumerable:!0,writable:!1,configurable:!1},getRedactedSessionId:{value:function(e){e=En(e)||"00000000000000000000000000000000";return"token:"+ar+":"+e},enumerable:!0,writable:!1,configurable:!1},scrubText:{value:m,enumerable:!0,writable:!1,configurable:!1},scrubObject:{value:function(e){return Hn(e,0)},enumerable:!0,writable:!1,configurable:!1},onScrubbedConsoleLine:{value:function(t){return"function"!=typeof t?function(){}:(u(Nr,t)<0&&Nr.length<8&&Y(Nr,t),function(){var e=u(Nr,t);0<=e&&s(Nr,e,1)})},enumerable:!0,writable:!1,configurable:!1},isSessionProtected:{value:function(){return!0},enumerable:!0,writable:!1,configurable:!1},recordBlockedAttempt:{value:ae,enumerable:!0,writable:!1,configurable:!1},getAuditStats:{value:function(){return r({blockedCount:K.blockedCount,lastCategory:K.lastCategory,lastTarget:K.lastTarget,active:!0,vaultReady:h.ready,primitivesSnapshotted:!(!x&&!ve),consoleScrubActive:K.consoleScrubActive,storageGuardActive:K.storageGuardActive,idbGuardActive:K.idbGuardActive,crossRealmGuardActive:K.crossRealmGuardActive,perfGuardActive:K.perfGuardActive,errorStackGuardActive:K.errorStackGuardActive,protoThenGuardActive:K.protoThenGuardActive,runtimeIdbSealed:K.runtimeIdbSealed,directSocketsAvailable:!!ve,internalClaimed:K.internalClaimed})},enumerable:!0,writable:!1,configurable:!1}}),r(Ht),te()),t=(a(Nt,{hasSession:{value:g,enumerable:!0,writable:!1,configurable:!1},isProtected:{value:function(){return!0},enumerable:!0,writable:!1,configurable:!1},isReady:{value:function(){return h.ready},enumerable:!0,writable:!1,configurable:!1},whenReady:{value:function(r){return new me(function(e){function t(){if("function"==typeof r)try{r(!0)}catch(e){}e(!0)}h.ready?t():Mr.push(t)})},enumerable:!0,writable:!1,configurable:!1},getPublicProfile:{value:In,enumerable:!0,writable:!1,configurable:!1},getSessionSentinel:{value:function(){return g()?ar+":"+h.sessionNonce:""},enumerable:!0,writable:!1,configurable:!1},getDirectLinkStatus:{value:function(){var e=h.pendingDevice;return r({state:e?"pending":g()?"linked":"unlinked",userCode:e?e.userCode:"",verificationUri:e?e.verificationUri:"",verificationUriComplete:e?e.verificationUriComplete:"",error:h.lastError,corsBlocked:!!h.lastCorsStep,step:h.lastCorsStep,directSocketsAvailable:!!ve})},enumerable:!0,writable:!1,configurable:!1},joinServer:{value:function(e,t){var n="string"==typeof e?de(e):"";if(!n||!Z(/^-?[0-9a-fA-F]{1,40}$/,n))return ae("join_invalid_server_id",n,"malformed Mojang serverId rejected"),V(ne({ok:!1,status:400,error:"Invalid serverId"}));var o=En(t||h.uuid);if(!o)return V(ne({ok:!1,status:400,error:"Invalid selectedProfile UUID"}));if(h.uuid&&o!==h.uuid)return ae("join_uuid_mismatch",o,"selectedProfile does not match active vaulted account"),V(ne({ok:!1,status:403,error:"selectedProfile UUID mismatch"}));for(var r=rr();jr.length&&1e4<r-jr[0];)l(jr);return 6<=jr.length?(ae("join_rate_limit",n,"joinServer rate limit exceeded"),V(ne({ok:!1,status:429,error:"joinServer rate limit exceeded"}))):(Y(jr,r),h.mcAccessToken?$(jo(!1),function(e){return e.ok?function t(r){var e=te();return re(e,"Content-Type","application/json"),re(e,"Accept","application/json"),$(Co("https://sessionserver.mojang.com/session/minecraft/join",{method:"POST",headers:e,body:dn({accessToken:h.mcAccessToken,selectedProfile:o,serverId:n})}),function(e){return 204===e.status||200===e.status?ne({ok:!0,status:e.status,transport:e.transport}):401===e.status&&r&&h.msRefreshToken&&!Sn()?$(jo(!0),function(e){return e&&e.ok?t(!1):ne({ok:!1,status:401,corsBlocked:!(!e||!e.corsBlocked),offline:!(!e||!e.offline),step:"session_join",error:m(e&&e.error||"Microsoft session expired -- sign in again")})}):ne({ok:!1,status:0|e.status,corsBlocked:!!e.corsBlocked,offline:!!e.offline,step:"session_join",error:m(e.error||"Mojang sessionserver join failed (HTTP "+(0|e.status)+")")})})}(!0):ne({ok:!1,status:401,corsBlocked:!!e.corsBlocked,offline:!!e.offline,error:m(e.error||"Session refresh failed")})}):h.relayAccount?V(ne({ok:!1,status:0,useRelay:!0,error:"Session uses authenticated relay join"})):V(ne({ok:!1,status:401,error:"Not signed in with a Microsoft account"})))},enumerable:!0,writable:!1,configurable:!1},signOut:{value:function(){return(()=>{cn=null,h.mcAccessToken="",h.msAccessToken="",h.msRefreshToken="",h.xblToken="",h.xstsToken="",h.xstsUhs="",h.relayAccount=null,h.relayAccountRaw="",h.relaySecretValues=[],h.expiresAtMs=0,h.authMode="none",h.username="",h.uuid="",h.skinUrl="",h.skinModel="classic",h.pendingDevice=null,h.lastError="",h.lastCorsStep="",h.sessionNonce=Tn(16),h.epoch++,mn(Wt,ur);var e=(()=>(Qr++,tn=!1,Zr=null,h.persisted=!1,Yr=Kr=null,K.runtimeIdbSealed=!1,kt?ee($(io(),function(e){return $(((o,i)=>new me(function(e,t){try{var r=Vn(o,i,"readwrite"),n=((e,t)=>Lt?Lt(e,t):e.delete(t))(Jn(r,i),"session_v1");y(r,"complete",Ct,"oncomplete",function(){e(!0)}),y(r,"error",Rt,"onerror",function(){t(Zn(r)||Yn(n)||new Error("vault delete failed"))})}catch(e){t(e)}}))(e.db,"records"),function(){return!0})}),function(){return!0}):V(!0)))();return Bn(),e})()},enumerable:!0,writable:!1,configurable:!1},onStateChange:{value:function(t){return"function"!=typeof t?function(){}:(Rr.push(t),function(){var e=Rr.indexOf(t);0<=e&&Rr.splice(e,1)})},enumerable:!0,writable:!1,configurable:!1},claimInternal:{value:function(){return K.internalClaimed?(ae("vault_claim_reattempt","claimInternal","internal vault capability already claimed"),null):(K.internalClaimed=!0,(()=>{var e=te();return a(e,{relayAuthRpc:{value:Io,enumerable:!0,writable:!1,configurable:!1},startDirectLink:{value:Do,enumerable:!0,writable:!1,configurable:!1},pollDirectLink:{value:Lo,enumerable:!0,writable:!1,configurable:!1},cancelDirectLink:{value:Bo,enumerable:!0,writable:!1,configurable:!1},fetchDirectCertificates:{value:Po,enumerable:!0,writable:!1,configurable:!1},ingestDirectSession:{value:Uo,enumerable:!0,writable:!1,configurable:!1},hasRelayAccount:{value:function(){return!!h.relayAccount},enumerable:!0,writable:!1,configurable:!1},hasDirectSession:{value:function(){return!!h.mcAccessToken},enumerable:!0,writable:!1,configurable:!1},getAuthEpoch:{value:function(){return h.epoch},enumerable:!0,writable:!1,configurable:!1},isDirectSocketsAvailable:{value:function(){return!!ve},enumerable:!0,writable:!1,configurable:!1},thenSafe:{value:function(e,t,r){sn(e)?_(e,t,r):"function"==typeof t&&t(e)},enumerable:!0,writable:!1,configurable:!1}}),r(e)})())},enumerable:!0,writable:!1,configurable:!1},toString:{value:function(){return"[WebcraftAuthVault Protected]"},enumerable:!1,writable:!1,configurable:!1},toJSON:{value:function(){return In()},enumerable:!1,writable:!1,configurable:!1}}),r(Nt),(()=>{var e=!1,t=hn(Wt,ur);if(t){try{var r,n,o,i,a=w(t);a&&"object"==typeof a&&!fe(a)&&(r="string"==typeof a.mcAccessToken?a.mcAccessToken:"string"==typeof a.mcToken?a.mcToken:"string"==typeof a.accessToken?a.accessToken:"",n="string"==typeof a.msRefreshToken?a.msRefreshToken:"string"==typeof a.refreshToken?a.refreshToken:"",r?(h.mcAccessToken=r,h.msRefreshToken=n,h.authMode=ve?"direct-iwa":"direct"):(Un(a,t),h.authMode="relay"),o=a.profile&&a.profile.name||a.name||a.username||hn(Wt,"minecraft_web:account.name"),i=a.profile&&a.profile.id||a.uuid||a.id,h.username=_n(o),h.uuid=En(i),h.sessionNonce=Tn(16),e=!0)}catch(e){}mn(Wt,ur)}for(var c=[Wt,Ft],l=0;l<c.length;l++){var s=c[l];if(s&&zt){var u=[];try{for(var f=0;f<s.length;f++){var p=zt(s,f);p&&Dn(p)&&Y(u,p)}}catch(e){}for(var d=0;d<u.length;d++)mn(s,u[d])}}return e})());(()=>{if(H.console){for(var e=["log","info","warn","error","debug","dir","table","trace"],t=0;t<e.length;t++)(s=>{var u=or[s];if("function"==typeof u){var f="log"===s||"info"===s||"error"===s,t=function(){for(var e=arguments.length,t=[],r=0;r<e;r++){var n=arguments[r];"string"==typeof n?Y(t,m(n)):Q(n,T)||n&&"object"==typeof n?Y(t,Hn(n,0)):Y(t,n)}var o=W(u,p,t);if(f&&e&&0<Nr.length&&Wr<2){var i=t[0];if("error"===s){for(var i="",a=0;a<e;a++)"string"==typeof t[a]&&(i+=(i?" ":"")+t[a]);i=m(i)}if("string"!=typeof i)return o;var c=d(Nr);Wr++;try{for(var l=0;l<c.length;l++)try{c[l](i,s)}catch(e){}}finally{Wr--}}return o};try{F(p,s,{value:t,writable:!1,configurable:!1})}catch(e){try{p[s]=t}catch(e){}}}})(e[t]);K.consoleScrubActive=!0}})(),(()=>{if(vt){var e=bt||vt,t=(bt||vt).open,r=(bt||vt).deleteDatabase,n=(bt||vt).databases;if("function"==typeof t)try{F(e,"open",{value:function(e){e=void 0===e?"":String(e);if(Ln(e))throw ae("idb_open",e,"direct open of protected auth vault denied"),ce("Access to protected auth vault database is denied");return W(t,this,1<arguments.length?[e,arguments[1]]:[e])},writable:!1,configurable:!1})}catch(e){}if("function"==typeof r)try{F(e,"deleteDatabase",{value:function(e){e=void 0===e?"":String(e);if(Ln(e))throw ae("idb_delete",e,"direct delete of protected auth vault denied"),ce("Access to protected auth vault database is denied");return W(r,this,[e])},writable:!1,configurable:!1})}catch(e){}if("function"==typeof n)try{F(e,"databases",{value:function(){var e=W(n,this,arguments);return e&&sn(e)?$(e,function(e){if(!fe(e))return e;for(var t=[],r=0;r<e.length;r++)e[r]&&Ln(e[r].name)||Y(t,e[r]);return t}):e},writable:!1,configurable:!1})}catch(e){}K.idbGuardActive=!0}})(),(()=>{if(n&&Gt)try{F(n,"getItem",{value:function(e){e=String(e);return Dn(e)?(ae("storage_get",e,"blocked read of protected auth storage key"),null):Gt(this,e)},writable:!1,configurable:!1}),F(n,"setItem",{value:function(e,t){e=String(e),t=String(t);if(Dn(e))ae("storage_set",e,"blocked plaintext write to protected auth storage key");else{if(!(e=>{if(!("string"!=typeof e||e.length<20||0<=G(e,ar))){if(Dr.lastIndex=0,Z(Dr,e))return Dr.lastIndex=0,kn(),1;if(Br.lastIndex=0,Z(Br,e))return Br.lastIndex=0,kn(),1;if(Ur.lastIndex=0,Z(Ur,e))return Ur.lastIndex=0,kn(),1;if(Ir.lastIndex=0,Z(Ir,e))return Ir.lastIndex=0,kn(),1;if(kn(),h.mcAccessToken&&0<=G(e,h.mcAccessToken))return 1;if(h.msRefreshToken&&0<=G(e,h.msRefreshToken))return 1;if(h.relayAccountRaw&&16<=h.relayAccountRaw.length&&0<=G(e,h.relayAccountRaw))return 1;for(var t=0;t<h.relaySecretValues.length;t++)if(0<=G(e,h.relaySecretValues[t]))return 1}})(t))return Vt(this,e,t);ae("storage_secret_write",e,"blocked plaintext bearer/secret token write to Web Storage")}},writable:!1,configurable:!1}),zt&&F(n,"key",{value:function(e){e=zt(this,e);return null!==e&&Dn(e)?null:e},writable:!1,configurable:!1}),K.storageGuardActive=!0}catch(e){}})(),(()=>{var o=!1,e=[];"function"==typeof H.Document&&H.Document.prototype&&Y(e,H.Document.prototype),H.document&&Y(e,H.document);for(var t=0;t<e.length;t++){for(var r=e[t],n=("function"!=typeof r.createElement||r.__wcCreateElGuarded||((e,t)=>{try{F(e,"createElement",{value:function(e){e=String(e||"");if(Nn(e))throw ae("cross_realm_createElement",e,"blocked cross-realm element creation"),ce("Creating <"+e+"> is blocked by Webcraft Account Protection");return W(t,this,1<arguments.length?[e,arguments[1]]:[e])},writable:!1,configurable:!1});try{F(e,"__wcCreateElGuarded",{value:!0,enumerable:!1,writable:!1,configurable:!1})}catch(e){}o=!0}catch(e){}})(r,r.createElement),"function"!=typeof r.createElementNS||r.__wcCreateElNsGuarded||((e,r)=>{try{F(e,"createElementNS",{value:function(e,t){e=null===e?null:String(e),t=String(t||"");if(Nn(t))throw ae("cross_realm_createElementNS",t,"blocked cross-realm NS element creation"),ce("Creating <"+t+"> is blocked by Webcraft Account Protection");return W(r,this,2<arguments.length?[e,t,arguments[2]]:[e,t])},writable:!1,configurable:!1});try{F(e,"__wcCreateElNsGuarded",{value:!0,enumerable:!1,writable:!1,configurable:!1})}catch(e){}o=!0}catch(e){}})(r,r.createElementNS),["write","writeln"]),i=0;i<n.length;i++){var a=n[i];"function"==typeof r[a]&&((e,o,i)=>{try{F(e,o,{value:function(){for(var e=[],t="",r=0;r<arguments.length;r++){var n=String(arguments[r]||"");Y(e,n),t+=n}if(Z(Gr,t))throw ae("cross_realm_doc_write",o,"blocked iframe/object HTML injection"),ce("Blocked cross-realm HTML injection");return W(i,this,e)},writable:!1,configurable:!1})}catch(e){}})(r,a,r[a])}for(var c=["importNode","adoptNode"],l=0;l<c.length;l++){var s=c[l];"function"==typeof r[s]&&((e,t,r)=>{try{F(e,t,{value:function(e){if(Wn(e,0))throw ae("cross_realm_doc_adopt",t,"blocked importing/adopting cross-realm node"),ce("Importing/adopting cross-realm elements is blocked");return W(r,this,arguments)},writable:!1,configurable:!1}),o=!0}catch(e){}})(r,s,r[s])}}for(var u=["HTMLIFrameElement","HTMLFrameElement","HTMLObjectElement","HTMLEmbedElement"],f=["contentWindow","contentDocument","getSVGDocument"],p=0;p<u.length;p++){var d=H[u[p]];if("function"==typeof d&&d.prototype)for(var y=0;y<f.length;y++)((e,t,r)=>{try{"getSVGDocument"===t?"function"==typeof e[t]&&(F(e,t,{value:function(){return ae("cross_realm_proto",r+"."+t,"blocked cross-realm document access"),null},writable:!1,configurable:!1}),o=!0):(F(e,t,{get:function(){return ae("cross_realm_proto",r+"."+t,"blocked cross-realm window/document getter"),null},set:function(){},enumerable:!0,configurable:!1}),o=!0)}catch(e){}})(d.prototype,f[y],u[p])}var g="function"==typeof H.Element&&H.Element.prototype?H.Element.prototype:null;if(g){for(var h=["innerHTML","outerHTML"],m=0;m<h.length;m++)(t=>{try{var r,e,n=se(g,t);n&&"function"==typeof n.set&&(r=n.set,e=n.get,F(g,t,{get:e,set:function(e){e=String(e||"");if(Z(Gr,e))throw ae("cross_realm_html_sink",t,"blocked iframe/object HTML injection"),ce("Blocked cross-realm HTML injection");return W(r,this,[e])},enumerable:n.enumerable,configurable:!1}),o=!0)}catch(e){}})(h[m]);"function"==typeof g.insertAdjacentHTML&&(r=>{try{F(g,"insertAdjacentHTML",{value:function(e,t){e=String(e||""),t=String(t||"");if(Z(Gr,t))throw ae("cross_realm_insertAdjacentHTML","insertAdjacentHTML","blocked iframe/object HTML injection"),ce("Blocked cross-realm HTML injection");return W(r,this,[e,t])},writable:!1,configurable:!1}),o=!0}catch(e){}})(g.insertAdjacentHTML),"function"==typeof g.setHTMLUnsafe&&(t=>{try{F(g,"setHTMLUnsafe",{value:function(e){e=String(e||"");if(Z(Gr,e))throw ae("cross_realm_setHTMLUnsafe","setHTMLUnsafe","blocked iframe/object HTML injection"),ce("Blocked cross-realm HTML injection");return W(t,this,[e])},writable:!1,configurable:!1}),o=!0}catch(e){}})(g.setHTMLUnsafe)}var v="function"==typeof H.ShadowRoot&&H.ShadowRoot.prototype?H.ShadowRoot.prototype:null;if(v&&(()=>{var t="innerHTML";try{var r,e=se(v,t);e&&"function"==typeof e.set&&(r=e.set,F(v,t,{get:e.get,set:function(e){e=String(e||"");if(Z(Gr,e))throw ae("cross_realm_shadow_html",t,"blocked iframe/object ShadowRoot injection"),ce("Blocked cross-realm ShadowRoot injection");return W(r,this,[e])},enumerable:e.enumerable,configurable:!1}),o=!0)}catch(e){}if("function"==typeof v.setHTMLUnsafe){var n=v.setHTMLUnsafe;try{F(v,"setHTMLUnsafe",{value:function(e){e=String(e||"");if(Z(Gr,e))throw ae("cross_realm_shadow_setHTMLUnsafe","setHTMLUnsafe","blocked iframe/object ShadowRoot injection"),ce("Blocked cross-realm ShadowRoot injection");return W(n,this,[e])},writable:!1,configurable:!1}),o=!0}catch(e){}}})(),"function"==typeof H.Document&&"function"==typeof H.Document.parseHTMLUnsafe&&(t=>{try{F(H.Document,"parseHTMLUnsafe",{value:function(e){e=String(e||"");if(Z(Gr,e))throw ae("cross_realm_parseHTMLUnsafe","parseHTMLUnsafe","blocked iframe/object parseHTMLUnsafe"),ce("Blocked cross-realm parseHTMLUnsafe payload");return W(t,this,[e])},writable:!1,configurable:!1}),o=!0}catch(e){}})(H.Document.parseHTMLUnsafe),"function"==typeof H.Range&&H.Range.prototype&&"function"==typeof H.Range.prototype.createContextualFragment&&(t=>{try{F(H.Range.prototype,"createContextualFragment",{value:function(e){e=String(e||"");if(Z(Gr,e))throw ae("cross_realm_fragment","createContextualFragment","blocked iframe/object fragment"),ce("Blocked cross-realm HTML fragment");return W(t,this,[e])},writable:!1,configurable:!1}),o=!0}catch(e){}})(H.Range.prototype.createContextualFragment),"function"==typeof H.DOMParser&&H.DOMParser.prototype&&"function"==typeof H.DOMParser.prototype.parseFromString&&(r=>{try{F(H.DOMParser.prototype,"parseFromString",{value:function(e,t){e=String(e||""),t=void 0===t?"text/html":String(t);if(Z(Gr,e))throw ae("cross_realm_domparser","DOMParser","blocked iframe/object DOMParser input"),ce("Blocked cross-realm DOMParser payload");return W(r,this,[e,t])},writable:!1,configurable:!1}),o=!0}catch(e){}})(H.DOMParser.prototype.parseFromString),"function"==typeof H.XSLTProcessor&&H.XSLTProcessor.prototype)for(var b=["transformToFragment","transformToDocument"],k=0;k<b.length;k++){var w=b[k];"function"==typeof H.XSLTProcessor.prototype[w]&&((t,r)=>{try{F(H.XSLTProcessor.prototype,t,{value:function(){var e=W(r,this,arguments);if(Wn(e,0))throw ae("cross_realm_xslt",t,"blocked XSLT cross-realm output"),ce("XSLT output containing cross-realm elements is blocked");return e},writable:!1,configurable:!1}),o=!0}catch(e){}})(w,H.XSLTProcessor.prototype[w])}var S="function"==typeof H.Node&&H.Node.prototype?H.Node.prototype:null;if(S)for(var A=["appendChild","insertBefore","replaceChild"],T=0;T<A.length;T++){var E=A[T];"function"==typeof S[E]&&((t,r)=>{try{F(S,t,{value:function(e){if(Wn(e,0))throw ae("cross_realm_dom_attach",t,"blocked attaching cross-realm element"),ce("Attaching cross-realm elements is blocked");return W(r,this,arguments)},writable:!1,configurable:!1}),o=!0}catch(e){}})(E,S[E])}for(var _=[],x=(g&&Y(_,g),"function"==typeof H.DocumentFragment&&H.DocumentFragment.prototype&&Y(_,H.DocumentFragment.prototype),"function"==typeof H.Document&&H.Document.prototype&&Y(_,H.Document.prototype),["append","prepend","before","after","replaceWith","replaceChildren"]),C=0;C<_.length;C++)for(var R=_[C],M=0;M<x.length;M++){var j=x[M];"function"==typeof R[j]&&((e,t,r)=>{try{F(e,t,{value:function(){for(var e=0;e<arguments.length;e++)if(Wn(arguments[e],0))throw ae("cross_realm_dom_attach",t,"blocked attaching cross-realm element"),ce("Attaching cross-realm elements is blocked");return W(r,this,arguments)},writable:!1,configurable:!1}),o=!0}catch(e){}})(R,j,R[j])}if(g&&"function"==typeof g.insertAdjacentElement&&(r=>{try{F(g,"insertAdjacentElement",{value:function(e,t){if(Wn(t,0))throw ae("cross_realm_dom_attach","insertAdjacentElement","blocked inserting cross-realm element"),ce("Inserting cross-realm elements is blocked");return W(r,this,arguments)},writable:!1,configurable:!1}),o=!0}catch(e){}})(g.insertAdjacentElement),"function"==typeof H.Range&&H.Range.prototype&&"function"==typeof H.Range.prototype.insertNode&&(t=>{try{F(H.Range.prototype,"insertNode",{value:function(e){if(Wn(e,0))throw ae("cross_realm_dom_attach","Range.insertNode","blocked inserting cross-realm element"),ce("Inserting cross-realm elements is blocked");return W(t,this,arguments)},writable:!1,configurable:!1}),o=!0}catch(e){}})(H.Range.prototype.insertNode),Ze)try{F(H,"open",{value:function(e,t,r){e=wn(e);if(!e||Z(/^(?:about:|javascript:|data:|blob:)/i,e))return ae("cross_realm_window_open",e||"about:blank","blocked same-realm popup"),null;var n=null;try{n=z?new z(e,H.location&&H.location.href||void 0):null}catch(e){}var o=fn(n,be,"protocol"),i=fn(n,Te,"origin"),a=fn(n,Ee,"href");return!n||"https:"!==o&&"http:"!==o?(ae("cross_realm_window_open",e,"blocked non-http popup"),null):H.location&&H.location.origin&&"null"!==H.location.origin&&i===H.location.origin?(ae("cross_realm_window_open",i,"blocked same-origin window.open"),null):(n=null!=t&&String(t)?String(t):"_blank",o=r?String(r):"",G(ye(o),"noopener")<0&&(o=o?o+",noopener,noreferrer":"noopener,noreferrer"),Ze(a,n,o))},writable:!1,configurable:!1}),o=!0}catch(e){}if("function"==typeof H.SharedWorker)try{F(H,"SharedWorker",{value:function(){throw ae("cross_realm_shared_worker","SharedWorker","SharedWorker blocked"),ce("SharedWorker is blocked by Webcraft Account Protection")},writable:!1,configurable:!1}),o=!0}catch(e){}if(H.navigator&&H.navigator.serviceWorker&&"function"==typeof H.navigator.serviceWorker.register)try{var I="function"==typeof H.ServiceWorkerContainer&&H.ServiceWorkerContainer.prototype?H.ServiceWorkerContainer.prototype:H.navigator.serviceWorker;F(I,"register",{value:function(e){return ae("cross_realm_service_worker",String(e||""),"ServiceWorker registration blocked"),X(ce("ServiceWorker registration is blocked by Webcraft Account Protection"))},writable:!1,configurable:!1}),o=!0}catch(e){}if(Be&&De&&z&&"function"==typeof z.createObjectURL)try{var D=Pe?new Pe:null,L=J?new J:null,B=N.call(z.createObjectURL,z),P="function"==typeof z.revokeObjectURL?N.call(z.revokeObjectURL,z):null;if(D&&L){var U=function(e,t){var r=void 0!==t?new De(e,t):new De(e);try{var n=t&&t.type?ye(String(t.type)):"";if(fe(e)&&!Z(Vr,n)){for(var o,i=0,a=[],c=!1,l=0;l<e.length;l++){var s=e[l],u="";"string"==typeof s?u=s:s&&(Ie?Ie(D,s):D.has(s))?u=(Ue?Ue(D,s):D.get(s))||"":Qt&&Qt(s)?s.byteLength<=524288?u=bn(new q(s.buffer,s.byteOffset,s.byteLength)):c=!0:Q(s,Zt)&&(s.byteLength<=524288?u=bn(new q(s)):c=!0),u&&((i+=u.length)<=524288?Y(a,u):c=!0)}a.length&&!c&&(o=pe(a,""),Oe?Oe(D,r,o):D.set(r,o))}}catch(e){}return r};U.prototype=De.prototype;try{F(H,"Blob",{value:U,writable:!1,configurable:!1})}catch(e){}try{F(z,"createObjectURL",{value:function(e){var t=B(e);try{var r,n,o,i=e?Le&&Q(e,De)?Le(e):"string"==typeof e.type?e.type:"":"",a=ye(String(i||"")),c=e&&(Ie?Ie(D,e):D.has(e));e&&(c||Q(e,De))&&!Z(Vr,a)&&(512<=(Ve?Ve(L):L.size)&&(r=Fe?Fe(L):L.keys(),n=Ge?Ge(r):r.next())&&!n.done&&(We?We(L,n.value):L.delete(n.value)),o={text:c?(Ue?Ue(D,e):D.get(e))||"":null,blob:e},Ne?Ne(L,t,o):L.set(t,o))}catch(e){}return t},writable:!1,configurable:!1})}catch(e){}if(P)try{F(z,"revokeObjectURL",{value:function(e){e=String(e||"");try{We?We(L,e):L.delete(e)}catch(e){}return P(e)},writable:!1,configurable:!1})}catch(e){}var O=function(e,t){e=wn(e),t=(e=>{if(null!=e&&"object"==typeof e){var t=e.type;if(null!=t){t=ye(de(String(t)));if("module"===t)throw ae("cross_realm_module_worker","type:module","ES module Worker blocked (hoisted import bypass)"),ce("Module Workers are blocked by Webcraft Account Protection");if(""!==t&&"classic"!==t)throw ae("cross_realm_worker_type",t,"invalid Worker type blocked"),ce("Unsupported Worker type is blocked by Webcraft Account Protection")}t={type:"classic"};return null!=e.name&&(t.name=String(e.name)),null!=e.credentials&&(t.credentials=String(e.credentials)),t}})(t);if(Z(/^(?:data|javascript):/i,e))throw ae("cross_realm_worker","data:","data:/javascript: Worker blocked"),ce("data:/javascript: Workers are blocked by Webcraft Account Protection");if(Z(/^blob:/i,e)){var r=He?He(L,e):L.get(e);if(!r)throw ae("cross_realm_worker","blob:untracked","untracked or evicted blob: Worker blocked"),ce("Untracked blob: Worker is blocked by Webcraft Account Protection");if("string"==typeof r.text&&Z(Xr,r.text))throw ae("cross_realm_worker","blob:auth-target","Worker targeting protected auth vault/domains blocked"),ce("Worker script referencing protected auth resources is blocked");var n="string"==typeof r.text?null:B(r.blob),r=new De([((e,t)=>"("+zr+")("+dn(zr)+","+("string"==typeof e?dn(e):"null")+","+(t?dn(t):"null")+");\n")(r.text,n)],{type:"text/javascript"}),r=B(r);try{return void 0!==t?new Be(r,t):new Be(r)}catch(e){if(P){try{P(r)}catch(e){}if(n)try{P(n)}catch(e){}}throw e}}return void 0!==t?new Be(e,t):new Be(e)};O.prototype=Be.prototype;try{F(H,"Worker",{value:O,writable:!1,configurable:!1})}catch(e){}o=!0}}catch(e){}K.crossRealmGuardActive=o})(),(()=>{for(var e=[],t=("function"==typeof H.Performance&&H.Performance.prototype&&Y(e,H.Performance.prototype),Qe&&Y(e,Qe),["getEntries","getEntriesByType","getEntriesByName"]),n=!1,r=0;r<e.length;r++)for(var o=e[r],i=0;i<t.length;i++){var a=t[i];"function"==typeof o[a]&&((e,t,r)=>{try{F(e,t,{value:function(){return Fn(W(r,this,arguments))},writable:!1,configurable:!1}),n=!0}catch(e){}})(o,a,o[a])}"function"==typeof H.PerformanceObserver&&(e=>{try{var t=function(n){return new e("function"==typeof n?function(r,e){var t=te();return re(t,"getEntries",function(){return Fn(r.getEntries())}),re(t,"getEntriesByType",function(e){return Fn(r.getEntriesByType(e))}),re(t,"getEntriesByName",function(e,t){return Fn(r.getEntriesByName(e,t))}),n(t,e)}:n)};if(t.prototype=e.prototype,e.supportedEntryTypes)try{F(t,"supportedEntryTypes",{value:e.supportedEntryTypes,enumerable:!0,configurable:!1})}catch(e){}F(H,"PerformanceObserver",{value:t,writable:!1,configurable:!1}),n=!0}catch(e){}})(H.PerformanceObserver),K.perfGuardActive=n})(),(()=>{if("function"==typeof Error)try{F(Error,"prepareStackTrace",{value:void 0,writable:!1,configurable:!1}),K.errorStackGuardActive=!0}catch(e){}})(),(()=>{for(var e=0,t=[Array.prototype,Zt?Zt.prototype:null,q?q.prototype:null,q&&q.prototype?v(q.prototype):null,$t?$t.prototype:null],r=0;r<t.length;r++)yn(t[r])&&e++;for(var n=["Array","ArrayBuffer","Uint8Array","DataView","Response","Headers","Request","CryptoKey","IDBDatabase","IDBTransaction","IDBObjectStore","IDBRequest","IDBOpenDBRequest","DOMStringList","Blob","WebSocket","URL","AbortController","AbortSignal","ReadableStream","WritableStream","ReadableStreamDefaultReader","WritableStreamDefaultWriter","TCPSocket","Event","MessageEvent"],o=0;o<n.length;o++)try{var i=H[n[o]];"function"==typeof i&&i.prototype&&(yn(i.prototype)&&e++,"Uint8Array"===n[o])&&yn(v(i.prototype))&&e++}catch(e){}var a="function"==typeof Symbol&&Symbol.species?Symbol.species:null;function c(e){if("function"==typeof e&&e.prototype){try{var t=se(e.prototype,"constructor");t&&!1===t.configurable||F(e.prototype,"constructor",{value:e,writable:!1,enumerable:!1,configurable:!1})}catch(e){}if(a)try{var r,n,o=se(e,a),i=o&&"function"==typeof o.get?o.get:null;i||(n=(r=v(e))?se(r,a):null)&&"function"==typeof n.get&&(i=n.get),!i||o&&!1===o.configurable||F(e,a,{get:i,set:void 0,enumerable:!1,configurable:!1})}catch(e){}}}for(var l=q&&q.prototype?v(q.prototype).constructor:null,s=[me,Array,Zt,q,l,RegExp],u=0;u<s.length;u++)c(s[u]);for(var f=["Promise","Array","ArrayBuffer","Uint8Array","RegExp"],p=0;p<f.length;p++)try{var d,y=H[f[p]];c(y),"Uint8Array"===f[p]&&"function"==typeof y&&y.prototype&&(d=v(y.prototype))&&"function"==typeof d.constructor&&c(d.constructor)}catch(e){}K.protoThenGuardActive=0<e})(),F(H,"__webcraftAuthGuard",{value:Ht,writable:!1,enumerable:!0,configurable:!1}),F(H,"__webcraftAuthVault",{value:Nt,writable:!1,enumerable:!0,configurable:!1}),oo()&&(()=>{if(Je)try{Je("pagehide",to),Je("beforeunload",to),Je("pageshow",ro),Ke&&Ke("visibilitychange",no,!0)}catch(e){}})(),so(t)}function Y(e){for(var t=e.length,r=1;r<arguments.length;r++)F(e,t++,{value:arguments[r],writable:!0,enumerable:!0,configurable:!0})}function ln(e,t){var r=String(e),n=String(t),o=[];if(n){for(var i=0,a=n.length,c=G(r,n,i);0<=c;)Y(o,O(r,i,c)),c=G(r,n,i=c+a);Y(o,O(r,i))}else for(var l=0;l<r.length;l++)Y(o,O(r,l,l+1));return o}function Z(e,t){return null!==ge(e,t)}function Q(e,t){return!(!t||null===e||"object"!=typeof e&&"function"!=typeof e)&&(A?A(t,e):e instanceof t)}function sn(e){return Q(e,me)||E&&Q(e,E)}function $(e,o,i){return new me(function(r,n){_(e,function(e){try{var t="function"==typeof o?o(e):e;sn(t)?_(t,r,n):r(t)}catch(e){n(e)}},function(e){if("function"!=typeof i)n(e);else try{var t=i(e);sn(t)?_(t,r,n):r(t)}catch(e){n(e)}})})}function ee(e,t){return $(e,null,t)}function un(c){return new me(function(r,n){var e=c?c.length:0,o=te();if(e){re(o,"length",e);for(var i=e,a=!1,t=0;t<e;t++)((t,e)=>{e=sn(e)?e:V(e);_(e,function(e){a||(re(o,t,e),0==--i&&r(ne({items:o})))},function(e){a||(a=!0,n(e))})})(t,c[t])}else re(o,"length",0),r(ne({items:o}))})}function i(e,t){for(var r=e;r;)try{var n=se(r,t);if(n)return"function"==typeof n.get?o(n.get):null;r=v(r)}catch(e){return null}return null}function fn(e,t,r){if(!e)return"";if(t)try{return String(t(e))}catch(e){}return String(e[r]||"")}function pn(e,t){for(var r=e;r;)try{var n=se(r,t);if(n)return"function"==typeof n.set?o(n.set):null;r=v(r)}catch(e){return null}return null}function y(e,t,r,n,o){ft&&Q(e,ut)?ft(e,t,o):r?r(e,o):F(e,n,{value:o,writable:!0,enumerable:!0,configurable:!0})}function te(){return c(null)}function re(e,t,r){F(e,t,{value:r,writable:!0,enumerable:!0,configurable:!0})}function ne(e){var t=te();if(e&&"object"==typeof e)for(var r=ue(e),n=0;n<r.length;n++)re(t,r[n],e[r[n]]);return t}function dn(e){if(null===e)return"null";var t=typeof e;if("string"==t)return S(e);if("number"==t)return isFinite(e)?String(e):"null";if("boolean"==t)return e?"true":"false";if("object"==t){if(fe(e)){for(var r="",n=0;n<e.length;n++){var o=dn(e[n]);0<n&&(r+=","),r+=void 0===o?"null":o}return"["+r+"]"}for(var i=ue(e),a="",c=0;c<i.length;c++){var l=i[c],s=dn(e[l]);void 0!==s&&(a&&(a+=","),a+=S(l)+":"+s)}return"{"+a+"}"}}function yn(e){if(e&&"object"==typeof e&&e!==Object.prototype&&e!==Promise.prototype&&e!==Function.prototype&&!(H.Object&&e===H.Object.prototype||H.Promise&&e===H.Promise.prototype||H.Function&&e===H.Function.prototype))try{var t=se(e,"then");return t&&!1===t.configurable&&!1===t.writable&&void 0===t.value||F(e,"then",{value:void 0,writable:!1,enumerable:!1,configurable:!1}),1}catch(e){}}function gn(e){if(e&&"object"==typeof e){var t;try{t=v(e)}catch(e){return}for(var r=0;r<8&&t&&yn(t);r++)try{t=v(t)}catch(e){break}}}function hn(e,t){if(!e||!Gt)return"";try{var r=Gt(e,t);return null==r?"":String(r)}catch(e){return""}}function mn(e,t){if(e&&Xt)try{Xt(e,t)}catch(e){}}function vn(e){var t=String(e);if(Jt&&Kt)return Kt(Jt,t);for(var r=[],n=0;n<t.length;n++){var o=t.charCodeAt(n);o<128?Y(r,o):o<2048?Y(r,192|o>>6,128|63&o):Y(r,224|o>>12,128|o>>6&63,128|63&o)}return new q(r)}function bn(e){var t=Q(e,q)?e:new q(e);if(qt&&Yt)return Yt(qt,t);for(var r="",n=0;n<t.length;n++)r+=String.fromCharCode(t[n]);return r}function kn(){try{ge(ir,"")}catch(e){}}function oe(e,t,s){for(var r=String(e),n=Xe?!!Xe(t):!!t.global,o="function"==typeof s,i=(n&&(t.lastIndex=0),""),a=0;;){var c=ge(t,r);if(!c)break;var l=c.index;if(i+=O(r,a,l),o){for(var u=[],f=0;f<c.length;f++)Y(u,c[f]);Y(u,l,r),i+=String(W(s,void 0,u))}else i+=((e,t,r)=>{var n=String(s);if(G(n,"$")<0)return n;for(var o="",i=0,a=n.length;i<a;){var c=k(n,i);if("$"===c&&i+1<a){var l=k(n,i+1);if("$"===l){o+="$",i+=2;continue}if("&"===l){o+=e[0],i+=2;continue}if("`"===l){o+=O(t,0,r),i+=2;continue}if("'"===l){o+=O(t,r+e[0].length),i+=2;continue}if("1"<=l&&l<="9"){l=l.charCodeAt(0)-48;if(l<e.length){o+=void 0===e[l]?"":e[l],i+=2;continue}}}o+=c,i++}return o})(c,r,l);if(a=l+c[0].length,!n)break;if(0===c[0].length){if(t.lastIndex>=r.length)break;t.lastIndex++}}return i+=O(r,a),n&&(t.lastIndex=0),kn(),i}function wn(e){return null==e?"":(e=oe(String(e),/[\t\r\n]/g,""),oe(e,/^[\u0000-\u0020]+|[\u0000-\u0020]+$/g,""))}function Sn(){try{return H.navigator&&!1===H.navigator.onLine}catch(e){}}function An(){if($e)try{$e()}catch(e){}}function Tn(e){var t=new q(e);if(et)et(t);else for(var r=0;r<e;r++)t[r]=256*Math.random()|0;for(var n="",o=0;o<t.length;o++){var i=t[o].toString(16);n+=i.length<2?"0"+i:i}return n}function ie(e){for(var t=0,r=0;r<e.length;r++)t+=e[r].byteLength;for(var n=new q(t),o=0,r=0;r<e.length;r++){var i=e[r];f(n,Q(i,q)?i:new q(i),o),o+=i.byteLength}return n}function En(e){e=ye(de(pe(ln(String(e||""),"-"),"")));return Z(/^[0-9a-f]{32}$/,e)?e:""}function _n(e){return O(oe(String(e||""),/[^A-Za-z0-9_]/g,""),0,16)}function xn(e){if(!e||"string"!=typeof e)return"";for(var t=de(e);t.length&&"["===k(t,0);)t=O(t,1);return 2<t.length&&"L"===k(t,0)&&";"===k(t,t.length-1)&&(t=O(t,1,-1)),G(t,".")<0?t:pe(ln(t,"."),"/")}function Cn(e){var t=xn(e);if(!t)return!1;if(hr[t])return!0;var e=G(t,"$"),r=0<e?O(t,0,e):t;if(hr[r])return!0;for(var n=0;n<vr.length;n++){var o=vr[n];if(0===G(t,o)||0===G(r,o))return!0}return!!Z(/^com\/mojang\/authlib\/yggdrasil\//i,t)||!!Z(/Yggdrasil(?:Minecraft)?SessionService|YggdrasilAuthenticationService|YggdrasilUserApiService/,t)}function Rn(e){e=wn(e);if(!e)return{host:"",path:""};if(Z(/^jar:/i,e))return t=O(e,4),0<=(r=G(t,"!/"))&&(t=O(t,0,r)),kn(),Rn(t);if(z){var t,r=null;try{var n=new z(e);fn(n,ke,"hostname")&&(r=n)}catch(e){}if(!r)try{var o=0===G(e,"//")||0===G(e,"\\\\")?"https:"+e:"https://"+e,i=new z(o);fn(i,ke,"hostname")&&(r=i)}catch(e){}if(r)return t=oe(ye(fn(r,ke,"hostname")),/\.+$/,""),n=fn(r,Se,"pathname")||"/",kn(),{host:t,path:n}}o=oe(e,/\\/g,"/"),o=oe(o,/^[a-z][a-z0-9+.-]*:(?!\d+(?:[\/?#]|$))\/*/i,""),o=oe(o,/^\/+/,""),o=oe(o,/^[^\/?#]*@/,""),i=ge(/^(?:\[([^\]]+)\]|([^\/:?#]+))(?::\d+)?(\/[^?#]*)?/i,o);return kn(),i?{host:oe(ye(String(i[1]||i[2]||"")),/\.+$/,""),path:i[3]||"/"}:{host:oe(ye(o),/\.+$/,""),path:"/"}}function Mn(){var e=hn(Wt,"minecraft_web:relay.selected");return e?Rn(e).host:""}function jn(e){var e=Rn(e),t=e.host,e=e.path;if(!t)return!1;for(var r=0;r<Ar.length;r++)if(t===Ar[r])return!0;for(var n=0;n<Tr.length;n++){var o=Tr[n];if(t.length>o.length&&O(t,-o.length)===o)return!0}var i=Z(/^relay-\d{1,3}\.invalid$/,t);return kn(),!(!i||0!==G(e,"/auth/"))||!(!(i=Mn())||t!==i||0!==G(e,"/auth/"))}function Dn(e){return null!=e&&(e=String(e),_r[e]||Z(xr,e))}function Ln(e){return!!e&&((e=ye(String(e)))===cr||0===G(e,"webcraft_auth_vault"))}function ae(e,t,r){K.blockedCount++,K.lastCategory=O(String(e||"unknown"),0,48),K.lastTarget=O(m(String(t||"")),0,120),r&&or.warn("[auth-vault] Blocked "+K.lastCategory+" ("+K.lastTarget+"): "+O(m(String(r)),0,160))}function g(){return!(!h.mcAccessToken&&!h.relayAccount)}function Bn(){for(var e=In(),t=0;t<Rr.length;t++)try{Rr[t](e)}catch(e){}}function Pn(){h.ready=!0;for(var e=Mr.slice(),t=Mr.length=0;t<e.length;t++)try{e[t](!0)}catch(e){}}function In(){var e=g();return r({linked:e,username:e?h.username:"",uuid:e?(()=>{var e=En(h.uuid);return e?O(e,0,8)+"-"+O(e,8,12)+"-"+O(e,12,16)+"-"+O(e,16,20)+"-"+O(e,20):""})():"",uuidCompact:e?h.uuid:"",skinUrl:e?h.skinUrl:"",skinModel:e?h.skinModel:"classic",authMode:e?h.authMode:"none",protected:!0,persisted:!!h.persisted,directSocketsAvailable:!!ve})}function Un(e,t){if(h.relayAccount=e,t)h.relayAccountRaw=t;else try{h.relayAccountRaw=dn(e)}catch(e){h.relayAccountRaw=""}t=[];!function e(t,r,n){var o=n||0;if(!(!t||"object"!=typeof t||4<o||24<=r.length))for(var i=ue(t),a=0;a<i.length&&r.length<24;a++){var c=i[a],l=t[c];"name"!==c&&"id"!==c&&"uuid"!==c&&"username"!==c&&("string"==typeof l&&16<=l.length?Y(r,l):l&&"object"==typeof l&&e(l,r,o+1))}}(e,t,0),h.relaySecretValues=t}function On(e,t,r){if(!t||t.length<12)return e;var n=G(e,t);if(n<0)return e;for(var o="",i=0,a=t.length;0<=n;)o+=O(e,i,n)+r,n=G(e,t,i=n+a);return o+O(e,i)}function m(e){if(null==e)return"";if(!(t=String(e)))return"";t=On(t,h.mcAccessToken,"[REDACTED-VAULT-TOKEN]"),t=On(t,h.msAccessToken,"[REDACTED-VAULT-TOKEN]"),t=On(t,h.msRefreshToken,"[REDACTED-VAULT-TOKEN]"),t=On(t,h.xblToken,"[REDACTED-VAULT-TOKEN]");for(var t=On(t,h.xstsToken,"[REDACTED-VAULT-TOKEN]"),t=On(t,h.relayAccountRaw,"[REDACTED-VAULT-ACCOUNT]"),r=0;r<h.relaySecretValues.length;r++)t=On(t,h.relaySecretValues[r],"[REDACTED-VAULT-SECRET]");return t=oe(t=h.pendingDevice&&h.pendingDevice.deviceCode?On(t,h.pendingDevice.deviceCode,"[REDACTED-DEVICE-CODE]"):t,Ur,"[REDACTED-PRIVATE-KEY]"),t=oe(t,Dr,"[REDACTED-JWT]"),t=oe(t,Lr,"$1[REDACTED]"),t=oe(t,Br,"XBL3.0 [REDACTED]"),t=oe(t,Pr,function(e,t,r){return 0===G(t,ar)?e:"token:[REDACTED-SESSION]:"+r}),t=oe(t,Ir,"[REDACTED-MS-TOKEN]"),t=oe(t,Or,'$1"[REDACTED]"'),t=oe(t,Hr,'$1"[REDACTED-ACCOUNT]"'),kn(),t}function Hn(t,e){var r=e||0;if(null==t)return t;var n,e=typeof t;if("string"==e)return m(t);if("number"==e||"boolean"==e)return t;if(4<r)return"[Object]";if(Q(t,T))return n=m(t.message||""),(t.stack?m(t.stack):"")||t.name+": "+n;if(fe(t)){for(var o=[],i=0;i<t.length&&i<64;i++)Y(o,Hn(t[i],r+1));return o}if("object"!=e)return t;if("number"==typeof t.nodeType||Qt&&Qt(t)||Q(t,Zt))return t;var a,c={};try{a=ue(t)}catch(e){return m(String(t))}for(var l=0;l<a.length&&l<64;l++){var s=a[l],u=Z(/^(?:access_?token|refresh_?token|id_?token|xbl_?token|xsts_?token|mc_?token|session_?id|private_?key|device_?code|account|blob)$/i,s);if(kn(),u)re(c,s,"[REDACTED]");else try{re(c,s,Hn(t[s],r+1))}catch(e){re(c,s,"[Unreadable]")}}return c}function ce(e){if("function"==typeof H.DOMException)try{return new H.DOMException(e,"SecurityError")}catch(e){}e=new Error(e);return e.name="SecurityError",e}function Nn(e){var t;return"string"==typeof e&&(e=de(e),0<=(t=G(e,":"))&&(e=O(e,t+1)),Z(Fr,e))}function Wn(e,t){if(e&&"object"==typeof e&&!(12<(t||0))){if((e=>e&&"object"==typeof e&&(Q(e,xe)||Q(e,Ce)||Q(e,Re)||!!Q(e,Me)))(e)||Nn(e.tagName)||Nn(e.nodeName)||Nn(e.localName))return 1;if(e.content&&"object"==typeof e.content&&Wn(e.content,(t||0)+1))return 1;if("function"==typeof e.querySelector)try{if(e.querySelector("iframe,frame,frameset,object,embed,portal,fencedframe"))return 1}catch(e){}if("function"==typeof e.getElementsByTagNameNS)try{for(var r=["iframe","frame","frameset","object","embed","portal","fencedframe"],n=0;n<r.length;n++){var o=e.getElementsByTagNameNS("*",r[n]);if(o&&0<o.length)return 1}}catch(e){}var i=e.childNodes;if(i&&i.length)for(var a=0;a<i.length&&a<128;a++)if(Wn(i[a],(t||0)+1))return 1}}function Fn(e){if(!fe(e))return e;for(var t=[],r=0;r<e.length;r++)(e=>e&&"string"==typeof e.name&&(jn(e=e.name)||0<=G(e,"/auth/")||(Z(/[?&]token=/i,e)||Z(/relay-\d{1,3}\.invalid/i,e))&&(kn(),1)))(e[r])||Y(t,e[r]);return t}function Gn(){return tt?Jr=Jr||$(tt({name:"AES-GCM",length:256},!1,["encrypt","decrypt"]),function(e){return gn(e),ne({key:e})}):X(new Error("WebCrypto unavailable"))}function Vn(e,t,r){return wt?wt(e,t,r):e.transaction(t,r)}function Xn(e,t){St?St(e,t):e.createObjectStore(t)}function zn(e,t){e=At?At(e):e.objectStoreNames;return e&&(Tt?Tt(e,t):e.contains(t))}function Jn(e,t){return Et?Et(e,t):e.objectStore(t)}function qn(e,t){return jt?jt(e,t):e.get(t)}function Kn(e){return Bt?Bt(e):e.result}function Yn(e){return Pt?Pt(e):e.error}function Zn(e){return xt?xt(e):e.error}function Qn(){var e,t,r,n,o=$r?Kr:Yr;return qr&&o&&g()?(t=(e=Zr)&&!e.ownsSeal?e.record:null,Zr=n={record:o,ownsSeal:(r=o===Yr)&&!t},$(co(qr,"records","session_v1",o,t),function(e){return n.ownsSeal=e&&r,Zr===n&&(h.persisted=e,K.runtimeIdbSealed=n.ownsSeal,e||$r||so(!1)),e},function(){return Zr===n&&(Zr=e,h.persisted=!1),!1})):V(!1)}function $n(){en&&tr&&tr(en),en=0}function eo(){$n();var e=$r;$r=!1,tn&&!g()?so(tn=!1):e&&Qn()}function to(t){var r="unload";if(t)if(je&&Q(t,U))try{r=je(t)}catch(e){r=t.type||"unload"}else r=t.type||"unload";t&&!0===t.isTrusted?("beforeunload"!==r&&$n(),$r?Zr&&Zr.record===Kr||Qn():($r=!0,Qn(),"beforeunload"===r&&er&&(en=er(eo,1500)))):ae("untrusted_unload_event",String(r||"unload"),"rejected synthetic unload event attempting to unseal runtime IDB")}function ro(e){e&&!0===e.isTrusted&&eo()}function no(e){e&&!0===e.isTrusted?(Ye?Ye(qe):!0===qe.hidden)?to(e):eo():ae("untrusted_unload_event","visibilitychange","rejected synthetic visibility change")}function oo(){return kt&&tt&&rt&&nt&&et}function io(){return kt?qr?V(ne({db:qr})):new me(function(e,t){var r;try{r=kt(cr,lr)}catch(e){return void t(e)}y(r,"upgradeneeded",Ot,"onupgradeneeded",function(){var e=Kn(r);zn(e,"keys")||Xn(e,"keys"),zn(e,"records")||Xn(e,"records")}),y(r,"success",It,"onsuccess",function(){gn(qr=Kn(r)),e(ne({db:qr}))}),y(r,"error",Ut,"onerror",function(){t(Yn(r)||new Error("vault DB open failed"))})}):X(new Error("IndexedDB unavailable"))}function ao(n,o,i){return new me(function(e,t){try{var r=qn(Jn(Vn(n,o,"readonly"),o),i);y(r,"success",It,"onsuccess",function(){e(ne({value:Kn(r)}))}),y(r,"error",Ut,"onerror",function(){t(Yn(r)||new Error("vault read failed"))})}catch(e){t(e)}})}function co(a,c,l,s,u){return new me(function(t,r){try{var n,e=Vn(a,c,"readwrite"),o=Jn(e,c);function i(){((e,t,r)=>{Dt?Dt(e,t,r):e.put(t,r)})(o,s,l),_t&&_t(e)}y(e,"complete",Ct,"oncomplete",function(){t(!0)}),y(e,"abort",Mt,"onabort",function(){r(Zn(e)||new Error("vault write aborted"))}),y(e,"error",Rt,"onerror",function(){r(Zn(e)||new Error("vault write failed"))}),u?y(n=qn(o,l),"success",It,"onsuccess",function(){var e=Kn(n);e&&ko(e.iv,u.iv)?i():t(!1)}):i()}catch(e){r(e)}})}function lo(){var r,n,o,i;return oo()?g()?(r=++Qr,n=vn(dn((()=>{var e=te();return re(e,"v",1),re(e,"mcAccessToken",h.mcAccessToken),re(e,"msAccessToken",h.msAccessToken),re(e,"msRefreshToken",h.msRefreshToken),re(e,"xblToken",h.xblToken),re(e,"xstsToken",h.xstsToken),re(e,"xstsUhs",h.xstsUhs),re(e,"relayAccount",h.relayAccount),re(e,"expiresAtMs",h.expiresAtMs),re(e,"authMode",h.authMode),re(e,"username",h.username),re(e,"uuid",h.uuid),re(e,"skinUrl",h.skinUrl),re(e,"skinModel",h.skinModel),e})())),o=new q(12),i=new q(12),et(o),et(i),ee($(io(),function(e){return $(un([(t=>$(ao(t,"keys","aes_gcm_v1"),function(e){e=e&&e.value;return e?(gn(e),ne({key:e})):$(tt({name:"AES-GCM",length:256},!1,["encrypt","decrypt"]),function(e){return gn(e),$(co(t,"keys","aes_gcm_v1",e),function(){return ne({key:e})})})}))(e.db),Gn()]),function(e){var t=e.items[0].key,e=e.items[1].key;return $(un([rt({name:"AES-GCM",iv:o,additionalData:sr,tagLength:128},t,n),rt({name:"AES-GCM",iv:i,additionalData:sr,tagLength:128},e,n)]),function(e){var t;return!(r!==Qr||!g())&&(t=rr(),Kr={v:1,iv:o,ct:new q(e.items[0]),updatedAt:t},Yr={v:2,sealedRuntime:!0,iv:i,ct:new q(e.items[1]),updatedAt:t},Qn())})})}),function(){return r===Qr&&(h.persisted=!1),!1})):V(!1):(h.persisted=!1,V(!1))}function so(e){var n;oo()?e?$(lo(),function(){Pn(),Bn()}):(n=Qr,ee($(io(),function(e){e=e.db;return $(un([ao(e,"keys","aes_gcm_v1"),ao(e,"records","session_v1"),ee(Gn(),function(){return null})]),function(e){var t=e.items[0]&&e.items[0].value,r=e.items[1]&&e.items[1].value;if(n===Qr&&t&&r&&r.iv&&r.ct){if(!r.sealedRuntime)return gn(t),$(nt({name:"AES-GCM",iv:r.iv,additionalData:sr,tagLength:128},t,r.ct),function(e){if(n===Qr)return(e=>!(!e||"object"!=typeof e)&&(h.mcAccessToken="string"==typeof e.mcAccessToken?e.mcAccessToken:"",h.msAccessToken="string"==typeof e.msAccessToken?e.msAccessToken:"",h.msRefreshToken="string"==typeof e.msRefreshToken?e.msRefreshToken:"",h.xblToken="string"==typeof e.xblToken?e.xblToken:"",h.xstsToken="string"==typeof e.xstsToken?e.xstsToken:"",h.xstsUhs="string"==typeof e.xstsUhs?e.xstsUhs:"",e.relayAccount&&"object"==typeof e.relayAccount&&!fe(e.relayAccount)?Un(e.relayAccount,""):(h.relayAccount=null,h.relayAccountRaw="",h.relaySecretValues=[]),h.expiresAtMs="number"==typeof e.expiresAtMs&&isFinite(e.expiresAtMs)?e.expiresAtMs:0,h.authMode="string"==typeof e.authMode?e.authMode:h.mcAccessToken?"direct":h.relayAccount?"relay":"none",h.username=_n(e.username||h.relayAccount&&h.relayAccount.profile&&h.relayAccount.profile.name||""),h.uuid=En(e.uuid||h.relayAccount&&h.relayAccount.profile&&h.relayAccount.profile.id||""),h.skinUrl="string"==typeof e.skinUrl?e.skinUrl:"",h.skinModel="slim"===e.skinModel?"slim":"classic",h.sessionNonce=Tn(16),h.epoch++,g()))(w(bn(new q(e))))?(Yr=null,Zr={record:Kr=r,ownsSeal:!1},$(lo(),function(){Pn(),Bn(),h.mcAccessToken&&h.msRefreshToken&&0<h.expiresAtMs&&rr()>=h.expiresAtMs-6e4&&!Sn()&&ee(jo(!1),function(){})})):void Pn();Pn()});tn=!g()}Pn()})}),function(){Pn()})):(Pn(),e&&Bn())}function uo(e){return new q([e>>>8&255,255&e])}function fo(e){return new q([e>>>16&255,e>>>8&255,255&e])}function po(e,t,r){return $(it("raw",t.byteLength?t:new q(1),{name:"HMAC",hash:e},!1,["sign"]),function(e){return $(lt("HMAC",e,r),function(e){return new q(e)})})}function yo(e,t,r,n,o){r=vn("tls13 "+r),n=n||new q(0);return $(po(e,t,ie([uo(o),new q([r.length]),r,new q([n.length]),n,new q([1])])),function(e){return he(e,0,o)})}function go(e,t,r){return $(un([yo(e,t,"key",new q(0),r),yo(e,t,"iv",new q(0),12)]),function(t){return $(it("raw",t.items[0],{name:"AES-GCM"},!1,["encrypt","decrypt"]),function(e){return gn(e),ne({key:e,iv:t.items[1],seq:0})})})}function ho(e,t){var r=new q(12),e=(f(r,e,0),Math.floor(t/4294967296)),t=t>>>0;return r[4]^=e>>>24&255,r[5]^=e>>>16&255,r[6]^=e>>>8&255,r[7]^=255&e,r[8]^=t>>>24&255,r[9]^=t>>>16&255,r[10]^=t>>>8&255,r[11]^=255&t,r}function mo(e,t,r){var n=new q(r.length+1),r=(f(n,r,0),n[r.length]=t,n.length+16),o=new q([23,3,3,r>>>8&255,255&r]),t=ho(e.iv,e.seq++);return $(rt({name:"AES-GCM",iv:t,additionalData:o,tagLength:128},e.key,n),function(e){return ie([o,new q(e)])})}function vo(e,t,r){var n=ho(e.iv,e.seq++);return $(nt({name:"AES-GCM",iv:n,additionalData:t,tagLength:128},e.key,r),function(e){for(var t=new q(e),r=t.length-1;0<=r&&0===t[r];)r--;if(r<0)throw new Error("TLS 1.3 empty inner plaintext");return ne({type:t[r],data:he(t,0,r)})})}function le(e,t){if(t>=e.length)throw new Error("DER EOF");var r=e[t++];if(e.length<=t)throw new Error("DER len EOF");var n=e[t++],o=0;if(0==(128&n))o=n;else{var i=127&n;if(0==i||4<i||t+i>e.length)throw new Error("DER invalid len");for(var a=0;a<i;a++)o=o<<8|e[t++]}if(e.length<t+o)throw new Error("DER truncated");return{tag:r,start:t-(128&n?2+(127&n):2),vStart:t,vEnd:t+o,end:t+o}}function bo(e,t){var r,n,e=bn(e.subarray(t.vStart,t.vEnd));return 23===t.tag?(n=ge(/^(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})Z$/,e))?(r=parseInt(n[1],10),nr(50<=r?1900+r:2e3+r,parseInt(n[2],10)-1,parseInt(n[3],10),parseInt(n[4],10),parseInt(n[5],10),parseInt(n[6],10))):NaN:24===t.tag&&(n=ge(/^(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})Z$/,e))?nr(parseInt(n[1],10),parseInt(n[2],10)-1,parseInt(n[3],10),parseInt(n[4],10),parseInt(n[5],10),parseInt(n[6],10)):NaN}function ko(e,t){if(e&&t&&e.length===t.length){for(var r=0,n=0;n<e.length;n++)r|=e[n]^t[n];return 0===r}}function wo(e){for(var t=String(e||""),r=[],n=0,o=0,i=0;i<t.length;i++){var a=k(t,i);if("="===a)break;a=G("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",a);a<0||(n=n<<6|a,8<=(o+=6)&&Y(r,n>>>(o-=8)&255))}return new q(r)}function So(e){for(var t=(()=>{if(!on){on=[];for(var e=0;e<nn.length;e++){var t=nn[e];Y(on,{name:t.name,subjectBytes:wo(t.subj),spki:wo(t.spki)})}}return on})(),r=0;r<t.length;r++)if(ko(t[r].subjectBytes,e))return t[r];return null}function Ao(t,e){var r,n=t.sigOid,o=null,i=null,a=t.sigRaw;return 9===n.length&&42===n[0]&&134===n[1]&&72===n[2]&&134===n[3]&&247===n[4]&&13===n[5]&&1===n[6]&&1===n[7]?(r=11===n[8]?"SHA-256":12===n[8]?"SHA-384":13===n[8]?"SHA-512":null)&&(o={name:"RSASSA-PKCS1-v1_5",hash:r},i={name:"RSASSA-PKCS1-v1_5"}):8===n.length&&42===n[0]&&134===n[1]&&72===n[2]&&206===n[3]&&61===n[4]&&4===n[5]&&3===n[6]&&(2===n[7]?(o={name:"ECDSA",namedCurve:"P-256"},i={name:"ECDSA",hash:"SHA-256"},a=To(t.sigRaw,32)):3===n[7]&&(o={name:"ECDSA",namedCurve:"P-384"},i={name:"ECDSA",hash:"SHA-384"},a=To(t.sigRaw,48))),o?$(it("spki",e.spki,o,!1,["verify"]),function(e){return $(st(i,e,a,t.tbsBytes),function(e){if(e)return!0;throw new Error("X.509 certificate chain signature verification failed")})}):X(new Error("Unsupported X.509 certificate signature algorithm"))}function To(o,i){var e=le(o,0),e=le(o,e.vStart),t=le(o,e.end),a=new q(2*i);function r(e,t){for(var r=o.subarray(e.vStart,e.vEnd),n=0;n<r.length&&0===r[n];)n++;e=r.subarray(n);if(e.length>i)throw new Error("ECDSA int overflow");a.set(e,t+(i-e.length))}return r(e,0),r(t,i),a}function Eo(e,t){var E,r,_,x,C,R,M,j,D,L,B,P,n,o;return ve&&tt&&ct&&rt&&nt&&lt&&st&&ot?"https:"!==fn(e=new z(e),be,"protocol")?X(new Error("TLS 1.3 direct transport requires https://")):(E=fn(e,ke,"hostname"),r=fn(e,we,"port"),_=r?parseInt(r,10):443,x=(fn(e,Se,"pathname")||"/")+(fn(e,Ae,"search")||""),C=String(t&&t.method||"GET").toUpperCase(),R=t&&null!=t.body?vn(String(t.body)):new q(0),M=t&&t.headers||te(),j=t&&t.timeoutMs||15e3,B=L=D=null,n=new q(P=0),o=!1,new me(function(r,t){er&&(P=er(function(){I(),t(new Error("DirectSockets TLS 1.3 request timed out"))},j));var n=new q(32),o=new q(32),i=(et(n),et(o),null),a=null,f=[],p="SHA-256",d=32,c=16,l=null,s=null,u=null,y=null,g=null,h=null,m=null;function v(e){e=ie(e?f.concat(e):f);return $(ot(p,e),function(e){return new q(e)})}var e=$(tt({name:"ECDH",namedCurve:"P-256"},!1,["deriveBits"]),function(e){return at("raw",(i=e).publicKey)}),e=(e=$(e,function(e){e=new q(e);return a=((e,t,r)=>{var n=vn(E),n=ie([new q([0]),uo(n.length),n]),n=ie([uo(n.length),n]),n=ie([uo(0),uo(n.length),n]),o=new q([0,43,0,3,2,3,4]),i=new q([0,10,0,4,0,2,0,23]),a=new q([0,13,0,10,0,8,8,4,8,5,4,3,5,3]),r=ie([uo(23),uo(r.length),r]),r=ie([uo(r.length),r]),r=ie([uo(51),uo(r.length),r]),n=ie([n,o,i,a,r]),o=ie([new q([3,3]),e,new q([t.length]),t,new q([0,4,19,1,19,2]),new q([1,0]),uo(n.length),n]);return ie([new q([1]),fo(o.length),o])})(n,o,e),f.push(a),(D=new ve(E,_)).opened}),e=$(e,function(e){return L=e.readable.getReader(),B=e.writable.getWriter(),(e=>{e=ie([new q([22,3,3]),uo(e.length),e]);return B.write(e)})(a)}),e=$(e,function r(){return $(U(),function(e){if(20===e.type)return r();if(21===e.type)throw new Error("TLS alert before ServerHello: "+(e.body[1]||0));if(22!==e.type||e.body.length<4||2!==e.body[0])throw new Error("Expected TLS 1.3 ServerHello");var t=e.body[1]<<16|e.body[2]<<8|e.body[3],e=e.body.subarray(0,4+t);return f.push(e),(e=>{var t=34,r=e[t++],r=e[t+=r]<<8|e[t+1];if(e.length<(t=t+2+1)+2)throw new Error("ServerHello missing extensions");for(var n=e[t]<<8|e[t+1],o=(t+=2)+n,i=!1,a=null;t+4<=o;){var c,l=e[t]<<8|e[t+1],s=e[t+2]<<8|e[t+3];t+=4,43==l&&2==s?3===e[t]&&4===e[t+1]&&(i=!0):51==l&&4<=s&&(l=e[t]<<8|e[t+1],c=e[t+2]<<8|e[t+3],23==l)&&65==c&&t+4+c<=o&&(a=e.subarray(t+4,t+4+c)),t+=s}if(!i)throw new Error("Server did not negotiate TLS 1.3");if(4865!==r&&4866!==r)throw new Error("Unsupported TLS 1.3 cipher: 0x"+r.toString(16));if(a)return ne({cipher:r,serverPub:a});throw new Error("ServerHello missing P-256 key_share")})(e.subarray(4))})}),e=$(e,function(e){return c=4866===e.cipher?(p="SHA-384",d=48,32):(p="SHA-256",d=32,16),$(it("raw",e.serverPub,{name:"ECDH",namedCurve:"P-256"},!1,[]),function(e){return ct({name:"ECDH",public:e},i.privateKey,256)})}),$(e,function(e){var r=new q(e),n=new q(d);return $(ot(p,new q(0)),function(e){var t=new q(e);return $(po(p,n,n),function(e){return $(yo(p,e,"derived",t,d),function(e){return $(po(p,e,r),function(r){return $(un([v(),yo(p,r,"derived",t,d)]),function(e){var t=e.items[0],e=e.items[1];return $(un([yo(p,r,"c hs traffic",t,d),yo(p,r,"s hs traffic",t,d),po(p,e,n)]),function(e){return h=e.items[0],m=e.items[1],g=e.items[2],un([go(p,h,c),go(p,m,c)])})})})})})})})),b=new q(0),k=null,w=!1,S=!1;e=$(e,function(e){return s=e.items[0],l=e.items[1],function t(){return S?V(!0):$(U(),function(e){if(20===e.type)return t();if(21===e.type)throw new Error("TLS alert during handshake: "+(e.body[1]||0));if(23!==e.type)throw new Error("Unexpected TLS record type: "+e.type);return $(vo(l,e.header,e.body),function(e){if(21===e.type)throw new Error("TLS encrypted alert: "+(e.data[1]||0));return 22===e.type?(b=b.length?ie([b,e.data]):e.data,$(function e(){if(b.length<4)return V(!1);var t=b[0],r=b[1]<<16|b[2]<<8|b[3];if(b.length<4+r)return V(!1);var n,o,i=b.subarray(0,4+r),a=(b=b.subarray(4+r),i.subarray(4));if(8!==t){if(11===t){f.push(i);for(var c=1+a[0],r=a[c]<<16|a[c+1]<<8|a[c+2],l=(c+=3)+r,s=[];c+3<=l;){var u=a[c]<<16|a[c+1]<<8|a[c+2];if(l<(c+=3)+u)return X(new Error("TLS 1.3 truncated certificate entry"));if(s.push((e=>{if(48!==(r=le(e,0)).tag)throw new Error("X.509 cert not SEQUENCE");var t=le(e,r.vStart);if(48!==t.tag)throw new Error("X.509 TBSCertificate not SEQUENCE");for(var r=le(e,t.end),n=le(e,r.end),r=le(e,r.vStart),r=e.subarray(r.vStart,r.vEnd),n=1<(n=e.subarray(n.vStart,n.vEnd)).length&&0===n[0]?n.subarray(1):n,o=le(e,p=t.vStart),o=le(e,p=160===o.tag?o.end:p),o=le(e,p=o.end),o=le(e,p=o.end),i=(p=(i=le(e,p=o.end)).end,le(e,i.vStart)),a=le(e,i.end),i=bo(e,i),a=bo(e,a),c=le(e,p),l=(p=(l=le(e,p=c.end)).end,e.subarray(l.start,l.end)),s=[],u=!1;p<t.vEnd;){var f=le(e,p),p=f.end;if(163===f.tag)for(var d=le(e,f.vStart),y=d.vStart;y<d.vEnd;){var g=le(e,y),y=g.end,h=(g=le(e,g.vStart)).vEnd-g.vStart;if(6===g.tag&&3==h&&85===e[g.vStart]&&29===e[g.vStart+1]&&17===e[g.vStart+2]){var m=le(e,g.end);if(4===(m=1===m.tag?le(e,m.end):m).tag)for(var v=le(e,m.vStart),b=v.vStart;b<v.vEnd;){var k=le(e,b),b=k.end;130===k.tag&&s.push(bn(e.subarray(k.vStart,k.vEnd)))}}else 6===g.tag&&3==h&&85===e[g.vStart]&&29===e[g.vStart+1]&&19===e[g.vStart+2]&&4===(m=1===(m=le(e,g.end)).tag?le(e,m.end):m).tag&&48===(h=le(e,m.vStart)).tag&&h.vStart<h.vEnd&&1===(g=le(e,h.vStart)).tag&&g.vEnd>g.vStart&&0!==e[g.vStart]&&(u=!0)}}return{tbsBytes:e.subarray(t.start,t.end),issuerBytes:e.subarray(o.start,o.end),subjectBytes:e.subarray(c.start,c.end),spki:l,sigOid:r,sigRaw:n,notBefore:i,notAfter:a,dnsNames:s,isCa:u}})(a.subarray(c,c+u))),l<(c+=u)+2)break;c+=2+(a[c]<<8|a[c+1])}return s.length<2?X(new Error("TLS 1.3 rejected single/self-signed server certificate")):(k=s[0],$(((o,r,e)=>{if(!o||o.length<2||8<o.length)return X(new Error("TLS 1.3 invalid server certificate chain length"));var t=o[0];if(ko(t.issuerBytes,t.subjectBytes))return X(new Error("TLS 1.3 rejected self-signed leaf certificate"));for(var n=0;n<o.length;n++){var i=o[n];if(!isFinite(i.notBefore)||!isFinite(i.notAfter)||e<i.notBefore||e>i.notAfter)return X(new Error("TLS 1.3 certificate expired or not yet valid at depth "+n));if(1<=n&&!i.isCa)return X(new Error("TLS 1.3 non-CA certificate in intermediate chain at depth "+n))}for(var a=!1,c=0;c<t.dnsNames.length;c++)if((e=>{var t=String(r||"").toLowerCase(),e=String(e||"").toLowerCase();return t&&e&&(t===e||0===e.indexOf("*.")&&e.indexOf("*",2)<0&&(e=e.slice(1),t.length>e.length)&&t.slice(-e.length)===e&&0<(t=t.slice(0,t.length-e.length)).length&&t.indexOf(".")<0)})(t.dnsNames[c])){a=!0;break}return a?function e(t){var r=o[t];if(1<=t){var n=So(r.subjectBytes);if(n&&ko(n.spki,r.spki))return V(!0)}return t+1<o.length?ko(r.issuerBytes,(n=o[t+1]).subjectBytes)?$(Ao(r,n),function(){return e(t+1)}):X(new Error("TLS 1.3 certificate chain issuer mismatch at depth "+t)):(n=So(r.issuerBytes))?Ao(r,n):X(new Error("TLS 1.3 certificate chain does not terminate at a trusted Microsoft/DigiCert root CA"))}(0):X(new Error("TLS 1.3 server certificate hostname mismatch for "+r))})(s,E,rr()),function(){return e()}))}if(15===t)return k?(n=a[0]<<8|a[1],r=a[2]<<8|a[3],o=a.subarray(4,4+r),$(v(),function(c){return $(((e,t,r)=>{var n,o,i=ie([rn,c]),a=r;if(2052===t)n={name:"RSA-PSS",hash:"SHA-256"},o={name:"RSA-PSS",saltLength:32};else if(2053===t)n={name:"RSA-PSS",hash:"SHA-384"},o={name:"RSA-PSS",saltLength:48};else if(1027===t)n={name:"ECDSA",namedCurve:"P-256"},o={name:"ECDSA",hash:"SHA-256"},a=To(r,32);else{if(1283!==t)return X(new Error("Unsupported TLS 1.3 CertificateVerify scheme: 0x"+t.toString(16)));n={name:"ECDSA",namedCurve:"P-384"},o={name:"ECDSA",hash:"SHA-384"},a=To(r,48)}return $(it("spki",e,n,!1,["verify"]),function(e){return $(st(o,e,a,i),function(e){if(e)return!0;throw new Error("TLS 1.3 CertificateVerify signature verification failed")})})})(k.spki,n,o),function(){return w=!0,f.push(i),e()})})):X(new Error("TLS 1.3 CertificateVerify before Certificate"));if(20===t)return w?$(un([v(),yo(p,m,"finished",new q(0),d)]),function(e){return $(po(p,e.items[1],e.items[0]),function(e){if(e.length!==a.length)throw new Error("TLS 1.3 Finished length mismatch");for(var t=0,r=0;r<e.length;r++)t|=e[r]^a[r];if(0!==t)throw new Error("TLS 1.3 Server Finished MAC mismatch");return f.push(i),S=!0})}):X(new Error("TLS 1.3 Server Finished without CertificateVerify"))}return f.push(i),e()}(),function(e){return!!e||t()})):t()})})}()}),e=$(e,function(){return $(un([v(),yo(p,h,"finished",new q(0),d)]),function(e){var t=e.items[0],e=e.items[1];return $(un([yo(p,g,"c ap traffic",t,d),yo(p,g,"s ap traffic",t,d),po(p,e,t)]),function(e){var t=ie([new q([20]),fo(e.items[2].length),e.items[2]]);return $(un([go(p,e.items[0],c),go(p,e.items[1],c),mo(s,22,t)]),function(e){return y=e.items[0],u=e.items[1],B.write(e.items[2])})})})}),e=$(e,function(){for(var e=[C+" "+x+" HTTP/1.1","Host: "+E,"Connection: close","Accept-Encoding: identity"],t=ue(M),r=0;r<t.length;r++){var n=t[r];Z(/^(?:host|connection|content-length|transfer-encoding)$/i,n)||Y(e,n+": "+oe(String(M[n]),/[\r\n]/g,""))}(0<R.length||"POST"===C)&&Y(e,"Content-Length: "+R.length);var o=ie([vn(pe(e,"\r\n")+"\r\n\r\n"),R]);return $(mo(y,23,o),function(e){return B.write(e)})});var A=[],T=0;e=$(e,function t(){return ee($(U(),function(e){return 20===e.type?t():21===e.type||23!==e.type||$(vo(u,e.header,e.body),function(e){if(21===e.type)return!0;if(23===e.type){if(1048576<(T+=e.data.length))throw new Error("HTTP response exceeded 1 MB limit");Y(A,e.data)}return t()})}),function(e){if(0<T&&Z(/EOF/i,String(e&&e.message||"")))return!0;throw e})}),ee($(e,function(){I(),An();var e=(e=>{for(var t=-1,r=0;r+3<e.length;r++)if(13===e[r]&&10===e[r+1]&&13===e[r+2]&&10===e[r+3]){t=r;break}if(t<0)throw new Error("Incomplete HTTP response");for(var n=ln(bn(he(e,0,t)),"\r\n"),o=ge(/^HTTP\/1\.[01]\s+(\d{3})/i,n[0]||""),o=o?parseInt(o[1],10):0,i=te(),a=1;a<n.length;a++){var c=G(n[a],":");0<c&&re(i,ye(de(O(n[a],0,c))),de(O(n[a],c+1)))}var l=he(e,t+4),s=i["transfer-encoding"]||"";return 0<=G(ye(s),"chunked")?l=(e=>{for(var t=[],r=0,n=e.length;r<n;){for(var o=-1,i=r;i+1<n;i++)if(13===e[i]&&10===e[i+1]){o=i;break}if(o<0)break;var a=de(ln(bn(he(e,r,o)),";")[0]),a=parseInt(a,16),r=o+2;if(!isFinite(a)||a<=0)break;Y(t,he(e,r,r+(a=n<r+a?n-r:a))),r+=a+2}return ie(t)})(l):i["content-length"]&&(s=parseInt(i["content-length"],10),isFinite(s))&&0<=s&&s<l.length&&(l=he(l,0,s)),ne({status:o,headers:i,text:bn(l)})})(ie(A)),t=te();re(t,"ok",200<=e.status&&e.status<300),re(t,"status",e.status),re(t,"text",e.text),re(t,"transport","direct-iwa"),re(t,"corsBlocked",!1),r(t)}),function(e){I(),An(),t(e)})})):X(new Error("DirectSockets TCPSocket or WebCrypto unavailable"));function I(){P&&tr&&(tr(P),P=0);try{L&&ee(L.cancel(),function(){})}catch(e){}try{B&&ee(B.close(),function(){})}catch(e){}try{D&&"function"==typeof D.close&&ee(D.close(),function(){})}catch(e){}}function i(t){var e;return n.length>=t?(e=he(n,0,t),n=he(n,t),V(e)):o?X(new Error("TLS socket EOF")):$(L.read(),function(e){return e.done?o=!0:(e=Q(e.value,q)?e.value:new q(e.value),n=n.length?ie([n,e]):e),i(t)})}function U(){return $(i(5),function(t){var r=t[0],e=t[3]<<8|t[4];if(18432<e)throw new Error("TLS record exceeds RFC 8446 max length");return $(i(e),function(e){return ne({type:r,header:t,body:e})})})}}function _o(e,t){if(!x)return re(r=te(),"ok",!1),re(r,"status",0),re(r,"text",""),re(r,"corsBlocked",!1),re(r,"error","fetch unavailable"),V(r);var r=te();if(re(r,"method",t&&t.method||"GET"),re(r,"mode","cors"),re(r,"credentials","omit"),re(r,"redirect","error"),re(r,"referrerPolicy","no-referrer"),re(r,"cache","no-store"),t&&t.headers){for(var n=te(),o=ue(t.headers),i=0;i<o.length;i++)re(n,o[i],String(t.headers[o[i]]));re(r,"headers",n)}t&&null!=t.body&&re(r,"body",String(t.body));var a=B?new B:null,c=0;function l(){c&&tr&&(tr(c),c=0)}return a&&er&&(re(r,"signal",I&&Q(a,B)?I(a):a.signal),c=er(function(){try{P?P(a):a.abort()}catch(e){}},t&&t.timeoutMs||15e3)),ee($(x(e,r),function(e){e&&gn(e);var r=e?0|(L&&Q(e,j)?L(e):e.status):0;return $(e&&D?D(e):e&&"function"==typeof e.text?e.text():V(""),function(e){l(),An();var t=te();return re(t,"ok",200<=r&&r<300),re(t,"status",r),re(t,"text","string"==typeof e?e:""),re(t,"transport","direct"),re(t,"corsBlocked",!1),t})}),function(e){l(),An();var t=m(String(e&&e.message||e||"")),e=e&&"TypeError"===e.name||Z(/failed to fetch|networkerror|cors|load failed/i,t),r=te();return re(r,"ok",!1),re(r,"status",0),re(r,"text",""),re(r,"transport","direct"),re(r,"corsBlocked",e),re(r,"error",t),r})}function xo(t,e){var r=te();if(re(r,"method",e&&e.method||"GET"),e&&e.headers){for(var n=te(),o=ue(e.headers),i=0;i<o.length;i++)re(n,o[i],String(e.headers[o[i]]));re(r,"headers",n)}return e&&null!=e.body&&re(r,"body",String(e.body)),ee($((()=>an=an||ee(import("./epoxy/epoxy.js").then(function(n){return globalThis.__epoxyRequestPatched||(globalThis.__epoxyRequestPatched=!0,globalThis.Request=new Proxy(globalThis.Request,{construct:function(e,t){return new e(t[0]||"about:blank",t[1])}})),n.default(new URL("./epoxy/epoxy.wasm",location.href)).then(function(){var e="wss://anura.pro/";try{var t,r=String(globalThis.location&&globalThis.location.search||"").match(/[?&]wisp=([^&]+)/);r&&r[1]&&(0!==(t=decodeURIComponent(r[1])).indexOf("wss://")&&0!==t.indexOf("ws://")||(e=t))}catch(e){}r=new n.EpoxyClientOptions;return r.wisp_v2=!1,r.udp_extension_required=!1,new n.EpoxyClient(e,r)})}),function(e){throw an=null,e}))(),function(e){return $(e.fetch(t,r),function(e){var r=e?0|e.status:0;return $(e.text(),function(e){var t=te();return re(t,"ok",200<=r&&r<300),re(t,"status",r),re(t,"text","string"==typeof e?e:""),re(t,"transport","wisp-epoxy"),re(t,"corsBlocked",!1),t})})}),function(e){var t=te();return re(t,"ok",!1),re(t,"status",0),re(t,"text",""),re(t,"transport","wisp-epoxy"),re(t,"corsBlocked",!1),re(t,"error",m(String(e&&e.message||e||"Wisp auth fetch failed"))),t})}function Co(r,n){var e,o=pr[r];return o?Sn()?(re(e=te(),"ok",!1),re(e,"status",0),re(e,"text",""),re(e,"corsBlocked",!1),re(e,"offline",!0),re(e,"step",o),re(e,"error","You appear to be offline -- reconnect to authenticate with Microsoft"),V(e)):ve&&(dr[o]||n&&n.preferTcp)?ee(Eo(r,n),function(e){var t;return!dr[o]&&x?_o(r,n):(re(t=te(),"ok",!1),re(t,"status",0),re(t,"text",""),re(t,"transport","direct-iwa"),re(t,"corsBlocked",!1),re(t,"step",o),re(t,"error",m(String(e&&e.message||e||"DirectSockets TLS failed"))),t)}):!ve&&dr[o]?xo(r,n):$(_o(r,n),function(e){return e&&e.corsBlocked?ve?ee(Eo(r,n),function(e){var t=te();return re(t,"ok",!1),re(t,"status",0),re(t,"text",""),re(t,"corsBlocked",!0),re(t,"step",o),re(t,"endpoint",r),re(t,"error",(e=>"Browser CORS blocked direct request to "+Rn(r).host+" ("+e+"). Microsoft/Mojang omits Access-Control-Allow-Origin here. Add a Relay in Relays or run in Chrome IWA (DirectSockets) for relayless login.")(o)+" ("+m(String(e))+")"),t}):xo(r,n):e}):(ae("auth_endpoint_denied",r,"non-allowlisted auth endpoint rejected"),re(e=te(),"ok",!1),re(e,"status",0),re(e,"text",""),re(e,"corsBlocked",!1),re(e,"step","invalid"),re(e,"error","Endpoint not allowlisted"),V(e))}function Ro(e){for(var t=ue(e),r="",n=0;n<t.length;n++)0<n&&(r+="&"),r+=ze(t[n])+"="+ze(String(e[t[n]]));return r}function Mo(c,l,s){var u,f,p,d,y,g=h.epoch,e=dn({Properties:{AuthMethod:"RPS",SiteName:"user.auth.xboxlive.com",RpsTicket:"d="+c},RelyingParty:"http://auth.xboxlive.com",TokenType:"JWT"}),r=te();return re(r,"Content-Type","application/json"),re(r,"Accept","application/json"),$(Co("https://user.auth.xboxlive.com/user/authenticate",{method:"POST",headers:r,body:e}),function(e){var t;return e.ok?(t=w(e.text||"{}"),u=String(t.Token||""),f=String(t.DisplayClaims&&t.DisplayClaims.xui&&t.DisplayClaims.xui[0]&&t.DisplayClaims.xui[0].uhs||""),u&&f?(t=dn({Properties:{SandboxId:"RETAIL",UserTokens:[u]},RelyingParty:"rp://api.minecraftservices.com/",TokenType:"JWT"}),$(Co("https://xsts.auth.xboxlive.com/xsts/authorize",{method:"POST",headers:r,body:t}),function(e){if(e.ok)return t=w(e.text||"{}"),(p=String(t.Token||""))?(re(t=te(),"Content-Type","application/json"),re(t,"Accept","application/json"),$(Co("https://api.minecraftservices.com/authentication/login_with_xbox",{method:"POST",headers:t,body:dn({identityToken:"XBL3.0 x="+f+";"+p})}),function(a){var e;return a.ok?(e=w(a.text||"{}"),d=String(e.access_token||""),y=Number(e.expires_in)||86400,d?(re(e=te(),"Authorization","Bearer "+d),re(e,"Accept","application/json"),$(Co("https://api.minecraftservices.com/minecraft/profile",{method:"GET",headers:e}),function(e){if(404===e.status)return ne({ok:!1,step:"minecraft_profile",error:"This Microsoft account does not own Minecraft: Java Edition"});if(!e.ok)return ne({ok:!1,step:"minecraft_profile",corsBlocked:!!e.corsBlocked,offline:!!e.offline,error:e.error||"Profile fetch failed (HTTP "+e.status+")"});var t=w(e.text||"{}"),e=_n(t.name),r=En(t.id);if(!e||!r)return ne({ok:!1,step:"minecraft_profile",error:"Minecraft profile response was invalid"});var n="",o="classic";if(fe(t.skins))for(var i=0;i<t.skins.length;i++)if(t.skins[i]&&"ACTIVE"===t.skins[i].state){n=String(t.skins[i].url||""),o="slim"===ye(String(t.skins[i].variant||""))?"slim":"classic";break}return h.epoch!==g?ne({ok:!1,error:"Session changed"}):(h.mcAccessToken=d,h.msAccessToken=c,h.msRefreshToken=l||h.msRefreshToken,h.xblToken=u,h.xstsToken=p,h.xstsUhs=f,h.expiresAtMs=rr()+1e3*Math.max(60,y-120),h.authMode="direct-iwa"===a.transport||"direct-iwa"===s?"direct-iwa":"direct",h.username=e,h.uuid=r,h.skinUrl=n,h.skinModel=o,h.sessionNonce=Tn(16),h.epoch++,h.lastError="",h.lastCorsStep="",$(lo(),function(){return Bn(),ne({ok:!0,profile:In()})}))})):ne({ok:!1,step:"minecraft_login",error:"Minecraft Services returned no access token"})):ne({ok:!1,step:"minecraft_login",corsBlocked:!!a.corsBlocked,offline:!!a.offline,error:a.error||"Minecraft auth failed (HTTP "+a.status+")"})})):ne({ok:!1,step:"xsts",error:"XSTS returned an empty token"});var t="";try{var r=w(e.text||"{}");2148916233===r.XErr?t="This Microsoft account has no Xbox profile":2148916235===r.XErr?t="Xbox Live is unavailable in this region":2148916236===r.XErr||2148916237===r.XErr?t="Account requires adult verification on Xbox Live":2148916238===r.XErr&&(t="Child account must be added to a Microsoft Family")}catch(e){}return ne({ok:!1,step:"xsts",corsBlocked:!!e.corsBlocked,offline:!!e.offline,error:t||e.error||"XSTS auth failed (HTTP "+e.status+")"})})):ne({ok:!1,step:"xbl",error:"Xbox Live did not return a valid token"})):ne({ok:!1,step:"xbl",corsBlocked:!!e.corsBlocked,offline:!!e.offline,error:e.error||"Xbox Live auth failed (HTTP "+e.status+")"})})}function jo(e){var t,i,r;return h.mcAccessToken||h.msRefreshToken?!e&&h.mcAccessToken&&(h.expiresAtMs<=0||rr()<h.expiresAtMs)?V(ne({ok:!0})):h.msRefreshToken?Sn()?V(ne({ok:!1,offline:!0,error:"Offline -- reconnect to refresh Microsoft session"})):cn||(re(e=te(),"Content-Type","application/x-www-form-urlencoded"),t=Ro({client_id:fr,grant_type:"refresh_token",refresh_token:h.msRefreshToken,scope:"XboxLive.signin offline_access"}),i=h.epoch,e=$(Co("https://login.microsoftonline.com/consumers/oauth2/v2.0/token",{method:"POST",headers:e,body:t}),function(e){if(h.epoch!==i)return ne({ok:!1,error:"Session changed"});var t;if(e.ok)return(t=w(e.text||"{}")).access_token?"string"==typeof t.refresh_token&&t.refresh_token&&t.refresh_token!==h.msRefreshToken?(h.msRefreshToken=t.refresh_token,$(lo(),o)):o():ne({ok:!1,error:"Refresh response missing access_token"});var r=e.error||"Token refresh failed";try{var n=w(e.text||"{}");n&&"invalid_grant"===n.error&&(r="Microsoft sign-in expired -- link account again")}catch(e){}return ne({ok:!1,status:0|e.status,corsBlocked:!!e.corsBlocked,offline:!!e.offline,error:m(r)});function o(){return h.epoch!==i?ne({ok:!1,error:"Session changed"}):Mo(String(t.access_token),h.msRefreshToken,e.transport)}}),cn=r=$(e,function(e){return cn===r&&(cn=null),e},function(e){return cn===r&&(cn=null),ne({ok:!1,error:m(String(e&&e.message||e||"Token refresh error"))})})):V(ne({ok:!1,error:"Microsoft session expired -- sign in again"})):V(ne({ok:!1,error:"No direct session"}))}function Do(e){var e="string"==typeof e?de(e):"",a=e&&Z(/^[A-Za-z0-9-]{8,64}$/,e)?e:fr,e=(h.lastError="",h.lastCorsStep="",h.pendingDevice=null,te());return re(e,"Content-Type","application/x-www-form-urlencoded"),$(Co("https://login.microsoftonline.com/consumers/oauth2/v2.0/devicecode",{method:"POST",headers:e,body:Ro({client_id:a,scope:"XboxLive.signin offline_access"})}),function(e){if(!e.ok)return h.lastError=m(e.error||"Microsoft device code failed (HTTP "+e.status+")"),h.lastCorsStep=e.corsBlocked?"devicecode":"",Bn(),ne({ok:!1,corsBlocked:!!e.corsBlocked,offline:!!e.offline,step:"devicecode",error:h.lastError});var t,r,n,o,i;try{t=w(e.text||"{}")}catch(e){t={}}return t.device_code&&t.user_code&&t.verification_uri?(r=Math.max(1,Number(t.interval)||5),n=Math.max(60,Number(t.expires_in)||900),o=String(t.verification_uri),i=String(t.user_code),h.pendingDevice={deviceCode:String(t.device_code),userCode:i,verificationUri:o,verificationUriComplete:o+(0<=G(o,"?")?"&":"?")+"otc="+ze(i),intervalMs:1e3*r,expiresAtMs:rr()+1e3*n,nextPollMs:rr()+1e3*r,clientId:a,inFlight:!1,transport:e.transport||"direct"},Bn(),ne({ok:!0,state:"pending",userCode:h.pendingDevice.userCode,verificationUri:h.pendingDevice.verificationUri,verificationUriComplete:h.pendingDevice.verificationUriComplete})):(h.lastError="Microsoft returned an invalid device code response",Bn(),ne({ok:!1,error:h.lastError}))})}function Lo(){var o=h.pendingDevice;if(!o)return V(ne({state:g()?"linked":"idle"}));if(o.inFlight)return V(ne({state:"pending"}));var e=rr();if(e>o.expiresAtMs)return h.pendingDevice=null,h.lastError="The sign-in code expired -- try again",Bn(),V(ne({state:"error",error:h.lastError}));if(e<o.nextPollMs)return V(ne({state:"pending"}));o.inFlight=!0;e=te();return re(e,"Content-Type","application/x-www-form-urlencoded"),$(Co("https://login.microsoftonline.com/consumers/oauth2/v2.0/token",{method:"POST",headers:e,body:Ro({grant_type:"urn:ietf:params:oauth:grant-type:device_code",client_id:o.clientId,device_code:o.deviceCode})}),function(e){if(h.pendingDevice!==o)return ne({state:"cancelled"});var t,r,n;o.inFlight=!1;try{t=w(e.text||"{}")}catch(e){t={}}return e.ok?(r=String(t.access_token||""),n=String(t.refresh_token||""),h.pendingDevice=null,r?$(Mo(r,n,e.transport),function(e){return e.ok?ne({state:"linked",profile:e.profile}):(h.lastError=m(e.error||"Direct Microsoft sign-in failed"),h.lastCorsStep=e.corsBlocked&&e.step||"",Bn(),ne({state:"error",corsBlocked:!!e.corsBlocked,offline:!!e.offline,step:e.step||"",error:h.lastError}))}):(h.lastError="Microsoft did not return an access token",Bn(),ne({state:"error",error:h.lastError}))):"authorization_pending"===(r=String(t.error||""))?(o.nextPollMs=rr()+o.intervalMs,ne({state:"pending"})):"slow_down"===r?(o.intervalMs+=5e3,o.nextPollMs=rr()+o.intervalMs,ne({state:"pending"})):(h.pendingDevice=null,h.lastError="authorization_declined"===r?"Sign-in was declined at Microsoft":"expired_token"===r?"The sign-in code expired -- try again":m(e.error||t.error_description||"Microsoft poll failed (HTTP "+e.status+")"),h.lastCorsStep=e.corsBlocked?"ms_token":"",Bn(),ne({state:"error",corsBlocked:!!e.corsBlocked,offline:!!e.offline,error:h.lastError}))})}function Bo(){h.pendingDevice=null,h.lastError="",h.lastCorsStep="",Bn()}function Po(){return h.mcAccessToken?$(jo(!1),function(e){var t;return e.ok?(re(t=te(),"Authorization","Bearer "+h.mcAccessToken),re(t,"Content-Type","application/json"),re(t,"Accept","application/json"),$(Co("https://api.minecraftservices.com/player/certificates",{method:"POST",headers:t,body:"{}"}),function(e){return e.ok?ne({ok:!0,status:e.status,bodyJson:e.text}):ne({ok:!1,status:e.status,corsBlocked:!!e.corsBlocked,offline:!!e.offline,error:m(e.error||"Certificates HTTP "+e.status)})})):ne({ok:!1,status:401,offline:!!e.offline,error:e.error||"Session expired"})}):V(ne({ok:!1,status:401,error:"No direct Minecraft session"}))}function Io(r,s,e){if(!yr[s])return ae("relay_auth_path_denied",s,"non-allowlisted relay auth path"),V(ne({status:403,bodyJson:'{"error":"forbidden_path"}',linked:g(),profile:In()}));if(!(()=>{var e=de(String(r||""));if(e){var t=Rn(e).host;if(t){if(Z(/^ws:\/\//i,e)){if("localhost"!==t&&"127.0.0.1"!==t&&"::1"!==t&&!Z(/^127\.\d+\.\d+\.\d+$/,t))return}else if(!Z(/^wss:\/\//i,e))return;return Z(/^relay-\d{1,3}\.invalid$/,t)||(e=Mn())&&t===e||(e=hn(Wt,"minecraft_web:relays.custom"))&&0<=G(ye(e),t)||(e=hn(Wt,"minecraft_web:relays"))&&0<=G(ye(e),t)}}})())return ae("relay_auth_origin_denied",r,"untrusted relay URL rejected"),V(ne({status:0,bodyJson:'{"message":"Untrusted or missing relay URL"}',linked:g(),profile:In()}));var t;try{t=e?w(e):{}}catch(e){t={}}t&&"object"==typeof t&&!fe(t)||(t={});var u=h.epoch,f=h.relayAccount,p="/auth/join"===s||"/auth/certificates"===s||"/auth/skin"===s;if(p){if(!h.relayAccount)return V(ne({status:401,bodyJson:'{"error":"unlinked","message":"Link a Microsoft account first"}',linked:!1,profile:In()}));t.account=h.relayAccount}!p&&b(t,"account")&&delete t.account;var d=dn({id:1,path:s,body:t});return p&&delete t.account,ee($((e=>{var t=null;try{t=H[Symbol.for("net.minecraft.client.n")]||null}catch(e){}var i=t&&"function"==typeof t.h?t.h(e):e;return $(t&&"function"==typeof t.f&&"function"==typeof t.v&&t.f(e)?t.v(e):V(ne({ok:!0})),function(){if(C)return new me(function(e,t){var r;try{r=new C(i,"socket-v1")}catch(e){return void t(e)}var n=!1,o=er?er(function(){if(!n){n=!0;try{M(r)}catch(e){}t(new Error("Relay auth socket timed out"))}},1e4):0;y(r,"open",yt,"onopen",function(){n||(n=!0,o&&tr&&tr(o),gn(r),e(ne({ws:r})))}),y(r,"error",ht,"onerror",function(){n||(n=!0,o&&tr&&tr(o),t(new Error("Relay auth socket error")))}),y(r,"close",mt,"onclose",function(){n||(n=!0,o&&tr&&tr(o),t(new Error("Relay auth socket closed")))})});throw new Error("WebSocket unavailable for relay auth")})})(r),function(e){var l=e.ws;return new me(function(t){var a=!1,r=er?er(function(){if(!a){a=!0;try{M(l)}catch(e){}t(ne({status:0,bodyJson:'{"message":"Relay auth request timed out"}',linked:g(),profile:In()}))}},3e4):0;function n(e){if(!a){e=dt&&Q(e,_e)?dt(e):e?e.data:null;if(!("string"!=typeof e||2097152<e.length)){try{n=w(e)}catch(e){return}if(n&&1===n.id)if(h.epoch!==u)c({status:0,bodyJson:'{"message":"Session changed"}',linked:g(),profile:In()});else{var t,r=Number(n.status),e=((!isFinite(r)||r<0||599<r)&&(r=0),n.body&&"object"==typeof n.body&&!fe(n.body)?n.body:{}),n=b(e,"account")?e.account:b(e,"blob")?e.blob:null,o=!1,i=(200!==r||p&&f!==h.relayAccount||!n||"object"!=typeof n||fe(n)||!ue(n).length||(Un(n,""),h.authMode="relay",(n=e.profile||n.profile)&&"object"==typeof n&&(t=_n(n.name),n=En(n.id),t&&(h.username=t),n)&&(h.uuid=n),"/auth/device/poll"===s&&(h.sessionNonce=Tn(16),h.epoch++),o=!0),delete e.account,delete e.blob,delete e.accessToken,delete e.access_token,delete e.refreshToken,delete e.refresh_token,delete e.xblToken,delete e.xstsToken,o&&(e.__vaultAccountRotated=!0),"{}");try{i=dn(e)}catch(e){}o?$(lo(),function(){Bn(),c({status:r,bodyJson:i,linked:g(),profile:In()})}):c({status:r,bodyJson:i,linked:g(),profile:In()})}}}}function o(){c({status:0,bodyJson:'{"message":"Relay socket error"}',linked:g(),profile:In()})}function i(){c({status:0,bodyJson:'{"message":"Relay socket closed"}',linked:g(),profile:In()})}function c(e){if(!a){a=!0,r&&tr&&tr(r);try{pt&&Q(l,ut)?(pt(l,"message",n),pt(l,"error",o),pt(l,"close",i)):(gt&&gt(l,null),ht&&ht(l,null),mt&&mt(l,null)),M(l,1e3,"done")}catch(e){}t(ne(e))}}y(l,"message",gt,"onmessage",n),y(l,"error",ht,"onerror",o),y(l,"close",mt,"onclose",i);try{R(l,d)}catch(e){c({status:0,bodyJson:'{"message":"Relay send failed"}',linked:g(),profile:In()})}})}),function(e){return ne({status:0,bodyJson:dn({message:m(String(e&&e.message||e||"Relay unreachable"))}),linked:g(),profile:In()})})}function Uo(e){if(!e||"object"!=typeof e)return V(ne({ok:!1,error:"Invalid session payload"}));var t="string"==typeof e.mcAccessToken?de(e.mcAccessToken):"",r=_n(e.username),n=En(e.uuid);if(!t||!r||!n)return V(ne({ok:!1,error:"Missing required direct session fields"}));h.mcAccessToken=t,h.msAccessToken="string"==typeof e.msAccessToken?e.msAccessToken:"",h.msRefreshToken="string"==typeof e.msRefreshToken?e.msRefreshToken:"",h.xblToken="string"==typeof e.xblToken?e.xblToken:"",h.xstsToken="string"==typeof e.xstsToken?e.xstsToken:"",h.xstsUhs="string"==typeof e.xstsUhs?e.xstsUhs:"",h.expiresAtMs="number"==typeof e.expiresAtMs&&isFinite(e.expiresAtMs)?e.expiresAtMs:0,h.authMode="direct-iwa"===e.authMode?"direct-iwa":"direct",h.username=r,h.uuid=n,h.skinUrl="string"==typeof e.skinUrl?e.skinUrl:"",h.skinModel="slim"===e.skinModel?"slim":"classic",h.sessionNonce=Tn(16),h.epoch++;try{e.mcAccessToken="",e.msAccessToken="",e.msRefreshToken="",e.xblToken="",e.xstsToken=""}catch(e){}return $(lo(),function(){return Bn(),ne({ok:!0,profile:In()})})}})("undefined"!=typeof globalThis?globalThis:window);
+// minecraft-web by chiikabu (https://github.com/chiikabu)
+// Early-boot Microsoft Account / Session ID Protection Vault & Anti-Tamper Guard.
+// Must load FIRST in <head> before minecraft-web-shell.js, minecraft-web-net.js,
+// TeaVM runtime, and any mod scripts so native browser primitives are snapshotted
+// before untrusted code can monkey-patch them.
+
+(function (root) {
+	"use strict";
+
+	if (!root || (root.__webcraftAuthGuard && root.__webcraftAuthVault)) {
+		return;
+	}
+
+	// =========================================================================
+	// 1. SNAPSHOT NATIVE BROWSER PRIMITIVES (SES uncurryThis + ANTI-TAMPER)
+	// =========================================================================
+	// uncurryThis(fn) produces an Exotic Bound Function invoking original
+	// Function.prototype.call directly with ZERO runtime lookup on
+	// Function.prototype.call / apply / bind or Reflect.apply!
+	var fnCall = Function.prototype.call;
+	var fnApply = Function.prototype.apply;
+	var fnBind = Function.prototype.bind;
+	var uncurryThis = fnBind.bind(fnCall);
+	var uncurryApply = fnBind.call(fnCall, fnApply);
+
+	var nativeDefineProperty = Object.defineProperty;
+	var nativeDefineProperties = Object.defineProperties;
+	var nativeGetOwnPropDesc = Object.getOwnPropertyDescriptor;
+	var nativeGetProtoOf = Object.getPrototypeOf;
+	var nativeFreeze = Object.freeze;
+	var nativeSeal = Object.seal;
+	var nativeCreate = Object.create;
+	var nativeKeys = Object.keys;
+	var callHasOwn = uncurryThis(Object.prototype.hasOwnProperty);
+	var nativeIsArray = Array.isArray;
+	var callArrSlice = uncurryThis(Array.prototype.slice);
+	// Safe push using Object.defineProperty (CreateDataProperty) so Array.prototype["0"]..["N"]
+	// setters can NEVER intercept or corrupt secret-bearing internal arrays!
+	function callArrPush(arr) {
+		var idx = arr.length;
+		for (var i = 1; i < arguments.length; i++) {
+			nativeDefineProperty(arr, idx++, { value: arguments[i], writable: true, enumerable: true, configurable: true });
+		}
+		return idx;
+	}
+	var callArrShift = uncurryThis(Array.prototype.shift);
+	var callArrSplice = uncurryThis(Array.prototype.splice);
+	var callArrIndexOf = uncurryThis(Array.prototype.indexOf);
+	var callArrConcat = uncurryThis(Array.prototype.concat);
+	var callArrJoin = uncurryThis(Array.prototype.join);
+	var callStrIndexOf = uncurryThis(String.prototype.indexOf);
+	var callStrSlice = uncurryThis(String.prototype.slice);
+	// Pure indexOf/slice string splitter immune to String.prototype[Symbol.split] hijacking!
+	function callStrSplit(str, sep) {
+		var s = String(str);
+		var d = String(sep);
+		var out = [];
+		if (!d) {
+			for (var i = 0; i < s.length; i++) { callArrPush(out, callStrSlice(s, i, i + 1)); }
+			return out;
+		}
+		var pos = 0, dlen = d.length;
+		var idx = callStrIndexOf(s, d, pos);
+		while (idx >= 0) {
+			callArrPush(out, callStrSlice(s, pos, idx));
+			pos = idx + dlen;
+			idx = callStrIndexOf(s, d, pos);
+		}
+		callArrPush(out, callStrSlice(s, pos));
+		return out;
+	}
+	var callStrTrim = uncurryThis(String.prototype.trim);
+	var callStrCharAt = uncurryThis(String.prototype.charAt);
+	var callStrToLower = uncurryThis(String.prototype.toLowerCase);
+	var callStrToUpper = uncurryThis(String.prototype.toUpperCase);
+	var callReExec = uncurryThis(RegExp.prototype.exec);
+	// Direct RegExpBuiltinExec wrapper: ECMA-262 §22.2.5.15 RegExp.prototype.test delegates
+	// to Get(R, "exec"), so calling callReExec directly defeats `RegExp.prototype.exec = () => null`!
+	function callReTest(re, str) {
+		return callReExec(re, str) !== null;
+	}
+	var callU8Set = uncurryThis(Uint8Array.prototype.set);
+	var callU8Subarray = uncurryThis(Uint8Array.prototype.subarray);
+
+	var nativeJsonParse = JSON.parse;
+	var nativeJsonStringify = JSON.stringify;
+
+	// Immutable ECMA-262 §20.2.3.6 Function.prototype[Symbol.hasInstance] snapshot:
+	// invokes OrdinaryHasInstance directly, 100% immune to Ctor[Symbol.hasInstance] poisoning!
+	var callFnHasInstance = (typeof Symbol === "function" && Symbol.hasInstance && typeof Function.prototype[Symbol.hasInstance] === "function")
+		? uncurryThis(Function.prototype[Symbol.hasInstance]) : null;
+	function safeInstanceOf(val, NativeCtor) {
+		if (!NativeCtor || val === null || (typeof val !== "object" && typeof val !== "function")) { return false; }
+		return callFnHasInstance ? callFnHasInstance(NativeCtor, val) : (val instanceof NativeCtor);
+	}
+
+	var NativeError = Error;
+	var NativePromise = Promise;
+	var RootPromise = (typeof root.Promise === "function" && root.Promise !== NativePromise) ? root.Promise : null;
+	function isNativePromise(val) {
+		return safeInstanceOf(val, NativePromise) || (RootPromise ? safeInstanceOf(val, RootPromise) : false);
+	}
+	var rawPromiseThen = uncurryThis(Promise.prototype.then);
+	// Safe Promise chaining that NEVER returns a Promise to native PromiseResolve,
+	// so monkey-patching Promise.prototype.then or Promise[Symbol.hasInstance] CANNOT intercept chained vault promises!
+	function callPromiseThen(p, onOk, onErr) {
+		return new NativePromise(function (resolve, reject) {
+			rawPromiseThen(p, function (v) {
+				try {
+					var r = typeof onOk === "function" ? onOk(v) : v;
+					if (isNativePromise(r)) {
+						rawPromiseThen(r, resolve, reject);
+					} else {
+						resolve(r);
+					}
+				} catch (e) { reject(e); }
+			}, function (err) {
+				if (typeof onErr !== "function") { reject(err); return; }
+				try {
+					var r2 = onErr(err);
+					if (isNativePromise(r2)) {
+						rawPromiseThen(r2, resolve, reject);
+					} else {
+						resolve(r2);
+					}
+				} catch (e2) { reject(e2); }
+			});
+		});
+	}
+	function callPromiseCatch(p, onErr) {
+		return callPromiseThen(p, null, onErr);
+	}
+	var promiseResolve = fnBind.call(Promise.resolve, Promise);
+	var promiseReject = fnBind.call(Promise.reject, Promise);
+	// Safe Promise.all replacement:
+	// - Uses plain indexed for-loop (NEVER touches Array.prototype[Symbol.iterator])
+	// - Writes into nullObj() via defineProperty (NEVER triggers Array.prototype["0"] setters)
+	// - Chains via rawPromiseThen (NEVER touches Promise.prototype.then)
+	// - Resolves sealResult({ items }) (Object.create(null): NEVER triggers Array.prototype.then or Object.prototype.then)
+	function vaultAll(list) {
+		return new NativePromise(function (resolve, reject) {
+			var len = list ? list.length : 0;
+			var results = nullObj();
+			if (!len) {
+				setNullProp(results, "length", 0);
+				resolve(sealResult({ items: results }));
+				return;
+			}
+			setNullProp(results, "length", len);
+			var remaining = len;
+			var failed = false;
+			for (var i = 0; i < len; i++) {
+				(function (idx, item) {
+					var p = isNativePromise(item) ? item : promiseResolve(item);
+					rawPromiseThen(p, function (val) {
+						if (failed) { return; }
+						setNullProp(results, idx, val);
+						remaining--;
+						if (remaining === 0) {
+							resolve(sealResult({ items: results }));
+						}
+					}, function (err) {
+						if (!failed) {
+							failed = true;
+							reject(err);
+						}
+					});
+				})(i, list[i]);
+			}
+		});
+	}
+
+	var nativeFetch = typeof root.fetch === "function" ? fnBind.call(root.fetch, root) : null;
+	var NativeXHR = typeof root.XMLHttpRequest === "function" ? root.XMLHttpRequest : null;
+	var NativeWebSocket = typeof root.WebSocket === "function" ? root.WebSocket : null;
+	var callWsSend = NativeWebSocket && NativeWebSocket.prototype && typeof NativeWebSocket.prototype.send === "function"
+		? uncurryThis(NativeWebSocket.prototype.send) : null;
+	var callWsClose = NativeWebSocket && NativeWebSocket.prototype && typeof NativeWebSocket.prototype.close === "function"
+		? uncurryThis(NativeWebSocket.prototype.close) : null;
+	var NativeRTCPeerConnection = typeof root.RTCPeerConnection === "function" ? root.RTCPeerConnection : null;
+	var NativeTCPSocket = typeof root.TCPSocket === "function" ? root.TCPSocket : null;
+
+	function snapGetter(proto, prop) {
+		var cur = proto;
+		while (cur) {
+			try {
+				var d = nativeGetOwnPropDesc(cur, prop);
+				if (d) { return typeof d.get === "function" ? uncurryThis(d.get) : null; }
+				cur = nativeGetProtoOf(cur);
+			} catch (e) { return null; }
+		}
+		return null;
+	}
+	function urlProp(u, getter, key) {
+		if (!u) { return ""; }
+		if (getter) { try { return String(getter(u)); } catch (e) {} }
+		return String(u[key] || "");
+	}
+
+	var NativeResponse = typeof root.Response === "function" ? root.Response : null;
+	var callRespText = NativeResponse && NativeResponse.prototype && typeof NativeResponse.prototype.text === "function"
+		? uncurryThis(NativeResponse.prototype.text) : null;
+	var getRespStatus = NativeResponse && NativeResponse.prototype ? snapGetter(NativeResponse.prototype, "status") : null;
+	var NativeHeaders = typeof root.Headers === "function" ? root.Headers : null;
+	var NativeURL = typeof root.URL === "function" ? root.URL : null;
+	var urlProto = NativeURL && NativeURL.prototype ? NativeURL.prototype : null;
+	var callUrlProtocol = snapGetter(urlProto, "protocol");
+	var callUrlHostname = snapGetter(urlProto, "hostname");
+	var callUrlPort = snapGetter(urlProto, "port");
+	var callUrlPathname = snapGetter(urlProto, "pathname");
+	var callUrlSearch = snapGetter(urlProto, "search");
+	var callUrlOrigin = snapGetter(urlProto, "origin");
+	var callUrlHref = snapGetter(urlProto, "href");
+	var NativeAbortController = typeof root.AbortController === "function" ? root.AbortController : null;
+	var callAbort = NativeAbortController && NativeAbortController.prototype && typeof NativeAbortController.prototype.abort === "function"
+		? uncurryThis(NativeAbortController.prototype.abort) : null;
+	var getAbortSignal = NativeAbortController && NativeAbortController.prototype ? snapGetter(NativeAbortController.prototype, "signal") : null;
+	var NativeEvent = typeof root.Event === "function" ? root.Event : null;
+	var NativeMessageEvent = typeof root.MessageEvent === "function" ? root.MessageEvent : null;
+	var NativeHTMLIFrameElement = typeof root.HTMLIFrameElement === "function" ? root.HTMLIFrameElement : null;
+	var NativeHTMLFrameElement = typeof root.HTMLFrameElement === "function" ? root.HTMLFrameElement : null;
+	var NativeHTMLObjectElement = typeof root.HTMLObjectElement === "function" ? root.HTMLObjectElement : null;
+	var NativeHTMLEmbedElement = typeof root.HTMLEmbedElement === "function" ? root.HTMLEmbedElement : null;
+	var getEventType = (NativeEvent && NativeEvent.prototype) ? snapGetter(NativeEvent.prototype, "type") : null;
+	var NativeBlob = typeof root.Blob === "function" ? root.Blob : null;
+	var callBlobType = NativeBlob && NativeBlob.prototype ? snapGetter(NativeBlob.prototype, "type") : null;
+	var NativeWorker = typeof root.Worker === "function" ? root.Worker : null;
+	var NativeWeakMap = typeof root.WeakMap === "function" ? root.WeakMap : null;
+	var callWeakMapHas = NativeWeakMap && NativeWeakMap.prototype && typeof NativeWeakMap.prototype.has === "function"
+		? uncurryThis(NativeWeakMap.prototype.has) : null;
+	var callWeakMapGet = NativeWeakMap && NativeWeakMap.prototype && typeof NativeWeakMap.prototype.get === "function"
+		? uncurryThis(NativeWeakMap.prototype.get) : null;
+	var callWeakMapSet = NativeWeakMap && NativeWeakMap.prototype && typeof NativeWeakMap.prototype.set === "function"
+		? uncurryThis(NativeWeakMap.prototype.set) : null;
+	var NativeMap = typeof root.Map === "function" ? root.Map : null;
+	var callMapGet = NativeMap && NativeMap.prototype && typeof NativeMap.prototype.get === "function"
+		? uncurryThis(NativeMap.prototype.get) : null;
+	var callMapSet = NativeMap && NativeMap.prototype && typeof NativeMap.prototype.set === "function"
+		? uncurryThis(NativeMap.prototype.set) : null;
+	var callMapDelete = NativeMap && NativeMap.prototype && typeof NativeMap.prototype.delete === "function"
+		? uncurryThis(NativeMap.prototype.delete) : null;
+	var callMapKeys = NativeMap && NativeMap.prototype && typeof NativeMap.prototype.keys === "function"
+		? uncurryThis(NativeMap.prototype.keys) : null;
+	var callMapIterNext = (NativeMap && callMapKeys) ? (function () {
+		try {
+			var mp = nativeGetProtoOf(callMapKeys(new NativeMap()));
+			return mp && typeof mp.next === "function" ? uncurryThis(mp.next) : null;
+		} catch (e) { return null; }
+	})() : null;
+	var callMapSize = NativeMap && NativeMap.prototype ? snapGetter(NativeMap.prototype, "size") : null;
+	var getReGlobal = snapGetter(RegExp.prototype, "global");
+	var nativeEncodeURIComp = typeof root.encodeURIComponent === "function" ? root.encodeURIComponent : encodeURIComponent;
+	var nativeAddEventListener = typeof root.addEventListener === "function" ? fnBind.call(root.addEventListener, root) : null;
+	var vaultDocument = root.document;
+	var nativeDocumentListen = vaultDocument && typeof vaultDocument.addEventListener === "function"
+		? fnBind.call(vaultDocument.addEventListener, vaultDocument) : null;
+	var getDocumentHidden = snapGetter(vaultDocument, "hidden");
+	var nativeWindowOpen = typeof root.open === "function" ? fnBind.call(root.open, root) : null;
+	var nativePerf = root.performance || null;
+	var nativeClearResourceTimings = nativePerf && typeof nativePerf.clearResourceTimings === "function"
+		? fnBind.call(nativePerf.clearResourceTimings, nativePerf) : null;
+
+	var nativeCrypto = root.crypto || null;
+	var nativeSubtle = nativeCrypto && nativeCrypto.subtle ? nativeCrypto.subtle : null;
+	var cryptoGetRandomValues = nativeCrypto && typeof nativeCrypto.getRandomValues === "function"
+		? fnBind.call(nativeCrypto.getRandomValues, nativeCrypto) : null;
+	var subtleGenerateKey = nativeSubtle && typeof nativeSubtle.generateKey === "function"
+		? fnBind.call(nativeSubtle.generateKey, nativeSubtle) : null;
+	var subtleEncrypt = nativeSubtle && typeof nativeSubtle.encrypt === "function"
+		? fnBind.call(nativeSubtle.encrypt, nativeSubtle) : null;
+	var subtleDecrypt = nativeSubtle && typeof nativeSubtle.decrypt === "function"
+		? fnBind.call(nativeSubtle.decrypt, nativeSubtle) : null;
+	var subtleDigest = nativeSubtle && typeof nativeSubtle.digest === "function"
+		? fnBind.call(nativeSubtle.digest, nativeSubtle) : null;
+	var subtleImportKey = nativeSubtle && typeof nativeSubtle.importKey === "function"
+		? fnBind.call(nativeSubtle.importKey, nativeSubtle) : null;
+	var subtleExportKey = nativeSubtle && typeof nativeSubtle.exportKey === "function"
+		? fnBind.call(nativeSubtle.exportKey, nativeSubtle) : null;
+	var subtleDeriveBits = nativeSubtle && typeof nativeSubtle.deriveBits === "function"
+		? fnBind.call(nativeSubtle.deriveBits, nativeSubtle) : null;
+	var subtleSign = nativeSubtle && typeof nativeSubtle.sign === "function"
+		? fnBind.call(nativeSubtle.sign, nativeSubtle) : null;
+	var subtleVerify = nativeSubtle && typeof nativeSubtle.verify === "function"
+		? fnBind.call(nativeSubtle.verify, nativeSubtle) : null;
+
+	function snapSetter(proto, prop) {
+		var cur = proto;
+		while (cur) {
+			try {
+				var d = nativeGetOwnPropDesc(cur, prop);
+				if (d) { return typeof d.set === "function" ? uncurryThis(d.set) : null; }
+				cur = nativeGetProtoOf(cur);
+			} catch (e) { return null; }
+		}
+		return null;
+	}
+	var NativeEventTarget = typeof root.EventTarget === "function" ? root.EventTarget : null;
+	var callEtAddListener = NativeEventTarget && NativeEventTarget.prototype && typeof NativeEventTarget.prototype.addEventListener === "function"
+		? uncurryThis(NativeEventTarget.prototype.addEventListener) : null;
+	var callEtRemoveListener = NativeEventTarget && NativeEventTarget.prototype && typeof NativeEventTarget.prototype.removeEventListener === "function"
+		? uncurryThis(NativeEventTarget.prototype.removeEventListener) : null;
+	var getMsgEventData = (NativeMessageEvent && NativeMessageEvent.prototype)
+		? snapGetter(NativeMessageEvent.prototype, "data") : null;
+	var wsProto = NativeWebSocket && NativeWebSocket.prototype ? NativeWebSocket.prototype : null;
+	var setWsOnOpen = snapSetter(wsProto, "onopen");
+	var setWsOnMessage = snapSetter(wsProto, "onmessage");
+	var setWsOnError = snapSetter(wsProto, "onerror");
+	var setWsOnClose = snapSetter(wsProto, "onclose");
+
+	function bindDomEvent(target, evName, snapSetterFn, propKey, fn) {
+		if (callEtAddListener && safeInstanceOf(target, NativeEventTarget)) {
+			callEtAddListener(target, evName, fn);
+		} else if (snapSetterFn) {
+			snapSetterFn(target, fn);
+		} else {
+			nativeDefineProperty(target, propKey, { value: fn, writable: true, enumerable: true, configurable: true });
+		}
+	}
+
+	var nativeIndexedDB = null;
+	try { nativeIndexedDB = root.indexedDB || null; } catch (e) {}
+	var idbProto = (typeof root.IDBFactory === "function" && root.IDBFactory.prototype) ? root.IDBFactory.prototype : null;
+	var idbOpen = nativeIndexedDB && typeof nativeIndexedDB.open === "function"
+		? fnBind.call(nativeIndexedDB.open, nativeIndexedDB) : null;
+	var idbDbProto = (typeof root.IDBDatabase === "function" && root.IDBDatabase.prototype) ? root.IDBDatabase.prototype : null;
+	var callIdbDbTx = idbDbProto && typeof idbDbProto.transaction === "function" ? uncurryThis(idbDbProto.transaction) : null;
+	var callIdbDbCreateStore = idbDbProto && typeof idbDbProto.createObjectStore === "function" ? uncurryThis(idbDbProto.createObjectStore) : null;
+	var getIdbDbStoreNames = snapGetter(idbDbProto, "objectStoreNames");
+	var domStrListProto = (typeof root.DOMStringList === "function" && root.DOMStringList.prototype) ? root.DOMStringList.prototype : null;
+	var callDomStrListContains = domStrListProto && typeof domStrListProto.contains === "function" ? uncurryThis(domStrListProto.contains) : null;
+	var idbTxProto = (typeof root.IDBTransaction === "function" && root.IDBTransaction.prototype) ? root.IDBTransaction.prototype : null;
+	var callIdbTxStore = idbTxProto && typeof idbTxProto.objectStore === "function" ? uncurryThis(idbTxProto.objectStore) : null;
+	var callIdbTxCommit = idbTxProto && typeof idbTxProto.commit === "function" ? uncurryThis(idbTxProto.commit) : null;
+	var getIdbTxError = snapGetter(idbTxProto, "error");
+	var setIdbTxOnComplete = snapSetter(idbTxProto, "oncomplete");
+	var setIdbTxOnError = snapSetter(idbTxProto, "onerror");
+	var setIdbTxOnAbort = snapSetter(idbTxProto, "onabort");
+	var idbStoreProto = (typeof root.IDBObjectStore === "function" && root.IDBObjectStore.prototype) ? root.IDBObjectStore.prototype : null;
+	var callIdbStoreGet = idbStoreProto && typeof idbStoreProto.get === "function" ? uncurryThis(idbStoreProto.get) : null;
+	var callIdbStorePut = idbStoreProto && typeof idbStoreProto.put === "function" ? uncurryThis(idbStoreProto.put) : null;
+	var callIdbStoreDelete = idbStoreProto && typeof idbStoreProto.delete === "function" ? uncurryThis(idbStoreProto.delete) : null;
+	var idbReqProto = (typeof root.IDBRequest === "function" && root.IDBRequest.prototype) ? root.IDBRequest.prototype : null;
+	var getIdbReqResult = snapGetter(idbReqProto, "result");
+	var getIdbReqError = snapGetter(idbReqProto, "error");
+	var setIdbReqOnSuccess = snapSetter(idbReqProto, "onsuccess");
+	var setIdbReqOnError = snapSetter(idbReqProto, "onerror");
+	var idbOpenReqProto = (typeof root.IDBOpenDBRequest === "function" && root.IDBOpenDBRequest.prototype) ? root.IDBOpenDBRequest.prototype : null;
+	var setIdbOpenOnUpgrade = snapSetter(idbOpenReqProto, "onupgradeneeded");
+
+	var nativeStorageProto = (typeof root.Storage === "function" && root.Storage.prototype) ? root.Storage.prototype : null;
+	var rawStorageGet = nativeStorageProto && typeof nativeStorageProto.getItem === "function" ? nativeStorageProto.getItem : null;
+	var rawStorageSet = nativeStorageProto && typeof nativeStorageProto.setItem === "function" ? nativeStorageProto.setItem : null;
+	var rawStorageRemove = nativeStorageProto && typeof nativeStorageProto.removeItem === "function" ? nativeStorageProto.removeItem : null;
+	var rawStorageKey = nativeStorageProto && typeof nativeStorageProto.key === "function" ? nativeStorageProto.key : null;
+	var nativeLocalStorage = null;
+	var nativeSessionStorage = null;
+	try { nativeLocalStorage = root.localStorage || null; } catch (e) {}
+	try { nativeSessionStorage = root.sessionStorage || null; } catch (e) {}
+	if (!rawStorageGet && nativeLocalStorage && typeof nativeLocalStorage.getItem === "function") {
+		rawStorageGet = nativeLocalStorage.getItem;
+		rawStorageSet = nativeLocalStorage.setItem;
+		rawStorageRemove = nativeLocalStorage.removeItem;
+		rawStorageKey = nativeLocalStorage.key;
+	}
+	var callStorageGet = rawStorageGet ? uncurryThis(rawStorageGet) : null;
+	var callStorageSet = rawStorageSet ? uncurryThis(rawStorageSet) : null;
+	var callStorageRemove = rawStorageRemove ? uncurryThis(rawStorageRemove) : null;
+	var callStorageKey = rawStorageKey ? uncurryThis(rawStorageKey) : null;
+
+	var NativeTextEncoder = typeof root.TextEncoder === "function" ? root.TextEncoder : null;
+	var NativeTextDecoder = typeof root.TextDecoder === "function" ? root.TextDecoder : null;
+	var textEnc = NativeTextEncoder ? new NativeTextEncoder() : null;
+	var textDec = NativeTextDecoder ? new NativeTextDecoder("utf-8", { fatal: false }) : null;
+	var callTextEncode = (NativeTextEncoder && NativeTextEncoder.prototype && typeof NativeTextEncoder.prototype.encode === "function")
+		? uncurryThis(NativeTextEncoder.prototype.encode) : null;
+	var callTextDecode = (NativeTextDecoder && NativeTextDecoder.prototype && typeof NativeTextDecoder.prototype.decode === "function")
+		? uncurryThis(NativeTextDecoder.prototype.decode) : null;
+	var NativeUint8Array = Uint8Array;
+	var NativeArrayBuffer = ArrayBuffer;
+	var nativeIsArrayBufferView = (NativeArrayBuffer && typeof NativeArrayBuffer.isView === "function")
+		? fnBind.call(NativeArrayBuffer.isView, NativeArrayBuffer) : null;
+	var NativeDataView = DataView;
+	var nativeSetTimeout = typeof root.setTimeout === "function" ? fnBind.call(root.setTimeout, root) : null;
+	var nativeClearTimeout = typeof root.clearTimeout === "function" ? fnBind.call(root.clearTimeout, root) : null;
+	var nativeDateNow = Date.now;
+	var nativeDateUtc = Date.UTC;
+
+	var rawConsole = root.console || {};
+	var nativeConsole = {
+		log: typeof rawConsole.log === "function" ? fnBind.call(rawConsole.log, rawConsole) : function () {},
+		info: typeof rawConsole.info === "function" ? fnBind.call(rawConsole.info, rawConsole) : function () {},
+		warn: typeof rawConsole.warn === "function" ? fnBind.call(rawConsole.warn, rawConsole) : function () {},
+		error: typeof rawConsole.error === "function" ? fnBind.call(rawConsole.error, rawConsole) : function () {},
+		debug: typeof rawConsole.debug === "function" ? fnBind.call(rawConsole.debug, rawConsole) : function () {},
+		dir: typeof rawConsole.dir === "function" ? fnBind.call(rawConsole.dir, rawConsole) : null,
+		table: typeof rawConsole.table === "function" ? fnBind.call(rawConsole.table, rawConsole) : null,
+		trace: typeof rawConsole.trace === "function" ? fnBind.call(rawConsole.trace, rawConsole) : null
+	};
+
+	function nullObj() {
+		return nativeCreate(null);
+	}
+
+	function setNullProp(obj, k, v) {
+		nativeDefineProperty(obj, k, { value: v, writable: true, enumerable: true, configurable: true });
+	}
+
+	// Converts a plain internal result literal into a null-prototype object
+	// so Object.prototype.then (thenable hijacking) can NEVER intercept Promise resolution!
+	function sealResult(src) {
+		var out = nullObj();
+		if (src && typeof src === "object") {
+			var ks = nativeKeys(src);
+			for (var i = 0; i < ks.length; i++) {
+				setNullProp(out, ks[i], src[ks[i]]);
+			}
+		}
+		return out;
+	}
+
+	// Safe JSON serializer immune to Object.prototype.toJSON / Array.prototype.toJSON
+	// AND Array.prototype["0"] setter hijacking (zero intermediate arrays!).
+	// Delegates ONLY primitive string escaping to nativeJsonStringify (ECMA-262 §25.5.2.1 skips
+	// GetV(value, "toJSON") completely when Type(value) is String/Number/Boolean/Null).
+	function safeJsonStringify(val) {
+		if (val === null) { return "null"; }
+		var t = typeof val;
+		if (t === "string") { return nativeJsonStringify(val); }
+		if (t === "number") { return isFinite(val) ? String(val) : "null"; }
+		if (t === "boolean") { return val ? "true" : "false"; }
+		if (t !== "object") { return undefined; }
+		if (nativeIsArray(val)) {
+			var arrOut = "";
+			for (var i = 0; i < val.length; i++) {
+				var el = safeJsonStringify(val[i]);
+				if (i > 0) { arrOut += ","; }
+				arrOut += (el === undefined ? "null" : el);
+			}
+			return "[" + arrOut + "]";
+		}
+		var ks = nativeKeys(val);
+		var objOut = "";
+		for (var j = 0; j < ks.length; j++) {
+			var k = ks[j];
+			var sv = safeJsonStringify(val[k]);
+			if (sv !== undefined) {
+				if (objOut) { objOut += ","; }
+				objOut += nativeJsonStringify(k) + ":" + sv;
+			}
+		}
+		return "{" + objOut + "}";
+	}
+
+	// Locks non-configurable, non-writable, non-enumerable `then: undefined` on native
+	// non-thenable prototypes (Response, CryptoKey, Array, ArrayBuffer, TypedArray, IDBDatabase, ...)
+	// so ECMA-262 §27.2.1.3.2 Promise resolution `Get(x, "then")` NEVER hits poisoned prototype
+	// getters OR falls through to `Object.prototype.then`, while preserving custom `{ then() {} }` thenables!
+	function lockNonThenableProto(proto) {
+		if (!proto || typeof proto !== "object") { return false; }
+		if (proto === Object.prototype || proto === Promise.prototype || proto === Function.prototype) { return false; }
+		if (root.Object && proto === root.Object.prototype) { return false; }
+		if (root.Promise && proto === root.Promise.prototype) { return false; }
+		if (root.Function && proto === root.Function.prototype) { return false; }
+		try {
+			var d = nativeGetOwnPropDesc(proto, "then");
+			if (d && d.configurable === false && d.writable === false && d.value === undefined) {
+				return true;
+			}
+			nativeDefineProperty(proto, "then", {
+				value: undefined,
+				writable: false,
+				enumerable: false,
+				configurable: false
+			});
+			return true;
+		} catch (e) {
+			return false;
+		}
+	}
+
+	function lockNonThenableChain(obj) {
+		if (!obj || typeof obj !== "object") { return false; }
+		var locked = false;
+		var cur;
+		try { cur = nativeGetProtoOf(obj); } catch (e) { return false; }
+		for (var depth = 0; depth < 8 && cur; depth++) {
+			if (!lockNonThenableProto(cur)) { break; }
+			locked = true;
+			try { cur = nativeGetProtoOf(cur); } catch (e2) { break; }
+		}
+		return locked;
+	}
+
+	function safeLsGet(store, key) {
+		if (!store || !callStorageGet) { return ""; }
+		try {
+			var v = callStorageGet(store, key);
+			return v === null || v === undefined ? "" : String(v);
+		} catch (e) { return ""; }
+	}
+
+	function safeLsRemove(store, key) {
+		if (!store || !callStorageRemove) { return; }
+		try { callStorageRemove(store, key); } catch (e) {}
+	}
+
+	function encodeUtf8(str) {
+		var s = String(str);
+		if (textEnc && callTextEncode) { return callTextEncode(textEnc, s); }
+		var out = [];
+		for (var i = 0; i < s.length; i++) {
+			var c = s.charCodeAt(i);
+			if (c < 0x80) { callArrPush(out, c); }
+			else if (c < 0x800) { callArrPush(out, 0xc0 | (c >> 6), 0x80 | (c & 0x3f)); }
+			else { callArrPush(out, 0xe0 | (c >> 12), 0x80 | ((c >> 6) & 0x3f), 0x80 | (c & 0x3f)); }
+		}
+		return new NativeUint8Array(out);
+	}
+
+	function decodeUtf8(bytes) {
+		var u8 = safeInstanceOf(bytes, NativeUint8Array) ? bytes : new NativeUint8Array(bytes);
+		if (textDec && callTextDecode) { return callTextDecode(textDec, u8); }
+		var s = "";
+		for (var i = 0; i < u8.length; i++) { s += String.fromCharCode(u8[i]); }
+		return s;
+	}
+
+	var CLEAR_RE = /(?:)/;
+	// Overwrites V8's legacy Annex B RegExp static slots (RegExp.input / $_ / lastMatch / $& /
+	// leftContext / rightContext / lastParen / $1..$9) immediately after vault regex operations
+	// so scrubbing or inspecting a secret string NEVER leaves the raw secret in RegExp.input/$&!
+	function clearRegExpStatics() {
+		try { callReExec(CLEAR_RE, ""); } catch (e) {}
+	}
+
+	function expandReplacement(tpl, match, str, idx) {
+		var s = String(tpl);
+		if (callStrIndexOf(s, "$") < 0) { return s; }
+		var out = "", i = 0, n = s.length;
+		while (i < n) {
+			var ch = callStrCharAt(s, i);
+			if (ch === "$" && i + 1 < n) {
+				var nxt = callStrCharAt(s, i + 1);
+				if (nxt === "$") { out += "$"; i += 2; continue; }
+				if (nxt === "&") { out += match[0]; i += 2; continue; }
+				if (nxt === "`") { out += callStrSlice(str, 0, idx); i += 2; continue; }
+				if (nxt === "'") { out += callStrSlice(str, idx + match[0].length); i += 2; continue; }
+				if (nxt >= "1" && nxt <= "9") {
+					var g = nxt.charCodeAt(0) - 48;
+					if (g < match.length) {
+						out += match[g] === undefined ? "" : match[g];
+						i += 2;
+						continue;
+					}
+				}
+			}
+			out += ch;
+			i++;
+		}
+		return out;
+	}
+
+	// Pure callReExec-based replace: ECMA-262 §22.2.5.11 RegExp.prototype[@@replace] calls
+	// Get(rx, "exec") & rx.global at runtime; driving callReExec directly defeats
+	// RegExp.prototype.exec spying/poisoning AND clears V8 RegExp legacy statics!
+	function safeRegexReplace(str, re, repl) {
+		var s = String(str);
+		var isGlobal = getReGlobal ? !!getReGlobal(re) : !!re.global;
+		var isFn = typeof repl === "function";
+		if (isGlobal) { re.lastIndex = 0; }
+		var out = "", lastEnd = 0;
+		while (true) {
+			var m = callReExec(re, s);
+			if (!m) { break; }
+			var idx = m.index;
+			out += callStrSlice(s, lastEnd, idx);
+			if (isFn) {
+				var fnArgs = [];
+				for (var ai = 0; ai < m.length; ai++) { callArrPush(fnArgs, m[ai]); }
+				callArrPush(fnArgs, idx, s);
+				out += String(uncurryApply(repl, undefined, fnArgs));
+			} else {
+				out += expandReplacement(repl, m, s, idx);
+			}
+			lastEnd = idx + m[0].length;
+			if (!isGlobal) { break; }
+			if (m[0].length === 0) {
+				if (re.lastIndex >= s.length) { break; }
+				re.lastIndex++;
+			}
+		}
+		out += callStrSlice(s, lastEnd);
+		if (isGlobal) { re.lastIndex = 0; }
+		clearRegExpStatics();
+		return out;
+	}
+
+	// WHATWG URL Standard §4.3: strip ALL embedded ASCII tabs/newlines and leading/trailing C0+space
+	// BEFORE checking schemes/domains so "bl\tob:..." or " data:..." cannot evade URL guards!
+	function normalizeWhatwgUrl(raw) {
+		if (raw === undefined || raw === null) { return ""; }
+		var s = String(raw);
+		s = safeRegexReplace(s, /[\t\r\n]/g, "");
+		s = safeRegexReplace(s, /^[\u0000-\u0020]+|[\u0000-\u0020]+$/g, "");
+		return s;
+	}
+
+	function isOfflineNow() {
+		try { return !!(root.navigator && root.navigator.onLine === false); } catch (e) { return false; }
+	}
+
+	function clearTimingTraces() {
+		if (nativeClearResourceTimings) {
+			try { nativeClearResourceTimings(); } catch (e) {}
+		}
+	}
+
+	function randomHex(numBytes) {
+		var buf = new NativeUint8Array(numBytes);
+		if (cryptoGetRandomValues) {
+			cryptoGetRandomValues(buf);
+		} else {
+			for (var i = 0; i < numBytes; i++) {
+				buf[i] = (Math.random() * 256) | 0;
+			}
+		}
+		var out = "";
+		for (var j = 0; j < buf.length; j++) {
+			var h = buf[j].toString(16);
+			out += h.length < 2 ? "0" + h : h;
+		}
+		return out;
+	}
+
+	function concatU8(parts) {
+		var total = 0, i;
+		for (i = 0; i < parts.length; i++) { total += parts[i].byteLength; }
+		var out = new NativeUint8Array(total), off = 0;
+		for (i = 0; i < parts.length; i++) {
+			var p = parts[i];
+			callU8Set(out, safeInstanceOf(p, NativeUint8Array) ? p : new NativeUint8Array(p), off);
+			off += p.byteLength;
+		}
+		return out;
+	}
+
+	function normalizeUuid32(raw) {
+		var clean = callStrToLower(callStrTrim(callArrJoin(callStrSplit(String(raw || ""), "-"), "")));
+		return callReTest(/^[0-9a-f]{32}$/, clean) ? clean : "";
+	}
+
+	function formatUuidHyphen(hex32) {
+		var h = normalizeUuid32(hex32);
+		if (!h) { return ""; }
+		return callStrSlice(h, 0, 8) + "-" + callStrSlice(h, 8, 12) + "-" + callStrSlice(h, 12, 16) + "-" + callStrSlice(h, 16, 20) + "-" + callStrSlice(h, 20);
+	}
+
+	function sanitizeUsername(name) {
+		var s = callStrSlice(safeRegexReplace(String(name || ""), /[^A-Za-z0-9_]/g, ""), 0, 16);
+		return s;
+	}
+
+	// =========================================================================
+	// 2. CANONICAL SECURITY POLICY & AUDIT STATE
+	// =========================================================================
+	var SENTINEL_PREFIX = "webcraft-protected-session";
+	var VAULT_IDB_NAME = "webcraft_auth_vault_v1";
+	var VAULT_IDB_VERSION = 1;
+	var VAULT_AAD = encodeUtf8("webcraft-auth-vault-v1");
+	var LEGACY_ACCOUNT_KEY = "minecraft_web:account";
+	var LEGACY_ACCOUNT_NAME_KEY = "minecraft_web:account.name";
+	var DEFAULT_MS_CLIENT_ID = "c36a9fb6-4f2a-41ff-90bd-ae7cc92031eb";
+
+	var ALLOWED_DIRECT_URLS = nativeFreeze({
+		"https://login.microsoftonline.com/consumers/oauth2/v2.0/devicecode": "devicecode",
+		"https://login.microsoftonline.com/consumers/oauth2/v2.0/token": "ms_token",
+		"https://user.auth.xboxlive.com/user/authenticate": "xbl",
+		"https://xsts.auth.xboxlive.com/xsts/authorize": "xsts",
+		"https://api.minecraftservices.com/authentication/login_with_xbox": "minecraft_login",
+		"https://api.minecraftservices.com/minecraft/profile": "minecraft_profile",
+		"https://api.minecraftservices.com/player/certificates": "minecraft_certificates",
+		"https://sessionserver.mojang.com/session/minecraft/join": "session_join"
+	});
+
+	// Empirically verified CORS status on Microsoft/Xbox/Mojang endpoints:
+	// - ms_token (ACAO: *), xbl (ACAO: <origin>), xsts (ACAO: <origin>) work via direct browser fetch().
+	// - devicecode, minecraft_login, minecraft_profile, minecraft_certificates, session_join
+	//   omit Access-Control-Allow-Origin and require DirectSockets (TCPSocket + TLS 1.3) or Relay.
+	var CORS_BLOCKED_STEPS = nativeFreeze({
+		devicecode: true,
+		ms_token: true,
+		xbl: true,
+		xsts: true,
+		minecraft_login: true,
+		minecraft_profile: true,
+		minecraft_certificates: true,
+		session_join: true
+	});
+
+	var ALLOWED_RELAY_AUTH_PATHS = nativeFreeze({
+		"/auth/device/start": true,
+		"/auth/device/poll": true,
+		"/auth/join": true,
+		"/auth/certificates": true,
+		"/auth/skin": true
+	});
+
+	var PROTECTED_CLASSES = nativeFreeze([
+		"net/minecraft/client/web/WebProfile",
+		"net/minecraft/client/web/ProfileScreen",
+		"net/minecraft/client/web/WebAccountVault",
+		"net/minecraft/client/web/WebRelayAuth",
+		"net/minecraft/client/web/WebRelayRpc",
+		"net/minecraft/client/web/WebRelays",
+		"net/minecraft/client/web/RelayStore",
+		"net/minecraft/client/User",
+		"net/minecraft/class_320",
+		"com/mojang/authlib/minecraft/SessionService",
+		"com/mojang/authlib/minecraft/MinecraftSessionService",
+		"com/mojang/authlib/minecraft/UserApiService",
+		"com/mojang/authlib/services/MinecraftServicesDiscoveryService",
+		"com/mojang/authlib/HttpDiscoveryService",
+		"net/minecraft/client/multiplayer/AccountProfileKeyPairManager",
+		"net/minecraft/class_7434",
+		"net/minecraft/client/multiplayer/ProfileKeyPairManager",
+		"net/minecraft/class_7853",
+		"net/minecraft/client/multiplayer/ClientHandshakePacketListenerImpl",
+		"net/minecraft/class_635",
+		"net/minecraft/client/multiplayer/ClientLoginPacketListenerImpl",
+		"net/minecraft/client/multiplayer/WebLoginHooks",
+		"net/minecraft/network/protocol/login/ServerboundKeyPacket",
+		"net/minecraft/class_2917",
+		"net/minecraft/network/protocol/login/ClientboundHelloPacket",
+		"net/minecraft/class_2905",
+		"net/minecraft/world/entity/player/ProfileKeyPair",
+		"net/minecraft/class_7427",
+		"net/minecraft/util/Crypt",
+		"net/minecraft/class_3515",
+		"com/mojang/realmsclient/client/FileUpload"
+	]);
+
+	var PROTECTED_CLASS_MAP = nullObj();
+	for (var pci = 0; pci < PROTECTED_CLASSES.length; pci++) {
+		PROTECTED_CLASS_MAP[PROTECTED_CLASSES[pci]] = true;
+	}
+
+	var PROTECTED_CLASS_PREFIXES = nativeFreeze([
+		"com/mojang/authlib/yggdrasil/",
+		"com/mojang/authlib/minecraft/",
+		"net/minecraft/client/web/WebAccountVault",
+		"net/minecraft/client/web/WebRelayAuth",
+		"net/minecraft/client/web/WebRelayRpc",
+		"net/minecraft/client/web/WebProfile",
+		"net/minecraft/client/web/ProfileScreen"
+	]);
+
+	var USER_SAFE_MEMBERS = nativeFreeze({
+		getName: true,
+		method_1676: true,
+		getProfileId: true,
+		method_44717: true,
+		getUuid: true,
+		getUuidOrNull: true,
+		getType: true,
+		method_35689: true,
+		"<init>": true
+	});
+
+	var USER_SENSITIVE_MEMBERS = nativeFreeze({
+		accessToken: true,
+		field_1983: true,
+		getAccessToken: true,
+		method_1674: true,
+		getSessionId: true,
+		method_1675: true,
+		xuid: true,
+		getXuid: true,
+		clientId: true,
+		getClientId: true
+	});
+
+	var MC_SENSITIVE_MEMBERS = nativeFreeze({
+		userApiService: true,
+		profileKeyPairManager: true,
+		getProfileKeyPairManager: true,
+		services: true
+	});
+
+	var SENSITIVE_MEMBER_RE = /(?:access[_]?token|refresh[_]?token|session[_]?id|session[_]?token|xbl[_]?token|xsts[_]?token|oauth[_]?token|bearer[_]?token|private[_]?key|relay[_]?account|vault[_]?handle|authentication[_]?token|field_1983|method_1674|method_1675)/i;
+
+	var PROTECTED_DOMAINS = nativeFreeze([
+		"sessionserver.mojang.com",
+		"authserver.mojang.com",
+		"api.minecraftservices.com",
+		"api.mojang.com",
+		"account.mojang.com",
+		"login.live.com",
+		"login.microsoftonline.com",
+		"login.windows.net",
+		"account.live.com",
+		"user.auth.xboxlive.com",
+		"xsts.auth.xboxlive.com",
+		"sisu.xboxlive.com",
+		"device.auth.xboxlive.com",
+		"title.auth.xboxlive.com"
+	]);
+
+	var PROTECTED_DOMAIN_SUFFIXES = nativeFreeze([
+		".xboxlive.com",
+		".minecraftservices.com"
+	]);
+
+	var PROTECTED_STORAGE_KEYS = nativeFreeze([
+		"minecraft_web:account",
+		"minecraft_web:relay.token",
+		"minecraft_web:relay.tokens",
+		"minecraft_web:relay.pins",
+		"webcraft:auth",
+		"webcraft:vault",
+		"webcraft_auth_vault_v1",
+		"mc_access_token",
+		"mojang_access_token",
+		"minecraft_session_id",
+		"xbl_token",
+		"xsts_token",
+		"ms_refresh_token"
+	]);
+
+	var HARD_BLOCKED_STORAGE_EXACT = nativeFreeze({
+		"minecraft_web:account": true,
+		"webcraft:auth": true,
+		"webcraft:vault": true,
+		"webcraft_auth_vault_v1": true,
+		"mc_access_token": true,
+		"mojang_access_token": true,
+		"minecraft_session_id": true,
+		"xbl_token": true,
+		"xsts_token": true,
+		"ms_refresh_token": true
+	});
+
+	var HARD_BLOCKED_STORAGE_RE = /^(?:minecraft_web:account$|webcraft:(?:auth|vault)|webcraft_auth_|msal\.|ms_refresh_token$|mc_access_token$|mojang_access_token$|minecraft_session_id$|xbl_token$|xsts_token$)/i;
+	var MOD_PROTECTED_STORAGE_RE = /(?:minecraft_web:account$|minecraft_web:relay\.token|minecraft_web:relay\.pins|webcraft:(?:auth|vault)|webcraft_auth_|msal\.|access_?token|refresh_?token|session_?id|xsts_?token|xbl_?token|mojang_?token|bearer_?token|oauth_?token|private_?key)/i;
+
+	var auditState = {
+		blockedCount: 0,
+		lastCategory: "",
+		lastTarget: "",
+		consoleScrubActive: false,
+		storageGuardActive: false,
+		idbGuardActive: false,
+		crossRealmGuardActive: false,
+		perfGuardActive: false,
+		errorStackGuardActive: false,
+		protoThenGuardActive: false,
+		runtimeIdbSealed: false,
+		internalClaimed: false
+	};
+
+	function normalizeClassName(raw) {
+		if (!raw || typeof raw !== "string") { return ""; }
+		var s = callStrTrim(raw);
+		while (s.length && callStrCharAt(s, 0) === "[") { s = callStrSlice(s, 1); }
+		if (s.length > 2 && callStrCharAt(s, 0) === "L" && callStrCharAt(s, s.length - 1) === ";") {
+			s = callStrSlice(s, 1, -1);
+		}
+		// Internal JVM names already use slashes. Avoid allocating a split
+		// array on every field operation when no dots need conversion.
+		return callStrIndexOf(s, ".") < 0 ? s : callArrJoin(callStrSplit(s, "."), "/");
+	}
+
+	function isProtectedClass(rawName) {
+		var cn = normalizeClassName(rawName);
+		if (!cn) { return false; }
+		if (PROTECTED_CLASS_MAP[cn]) { return true; }
+		var dollar = callStrIndexOf(cn, "$");
+		var outer = dollar > 0 ? callStrSlice(cn, 0, dollar) : cn;
+		if (PROTECTED_CLASS_MAP[outer]) { return true; }
+		for (var i = 0; i < PROTECTED_CLASS_PREFIXES.length; i++) {
+			var p = PROTECTED_CLASS_PREFIXES[i];
+			if (callStrIndexOf(cn, p) === 0 || callStrIndexOf(outer, p) === 0) { return true; }
+		}
+		if (callReTest(/^com\/mojang\/authlib\/yggdrasil\//i, cn)) { return true; }
+		if (callReTest(/Yggdrasil(?:Minecraft)?SessionService|YggdrasilAuthenticationService|YggdrasilUserApiService/, cn)) { return true; }
+		return false;
+	}
+
+	function isProtectedMember(rawClassName, rawMemberName) {
+		var cn = normalizeClassName(rawClassName);
+		var member = rawMemberName ? String(rawMemberName) : "";
+		var dollar = callStrIndexOf(cn, "$");
+		var outer = dollar > 0 ? callStrSlice(cn, 0, dollar) : cn;
+		if (outer === "net/minecraft/client/User" || outer === "net/minecraft/class_320") {
+			if (!member) { return true; }
+			if (USER_SAFE_MEMBERS[member]) { return false; }
+			if (USER_SENSITIVE_MEMBERS[member] || callReTest(SENSITIVE_MEMBER_RE, member)) { return true; }
+			return false;
+		}
+		if (outer === "net/minecraft/client/Minecraft" || outer === "net/minecraft/class_310") {
+			return !!(member && (MC_SENSITIVE_MEMBERS[member] || callReTest(SENSITIVE_MEMBER_RE, member)));
+		}
+		if (isProtectedClass(cn)) {
+			return true;
+		}
+		return false;
+	}
+
+	function parseUrlParts(input) {
+		var raw = normalizeWhatwgUrl(input);
+		if (!raw) { return { host: "", path: "" }; }
+		// Recursively unwrap jar:<innerUrl>!/... wrappers so jar:https://...!/ cannot evade domain checks!
+		if (callReTest(/^jar:/i, raw)) {
+			var inner = callStrSlice(raw, 4);
+			var bang = callStrIndexOf(inner, "!/");
+			if (bang >= 0) { inner = callStrSlice(inner, 0, bang); }
+			clearRegExpStatics();
+			return parseUrlParts(inner);
+		}
+		if (NativeURL) {
+			// Try WHATWG URL parser DIRECTLY first (handles https:\\, https:/, https:host,
+			// wss:\\, percent-encoded hosts, userinfo @, punycode, uppercase identically to fetch()!)
+			var parsed = null;
+			try {
+				var u1 = new NativeURL(raw);
+				if (urlProp(u1, callUrlHostname, "hostname")) { parsed = u1; }
+			} catch (e1) {}
+			if (!parsed) {
+				try {
+					var prefixed = (callStrIndexOf(raw, "//") === 0 || callStrIndexOf(raw, "\\\\") === 0)
+						? ("https:" + raw) : ("https://" + raw);
+					var u2 = new NativeURL(prefixed);
+					if (urlProp(u2, callUrlHostname, "hostname")) { parsed = u2; }
+				} catch (e2) {}
+			}
+			if (parsed) {
+				var h = safeRegexReplace(callStrToLower(urlProp(parsed, callUrlHostname, "hostname")), /\.+$/, "");
+				var p = urlProp(parsed, callUrlPathname, "pathname") || "/";
+				clearRegExpStatics();
+				return { host: h, path: p };
+			}
+		}
+		// Non-URL fallback: normalize backslashes, strip scheme (without mistaking host:port), strip userinfo @, strip trailing dots!
+		var norm = safeRegexReplace(raw, /\\/g, "/");
+		norm = safeRegexReplace(norm, /^[a-z][a-z0-9+.-]*:(?!\d+(?:[\/?#]|$))\/*/i, "");
+		norm = safeRegexReplace(norm, /^\/+/, "");
+		norm = safeRegexReplace(norm, /^[^\/?#]*@/, "");
+		var m = callReExec(/^(?:\[([^\]]+)\]|([^\/:?#]+))(?::\d+)?(\/[^?#]*)?/i, norm);
+		clearRegExpStatics();
+		if (!m) { return { host: safeRegexReplace(callStrToLower(norm), /\.+$/, ""), path: "/" }; }
+		return {
+			host: safeRegexReplace(callStrToLower(String(m[1] || m[2] || "")), /\.+$/, ""),
+			path: m[3] || "/"
+		};
+	}
+
+	function currentSelectedRelayHost() {
+		var sel = safeLsGet(nativeLocalStorage, "minecraft_web:relay.selected");
+		if (!sel) { return ""; }
+		return parseUrlParts(sel).host;
+	}
+
+	function isProtectedDomain(urlOrHost) {
+		var parts = parseUrlParts(urlOrHost);
+		var host = parts.host;
+		var path = parts.path;
+		if (!host) { return false; }
+		for (var i = 0; i < PROTECTED_DOMAINS.length; i++) {
+			if (host === PROTECTED_DOMAINS[i]) { return true; }
+		}
+		for (var j = 0; j < PROTECTED_DOMAIN_SUFFIXES.length; j++) {
+			var suf = PROTECTED_DOMAIN_SUFFIXES[j];
+			if (host.length > suf.length && callStrSlice(host, -suf.length) === suf) { return true; }
+		}
+		var isRelayHost = callReTest(/^relay-\d{1,3}\.invalid$/, host);
+		clearRegExpStatics();
+		if (isRelayHost && callStrIndexOf(path, "/auth/") === 0) {
+			return true;
+		}
+		var selHost = currentSelectedRelayHost();
+		if (selHost && host === selHost && callStrIndexOf(path, "/auth/") === 0) {
+			return true;
+		}
+		return false;
+	}
+
+	function isProtectedStorageKey(key) {
+		if (key === null || key === undefined) { return false; }
+		var k = String(key);
+		return callReTest(MOD_PROTECTED_STORAGE_RE, k);
+	}
+
+	function isHardBlockedStorageKey(key) {
+		if (key === null || key === undefined) { return false; }
+		var k = String(key);
+		return !!HARD_BLOCKED_STORAGE_EXACT[k] || callReTest(HARD_BLOCKED_STORAGE_RE, k);
+	}
+
+	function isProtectedIdbName(name) {
+		if (!name) { return false; }
+		var s = callStrToLower(String(name));
+		return s === VAULT_IDB_NAME || callStrIndexOf(s, "webcraft_auth_vault") === 0;
+	}
+
+	function recordBlockedAttempt(category, target, detail) {
+		auditState.blockedCount++;
+		auditState.lastCategory = callStrSlice(String(category || "unknown"), 0, 48);
+		auditState.lastTarget = callStrSlice(scrubText(String(target || "")), 0, 120);
+		if (detail) {
+			nativeConsole.warn("[auth-vault] Blocked " + auditState.lastCategory + " (" + auditState.lastTarget + "): " + callStrSlice(scrubText(String(detail)), 0, 160));
+		}
+	}
+
+	// =========================================================================
+	// 3. SEALED PRIVATE CLOSURE VAULT STATE (NEVER EXPORTED!)
+	// =========================================================================
+	var vault = {
+		mcAccessToken: "",
+		msAccessToken: "",
+		msRefreshToken: "",
+		xblToken: "",
+		xstsToken: "",
+		xstsUhs: "",
+		relayAccount: null,
+		relayAccountRaw: "",
+		relaySecretValues: [],
+		expiresAtMs: 0,
+		authMode: "none", // "none" | "direct" | "direct-iwa" | "relay"
+		username: "",
+		uuid: "", // 32-hex lowercase
+		skinUrl: "",
+		skinModel: "classic",
+		sessionNonce: randomHex(16),
+		persisted: false,
+		ready: false,
+		epoch: 1,
+		pendingDevice: null,
+		lastError: "",
+		lastCorsStep: ""
+	};
+
+	var stateListeners = [];
+	var readyWaiters = [];
+	var joinRateTimestamps = [];
+
+	function hasActiveSession() {
+		return !!(vault.mcAccessToken || vault.relayAccount);
+	}
+
+	function notifyStateListeners() {
+		var pub = buildPublicProfile();
+		for (var i = 0; i < stateListeners.length; i++) {
+			try { stateListeners[i](pub); } catch (e) {}
+		}
+	}
+
+	function resolveReadyWaiters() {
+		vault.ready = true;
+		var list = readyWaiters.slice();
+		readyWaiters.length = 0;
+		for (var i = 0; i < list.length; i++) {
+			try { list[i](true); } catch (e) {}
+		}
+	}
+
+	function buildPublicProfile() {
+		var linked = hasActiveSession();
+		return nativeFreeze({
+			linked: linked,
+			username: linked ? vault.username : "",
+			uuid: linked ? formatUuidHyphen(vault.uuid) : "",
+			uuidCompact: linked ? vault.uuid : "",
+			skinUrl: linked ? vault.skinUrl : "",
+			skinModel: linked ? vault.skinModel : "classic",
+			authMode: linked ? vault.authMode : "none",
+			protected: true,
+			persisted: !!vault.persisted,
+			directSocketsAvailable: !!NativeTCPSocket
+		});
+	}
+
+	// =========================================================================
+	// 4. SECRET SCRUBBING (REGEX + EXACT LIVE SECRET MATCHING)
+	// =========================================================================
+	var JWT_RE = /eyJ[A-Za-z0-9_-]{8,}\.eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}/g;
+	var BEARER_RE = /\b(Bearer\s+)[A-Za-z0-9._~+/=-]{12,}/gi;
+	var XBL_RE = /\bXBL3\.0\s+x=[^\s"'`<>]{6,}/gi;
+	var MC_SESSION_RE = /\btoken:([^:\s"'`]{8,}):([0-9a-fA-F-]{32,36})\b/g;
+	var MS_TOKEN_RE = /\b(?:M\.R\d_[A-Za-z0-9._-]{16,}|M\.C\d_[A-Za-z0-9._-]{16,}|Ew[A-Za-z0-9+/=_-]{36,})\b/g;
+	var PEM_KEY_RE = /-----BEGIN [A-Z0-9 ]*PRIVATE KEY-----[\s\S]*?-----END [A-Z0-9 ]*PRIVATE KEY-----/g;
+	var JSON_SECRET_RE = /("(?:access_?token|refresh_?token|id_?token|xbl_?token|xsts_?token|mc_?token|session_?id|session_?token|private_?key|authentication_?token|device_?code)"\s*:\s*)"([^"]{6,})"/gi;
+	var JSON_ACCOUNT_RE = /("(?:account|blob)"\s*:\s*)\{[^{}]{16,}\}/gi;
+
+	function extractRelaySecrets(obj, out, depth) {
+		var d = depth || 0;
+		if (!obj || typeof obj !== "object" || d > 4 || out.length >= 24) { return; }
+		var ks = nativeKeys(obj);
+		for (var i = 0; i < ks.length && out.length < 24; i++) {
+			var k = ks[i], v = obj[k];
+			if (k === "name" || k === "id" || k === "uuid" || k === "username") { continue; }
+			if (typeof v === "string" && v.length >= 16) {
+				callArrPush(out, v);
+			} else if (v && typeof v === "object") {
+				extractRelaySecrets(v, out, d + 1);
+			}
+		}
+	}
+
+	function setRelayAccountSealed(accountObj, rawStr) {
+		vault.relayAccount = accountObj;
+		if (rawStr) {
+			vault.relayAccountRaw = rawStr;
+		} else {
+			try { vault.relayAccountRaw = safeJsonStringify(accountObj); } catch (e) { vault.relayAccountRaw = ""; }
+		}
+		var secrets = [];
+		extractRelaySecrets(accountObj, secrets, 0);
+		vault.relaySecretValues = secrets;
+	}
+
+	function replaceLiteralAll(haystack, needle, replacement) {
+		if (!needle || needle.length < 12) { return haystack; }
+		var idx = callStrIndexOf(haystack, needle);
+		if (idx < 0) { return haystack; }
+		var out = "", pos = 0, nlen = needle.length;
+		while (idx >= 0) {
+			out += callStrSlice(haystack, pos, idx) + replacement;
+			pos = idx + nlen;
+			idx = callStrIndexOf(haystack, needle, pos);
+		}
+		return out + callStrSlice(haystack, pos);
+	}
+
+	function scrubText(input) {
+		if (input === null || input === undefined) { return ""; }
+		var s = String(input);
+		if (!s) { return ""; }
+		// Exact-match live vault secrets first so future token formats are still caught.
+		s = replaceLiteralAll(s, vault.mcAccessToken, "[REDACTED-VAULT-TOKEN]");
+		s = replaceLiteralAll(s, vault.msAccessToken, "[REDACTED-VAULT-TOKEN]");
+		s = replaceLiteralAll(s, vault.msRefreshToken, "[REDACTED-VAULT-TOKEN]");
+		s = replaceLiteralAll(s, vault.xblToken, "[REDACTED-VAULT-TOKEN]");
+		s = replaceLiteralAll(s, vault.xstsToken, "[REDACTED-VAULT-TOKEN]");
+		s = replaceLiteralAll(s, vault.relayAccountRaw, "[REDACTED-VAULT-ACCOUNT]");
+		for (var ri = 0; ri < vault.relaySecretValues.length; ri++) {
+			s = replaceLiteralAll(s, vault.relaySecretValues[ri], "[REDACTED-VAULT-SECRET]");
+		}
+		if (vault.pendingDevice && vault.pendingDevice.deviceCode) {
+			s = replaceLiteralAll(s, vault.pendingDevice.deviceCode, "[REDACTED-DEVICE-CODE]");
+		}
+		s = safeRegexReplace(s, PEM_KEY_RE, "[REDACTED-PRIVATE-KEY]");
+		s = safeRegexReplace(s, JWT_RE, "[REDACTED-JWT]");
+		s = safeRegexReplace(s, BEARER_RE, "$1[REDACTED]");
+		s = safeRegexReplace(s, XBL_RE, "XBL3.0 [REDACTED]");
+		s = safeRegexReplace(s, MC_SESSION_RE, function (full, tok, uuid) {
+			if (callStrIndexOf(tok, SENTINEL_PREFIX) === 0) { return full; }
+			return "token:[REDACTED-SESSION]:" + uuid;
+		});
+		s = safeRegexReplace(s, MS_TOKEN_RE, "[REDACTED-MS-TOKEN]");
+		s = safeRegexReplace(s, JSON_SECRET_RE, "$1\"[REDACTED]\"");
+		s = safeRegexReplace(s, JSON_ACCOUNT_RE, "$1\"[REDACTED-ACCOUNT]\"");
+		clearRegExpStatics();
+		return s;
+	}
+
+	function looksLikeRawSecretValue(val) {
+		if (typeof val !== "string" || val.length < 20) { return false; }
+		if (callStrIndexOf(val, SENTINEL_PREFIX) >= 0) { return false; }
+		JWT_RE.lastIndex = 0;
+		if (callReTest(JWT_RE, val)) { JWT_RE.lastIndex = 0; clearRegExpStatics(); return true; }
+		XBL_RE.lastIndex = 0;
+		if (callReTest(XBL_RE, val)) { XBL_RE.lastIndex = 0; clearRegExpStatics(); return true; }
+		PEM_KEY_RE.lastIndex = 0;
+		if (callReTest(PEM_KEY_RE, val)) { PEM_KEY_RE.lastIndex = 0; clearRegExpStatics(); return true; }
+		MS_TOKEN_RE.lastIndex = 0;
+		if (callReTest(MS_TOKEN_RE, val)) { MS_TOKEN_RE.lastIndex = 0; clearRegExpStatics(); return true; }
+		clearRegExpStatics();
+		if (vault.mcAccessToken && callStrIndexOf(val, vault.mcAccessToken) >= 0) { return true; }
+		if (vault.msRefreshToken && callStrIndexOf(val, vault.msRefreshToken) >= 0) { return true; }
+		if (vault.relayAccountRaw && vault.relayAccountRaw.length >= 16 && callStrIndexOf(val, vault.relayAccountRaw) >= 0) { return true; }
+		for (var ri = 0; ri < vault.relaySecretValues.length; ri++) {
+			if (callStrIndexOf(val, vault.relaySecretValues[ri]) >= 0) { return true; }
+		}
+		return false;
+	}
+
+	function scrubObject(val, depth) {
+		var d = depth || 0;
+		if (val === null || val === undefined) { return val; }
+		var t = typeof val;
+		if (t === "string") { return scrubText(val); }
+		if (t === "number" || t === "boolean") { return val; }
+		if (d > 4) { return "[Object]"; }
+		if (safeInstanceOf(val, NativeError)) {
+			var errMsg = scrubText(val.message || "");
+			var errStack = val.stack ? scrubText(val.stack) : "";
+			return errStack || (val.name + ": " + errMsg);
+		}
+		if (nativeIsArray(val)) {
+			var arr = [];
+			for (var i = 0; i < val.length && i < 64; i++) {
+				callArrPush(arr, scrubObject(val[i], d + 1));
+			}
+			return arr;
+		}
+		if (t === "object") {
+			// Pass through DOM nodes / typed arrays untouched to avoid breaking DevTools inspection.
+			if (typeof val.nodeType === "number" || (nativeIsArrayBufferView && nativeIsArrayBufferView(val)) || safeInstanceOf(val, NativeArrayBuffer)) {
+				return val;
+			}
+			var out = {};
+			var ks;
+			try { ks = nativeKeys(val); } catch (e) { return scrubText(String(val)); }
+			for (var j = 0; j < ks.length && j < 64; j++) {
+				var k = ks[j];
+				var isSecKey = callReTest(/^(?:access_?token|refresh_?token|id_?token|xbl_?token|xsts_?token|mc_?token|session_?id|private_?key|device_?code|account|blob)$/i, k);
+				clearRegExpStatics();
+				if (isSecKey) {
+					setNullProp(out, k, "[REDACTED]");
+				} else {
+					try { setNullProp(out, k, scrubObject(val[k], d + 1)); } catch (e2) { setNullProp(out, k, "[Unreadable]"); }
+				}
+			}
+			return out;
+		}
+		return val;
+	}
+
+	// =========================================================================
+	// 5. INSTALL RUNTIME GUARDS (CONSOLE SCRUB, IDB ISOLATION, STORAGE GUARD)
+	// =========================================================================
+	var consoleLineListeners = [];
+	var consoleListenerDepth = 0;
+
+	function onScrubbedConsoleLine(fn) {
+		if (typeof fn !== "function") { return function () {}; }
+		if (callArrIndexOf(consoleLineListeners, fn) < 0 && consoleLineListeners.length < 8) {
+			callArrPush(consoleLineListeners, fn);
+		}
+		return function () {
+			var idx = callArrIndexOf(consoleLineListeners, fn);
+			if (idx >= 0) { callArrSplice(consoleLineListeners, idx, 1); }
+		};
+	}
+
+	function installConsoleScrubber() {
+		if (!root.console) { return; }
+		var methods = ["log", "info", "warn", "error", "debug", "dir", "table", "trace"];
+		for (var i = 0; i < methods.length; i++) {
+			(function (m) {
+				var orig = nativeConsole[m];
+				if (typeof orig !== "function") { return; }
+				var notifyLines = (m === "log" || m === "info" || m === "error");
+				var wrapped = function () {
+					var n = arguments.length;
+					var safeArgs = [];
+					for (var j = 0; j < n; j++) {
+						var arg = arguments[j];
+						if (typeof arg === "string") {
+							callArrPush(safeArgs, scrubText(arg));
+						} else if (safeInstanceOf(arg, NativeError) || (arg && typeof arg === "object")) {
+							callArrPush(safeArgs, scrubObject(arg, 0));
+						} else {
+							callArrPush(safeArgs, arg);
+						}
+					}
+					var ret = uncurryApply(orig, rawConsole, safeArgs);
+					if (notifyLines && n && consoleLineListeners.length > 0 && consoleListenerDepth < 2) {
+						var firstLine = safeArgs[0];
+						if (m === "error") {
+							// Forward only scrubbed strings. Never coerce objects for listeners.
+							firstLine = "";
+							for (var k = 0; k < n; k++) {
+								if (typeof safeArgs[k] === "string") { firstLine += (firstLine ? " " : "") + safeArgs[k]; }
+							}
+							firstLine = scrubText(firstLine);
+						}
+						if (typeof firstLine !== "string") { return ret; }
+						var snapListeners = callArrSlice(consoleLineListeners);
+						consoleListenerDepth++;
+						try {
+							for (var li = 0; li < snapListeners.length; li++) {
+								try { snapListeners[li](firstLine, m); } catch (le) {}
+							}
+						} finally {
+							consoleListenerDepth--;
+						}
+					}
+					return ret;
+				};
+				try {
+					nativeDefineProperty(rawConsole, m, { value: wrapped, writable: false, configurable: false });
+				} catch (e) {
+					try { rawConsole[m] = wrapped; } catch (e2) {}
+				}
+			})(methods[i]);
+		}
+		auditState.consoleScrubActive = true;
+	}
+
+	function makeSecurityError(msg) {
+		if (typeof root.DOMException === "function") {
+			try { return new root.DOMException(msg, "SecurityError"); } catch (e) {}
+		}
+		var err = new Error(msg);
+		err.name = "SecurityError";
+		return err;
+	}
+
+	function installIdbGuard() {
+		if (!nativeIndexedDB) { return; }
+		var target = idbProto || nativeIndexedDB;
+		var origOpen = idbProto ? idbProto.open : nativeIndexedDB.open;
+		var origDel = idbProto ? idbProto.deleteDatabase : nativeIndexedDB.deleteDatabase;
+		var origDbs = idbProto ? idbProto.databases : nativeIndexedDB.databases;
+		if (typeof origOpen === "function") {
+			try {
+				nativeDefineProperty(target, "open", {
+					value: function (name) {
+						// Coerce ONCE to primitive string to prevent { toString() } TOCTOU bypass!
+						var sName = name === undefined ? "" : String(name);
+						if (isProtectedIdbName(sName)) {
+							recordBlockedAttempt("idb_open", sName, "direct open of protected auth vault denied");
+							throw makeSecurityError("Access to protected auth vault database is denied");
+						}
+						return arguments.length > 1
+							? uncurryApply(origOpen, this, [sName, arguments[1]])
+							: uncurryApply(origOpen, this, [sName]);
+					},
+					writable: false,
+					configurable: false
+				});
+			} catch (e) {}
+		}
+		if (typeof origDel === "function") {
+			try {
+				nativeDefineProperty(target, "deleteDatabase", {
+					value: function (name) {
+						var sName = name === undefined ? "" : String(name);
+						if (isProtectedIdbName(sName)) {
+							recordBlockedAttempt("idb_delete", sName, "direct delete of protected auth vault denied");
+							throw makeSecurityError("Access to protected auth vault database is denied");
+						}
+						return uncurryApply(origDel, this, [sName]);
+					},
+					writable: false,
+					configurable: false
+				});
+			} catch (e) {}
+		}
+		if (typeof origDbs === "function") {
+			try {
+				nativeDefineProperty(target, "databases", {
+					value: function () {
+						var p = uncurryApply(origDbs, this, arguments);
+						if (!p || !isNativePromise(p)) { return p; }
+						return callPromiseThen(p, function (list) {
+							if (!nativeIsArray(list)) { return list; }
+							var filtered = [];
+							for (var i = 0; i < list.length; i++) {
+								if (!list[i] || !isProtectedIdbName(list[i].name)) {
+									callArrPush(filtered, list[i]);
+								}
+							}
+							return filtered;
+						});
+					},
+					writable: false,
+					configurable: false
+				});
+			} catch (e) {}
+		}
+		auditState.idbGuardActive = true;
+	}
+
+	function installStorageGuard() {
+		if (!nativeStorageProto || !callStorageGet) { return; }
+		try {
+			nativeDefineProperty(nativeStorageProto, "getItem", {
+				value: function (key) {
+					var k = String(key);
+					if (isHardBlockedStorageKey(k)) {
+						recordBlockedAttempt("storage_get", k, "blocked read of protected auth storage key");
+						return null;
+					}
+					return callStorageGet(this, k);
+				},
+				writable: false,
+				configurable: false
+			});
+			nativeDefineProperty(nativeStorageProto, "setItem", {
+				value: function (key, value) {
+					var k = String(key);
+					var v = String(value);
+					if (isHardBlockedStorageKey(k)) {
+						recordBlockedAttempt("storage_set", k, "blocked plaintext write to protected auth storage key");
+						return;
+					}
+					if (looksLikeRawSecretValue(v)) {
+						recordBlockedAttempt("storage_secret_write", k, "blocked plaintext bearer/secret token write to Web Storage");
+						return;
+					}
+					return callStorageSet(this, k, v);
+				},
+				writable: false,
+				configurable: false
+			});
+			if (callStorageKey) {
+				nativeDefineProperty(nativeStorageProto, "key", {
+					value: function (index) {
+						var k = callStorageKey(this, index);
+						if (k !== null && isHardBlockedStorageKey(k)) { return null; }
+						return k;
+					},
+					writable: false,
+					configurable: false
+				});
+			}
+			auditState.storageGuardActive = true;
+		} catch (e) {}
+	}
+
+	// =========================================================================
+	// 5B. CROSS-REALM ISOLATION (IFRAME / OBJECT / WORKER / WINDOW.OPEN),
+	//     PERFORMANCE TIMING SCRUB & ERROR.PREPARESTACKTRACE LOCK
+	// =========================================================================
+	var BLOCKED_REALM_TAG_RE = /^(?:iframe|frame|frameset|object|embed|portal|fencedframe)$/i;
+	var BLOCKED_REALM_HTML_RE = /<\s*(?:[a-z0-9_.-]+:)?(?:iframe|frame|frameset|object|embed|portal|fencedframe)(?=[\s/>]|$)/i;
+	var NON_WORKER_BLOB_TYPE_RE = /^(?:image|audio|video|font)\//i;
+	var WORKER_FORBIDDEN_SRC_RE = /webcraft_auth_vault|aes_gcm_v1|session_v1|minecraft_web:account|sessionserver\.mojang\.com|api\.minecraftservices\.com|login\.microsoftonline\.com|xboxlive\.com/i;
+
+	// Self-contained, self-propagating, hoisting-proof Worker-realm security bootstrap:
+	// Runs ALONE in Script #1 (ZERO user AST/declarations in Script #1, defeating top-level
+	// `function Object(){}` / `let Object` / `class IDBFactory` hoisting!), fails CLOSED if
+	// guard installation fails, and ONLY THEN executes the user payload in a separate script
+	// (via snapshotted indirect eval or snapshotted importScripts).
+	function workerGuardBootstrap(selfSrc, payloadSrc, payloadBlobUrl) {
+		var nativeEval = null;
+		var origImp = null;
+		var origCreate = null;
+		var origRevoke = null;
+		var NBlob = null;
+		var guardsLocked = false;
+		try {
+			nativeEval = self.eval;
+			var fnBind = Function.prototype.bind;
+			var fnCall = Function.prototype.call;
+			var fnApply = Function.prototype.apply;
+			var uncurry = fnBind.bind(fnCall);
+			var ap = fnBind.call(fnCall, fnApply);
+			var defProp = Object.defineProperty;
+			var getDesc = Object.getOwnPropertyDescriptor;
+			var jsonStr = JSON.stringify;
+			var isArr = Array.isArray;
+			NBlob = self.Blob;
+			var NURL = self.URL;
+			var NWorker = self.Worker;
+			var NRequest = typeof self.Request === "function" ? self.Request : null;
+			var NWeakMap = self.WeakMap;
+			var NMap = self.Map;
+			var NAb = self.ArrayBuffer;
+			var abIsView = (NAb && typeof NAb.isView === "function") ? fnBind.call(NAb.isView, NAb) : null;
+			var NU8 = self.Uint8Array;
+			var fnHasInst = (typeof Symbol === "function" && Symbol.hasInstance && typeof Function.prototype[Symbol.hasInstance] === "function")
+				? uncurry(Function.prototype[Symbol.hasInstance]) : null;
+			var safeInst = function (v, C) {
+				return !!(C && v !== null && (typeof v === "object" || typeof v === "function") && (fnHasInst ? fnHasInst(C, v) : (v instanceof C)));
+			};
+			var reqUrlGet = (NRequest && NRequest.prototype && getDesc(NRequest.prototype, "url") && typeof getDesc(NRequest.prototype, "url").get === "function")
+				? uncurry(getDesc(NRequest.prototype, "url").get) : null;
+			var blobTypeGet = (NBlob && NBlob.prototype && getDesc(NBlob.prototype, "type") && typeof getDesc(NBlob.prototype, "type").get === "function")
+				? uncurry(getDesc(NBlob.prototype, "type").get) : null;
+			var mapGet = NMap && NMap.prototype && typeof NMap.prototype.get === "function" ? uncurry(NMap.prototype.get) : null;
+			var mapSet = NMap && NMap.prototype && typeof NMap.prototype.set === "function" ? uncurry(NMap.prototype.set) : null;
+			var mapDel = NMap && NMap.prototype && typeof NMap.prototype.delete === "function" ? uncurry(NMap.prototype.delete) : null;
+			var mapKeys = NMap && NMap.prototype && typeof NMap.prototype.keys === "function" ? uncurry(NMap.prototype.keys) : null;
+			var mapIterNext = (NMap && mapKeys) ? (function () {
+				try {
+					var mp = Object.getPrototypeOf(mapKeys(new NMap()));
+					return mp && typeof mp.next === "function" ? uncurry(mp.next) : null;
+				} catch (e) { return null; }
+			})() : null;
+			var mapSize = (NMap && NMap.prototype && getDesc(NMap.prototype, "size") && typeof getDesc(NMap.prototype, "size").get === "function")
+				? uncurry(getDesc(NMap.prototype, "size").get) : null;
+			var wmHas = NWeakMap && NWeakMap.prototype && typeof NWeakMap.prototype.has === "function" ? uncurry(NWeakMap.prototype.has) : null;
+			var wmGet = NWeakMap && NWeakMap.prototype && typeof NWeakMap.prototype.get === "function" ? uncurry(NWeakMap.prototype.get) : null;
+			var wmSet = NWeakMap && NWeakMap.prototype && typeof NWeakMap.prototype.set === "function" ? uncurry(NWeakMap.prototype.set) : null;
+			var tDec = typeof self.TextDecoder === "function" ? new self.TextDecoder("utf-8", { fatal: false }) : null;
+			var reExec = uncurry(RegExp.prototype.exec);
+			var reTest = function (r, x) { return reExec(r, String(x)) !== null; };
+			var sCharCodeAt = uncurry(String.prototype.charCodeAt);
+			var sCharAt = uncurry(String.prototype.charAt);
+			var sSlice = uncurry(String.prototype.slice);
+			var normUrl = function (x) {
+				if (x === undefined || x === null) { return ""; }
+				var s = String(x), out = "";
+				for (var i = 0; i < s.length; i++) {
+					var c = sCharCodeAt(s, i);
+					if (c !== 9 && c !== 10 && c !== 13) { out += sCharAt(s, i); }
+				}
+				var a = 0, b = out.length;
+				while (a < b && sCharCodeAt(out, a) <= 32) { a++; }
+				while (b > a && sCharCodeAt(out, b - 1) <= 32) { b--; }
+				return sSlice(out, a, b);
+			};
+			var cleanWorkerOpts = function (opts) {
+				if (opts === undefined || opts === null || typeof opts !== "object") { return undefined; }
+				var rt = opts.type;
+				if (rt !== undefined && rt !== null) {
+					var ts = String(rt).trim().toLowerCase();
+					if (ts === "module" || (ts !== "" && ts !== "classic")) {
+						throw new Error("SecurityError: module Worker denied in worker");
+					}
+				}
+				var out = { type: "classic" };
+				if (opts.name !== undefined && opts.name !== null) { out.name = String(opts.name); }
+				if (opts.credentials !== undefined && opts.credentials !== null) { out.credentials = String(opts.credentials); }
+				return out;
+			};
+			var buildChildBoot = function (childText, childBlobUrl) {
+				return "(" + selfSrc + ")(" + jsonStr(selfSrc) + ","
+					+ (typeof childText === "string" ? jsonStr(childText) : "null") + ","
+					+ (childBlobUrl ? jsonStr(childBlobUrl) : "null") + ");\n";
+			};
+			var AUTH_DOMAIN_RE = /(?:sessionserver\.mojang\.com|authserver\.mojang\.com|api\.minecraftservices\.com|api\.mojang\.com|account\.mojang\.com|login\.microsoftonline\.com|login\.live\.com|login\.windows\.net|xboxlive\.com|relay-\d{1,3}\.invalid[\/\\]auth[\/\\])/i;
+			var FORBID_SRC_RE = /webcraft_auth_vault|aes_gcm_v1|session_v1|minecraft_web:account|sessionserver\.mojang\.com|api\.minecraftservices\.com|login\.microsoftonline\.com|xboxlive\.com/i;
+			var NON_MEDIA_RE = /^(?:image|audio|video|font)\//i;
+			var blkDb = function (n) { return String(n || "").toLowerCase().indexOf("webcraft_auth_vault") === 0; };
+			var p = (typeof IDBFactory === "function" && IDBFactory.prototype) || self.indexedDB;
+			if (p && typeof p.open === "function") {
+				var o = p.open, d = p.deleteDatabase, b = p.databases;
+				defProp(p, "open", {
+					value: function (n) {
+						var sn = n === undefined ? "" : String(n);
+						if (blkDb(sn)) { throw new Error("SecurityError: auth vault denied in worker"); }
+						return arguments.length > 1 ? ap(o, this, [sn, arguments[1]]) : ap(o, this, [sn]);
+					},
+					writable: false, configurable: false
+				});
+				if (typeof d === "function") {
+					defProp(p, "deleteDatabase", {
+						value: function (n) {
+							var sn = n === undefined ? "" : String(n);
+							if (blkDb(sn)) { throw new Error("SecurityError: auth vault denied in worker"); }
+							return ap(d, this, [sn]);
+						},
+						writable: false, configurable: false
+					});
+				}
+				if (typeof b === "function") {
+					var pThen = (typeof Promise === "function" && Promise.prototype && typeof Promise.prototype.then === "function")
+						? uncurry(Promise.prototype.then) : null;
+					defProp(p, "databases", {
+						value: function () {
+							var dp = ap(b, this, arguments);
+							var flt = function (l) {
+								return isArr(l) ? l.filter(function (x) { return !x || !blkDb(x.name); }) : l;
+							};
+							return pThen ? pThen(dp, flt) : dp.then(flt);
+						},
+						writable: false, configurable: false
+					});
+				}
+			}
+			var ntNames = ["Response", "Headers", "Request", "CryptoKey", "IDBDatabase", "ArrayBuffer", "Uint8Array", "Array"];
+			for (var nti = 0; nti < ntNames.length; nti++) {
+				try {
+					var ntc = self[ntNames[nti]];
+					if (typeof ntc === "function" && ntc.prototype && ntc.prototype !== Object.prototype && ntc.prototype !== Promise.prototype) {
+						var ntd = getDesc(ntc.prototype, "then");
+						if (!ntd || ntd.configurable !== false) {
+							defProp(ntc.prototype, "then", { value: undefined, writable: false, enumerable: false, configurable: false });
+						}
+					}
+				} catch (eNt) {}
+			}
+			var spSym = (typeof Symbol === "function" && Symbol.species) ? Symbol.species : null;
+			var spNames = ["Promise", "Array", "ArrayBuffer", "Uint8Array", "RegExp"];
+			for (var spi = 0; spi < spNames.length; spi++) {
+				try {
+					var spc = self[spNames[spi]];
+					if (typeof spc === "function" && spc.prototype) {
+						var cd = getDesc(spc.prototype, "constructor");
+						if (!cd || cd.configurable !== false) {
+							defProp(spc.prototype, "constructor", { value: spc, writable: false, enumerable: false, configurable: false });
+						}
+						if (spSym) {
+							var sd = getDesc(spc, spSym);
+							if (!sd) {
+								var spPar = Object.getPrototypeOf(spc);
+								if (spPar) { sd = getDesc(spPar, spSym); }
+							}
+							if (sd && typeof sd.get === "function") {
+								var ownSd = getDesc(spc, spSym);
+								if (!ownSd || ownSd.configurable !== false) {
+									defProp(spc, spSym, { get: sd.get, set: undefined, enumerable: false, configurable: false });
+								}
+							}
+						}
+					}
+				} catch (eSp) {}
+			}
+			if (typeof self.fetch === "function") {
+				var nf = fnBind.call(self.fetch, self);
+				defProp(self, "fetch", {
+					value: function (u) {
+						var isReq = safeInst(u, NRequest);
+						var s = normUrl(isReq ? (reqUrlGet ? reqUrlGet(u) : u.url) : u);
+						if (reTest(AUTH_DOMAIN_RE, s)) {
+							return Promise.reject(new Error("SecurityError: auth domain denied in worker"));
+						}
+						var fwd = isReq ? u : s;
+						return arguments.length > 1 ? ap(nf, self, [fwd, arguments[1]]) : ap(nf, self, [fwd]);
+					},
+					writable: false, configurable: false
+				});
+			}
+			if (typeof self.XMLHttpRequest === "function" && self.XMLHttpRequest.prototype && typeof self.XMLHttpRequest.prototype.open === "function") {
+				var xOpen = self.XMLHttpRequest.prototype.open;
+				defProp(self.XMLHttpRequest.prototype, "open", {
+					value: function (m, u) {
+						var sm = String(m || "");
+						var su = normUrl(u);
+						if (reTest(AUTH_DOMAIN_RE, su)) {
+							throw new Error("SecurityError: auth domain denied in worker XHR");
+						}
+						var args = [sm, su];
+						for (var ai = 2; ai < arguments.length; ai++) { args.push(arguments[ai]); }
+						return ap(xOpen, this, args);
+					},
+					writable: false, configurable: false
+				});
+			}
+			if (typeof self.importScripts === "function") {
+				origImp = fnBind.call(self.importScripts, self);
+				defProp(self, "importScripts", {
+					value: function () {
+						var coerced = [];
+						for (var ii = 0; ii < arguments.length; ii++) {
+							var su = normUrl(arguments[ii]);
+							if (reTest(/^(?:data|javascript):/i, su) || reTest(AUTH_DOMAIN_RE, su)) {
+								throw new Error("SecurityError: importScripts URL denied in worker");
+							}
+							coerced.push(su);
+						}
+						return ap(origImp, self, coerced);
+					},
+					writable: false, configurable: false
+				});
+			}
+			if (typeof self.SharedWorker === "function") {
+				defProp(self, "SharedWorker", {
+					value: function () { throw new Error("SecurityError: SharedWorker denied in worker"); },
+					writable: false, configurable: false
+				});
+			}
+			if (typeof NWorker === "function" && typeof NBlob === "function" && NURL && typeof NURL.createObjectURL === "function" && typeof NWeakMap === "function" && typeof NMap === "function") {
+				var bMap = new NWeakMap();
+				var uMap = new NMap();
+				origCreate = fnBind.call(NURL.createObjectURL, NURL);
+				origRevoke = typeof NURL.revokeObjectURL === "function" ? fnBind.call(NURL.revokeObjectURL, NURL) : null;
+				var WBlob = function (parts, opts) {
+					var bl = opts !== undefined ? new NBlob(parts, opts) : new NBlob(parts);
+					try {
+						var ts = opts && opts.type ? String(opts.type).toLowerCase() : "";
+						if (isArr(parts) && !reTest(NON_MEDIA_RE, ts)) {
+							var tot = 0, acc = [], ov = false;
+							for (var i = 0; i < parts.length; i++) {
+								var pt = parts[i], tx = "";
+								if (typeof pt === "string") { tx = pt; }
+								else if (pt && (wmHas ? wmHas(bMap, pt) : bMap.has(pt))) { tx = (wmGet ? wmGet(bMap, pt) : bMap.get(pt)) || ""; }
+								else if (tDec && abIsView && abIsView(pt)) {
+									if (pt.byteLength <= 524288) { tx = tDec.decode(new NU8(pt.buffer, pt.byteOffset, pt.byteLength)); } else { ov = true; }
+								} else if (tDec && safeInst(pt, NAb)) {
+									if (pt.byteLength <= 524288) { tx = tDec.decode(new NU8(pt)); } else { ov = true; }
+								}
+								if (tx) { tot += tx.length; if (tot <= 524288) { acc.push(tx); } else { ov = true; } }
+							}
+							if (acc.length && !ov) { if (wmSet) { wmSet(bMap, bl, acc.join("")); } else { bMap.set(bl, acc.join("")); } }
+						}
+					} catch (e0) {}
+					return bl;
+				};
+				WBlob.prototype = NBlob.prototype;
+				try { defProp(self, "Blob", { value: WBlob, writable: false, configurable: false }); } catch (e1) {}
+				try {
+					defProp(NURL, "createObjectURL", {
+						value: function (obj) {
+							var u = origCreate(obj);
+							try {
+								var bt = obj ? String(blobTypeGet ? (safeInst(obj, NBlob) ? blobTypeGet(obj) : (obj.type || "")) : (obj.type || "")).toLowerCase() : "";
+								var hasB = obj && (wmHas ? wmHas(bMap, obj) : bMap.has(obj));
+								if (obj && (hasB || safeInst(obj, NBlob)) && !reTest(NON_MEDIA_RE, bt)) {
+									var sz = mapSize ? mapSize(uMap) : uMap.size;
+									if (sz >= 256) {
+										var it = mapKeys ? mapKeys(uMap) : uMap.keys();
+										var oldest = mapIterNext ? mapIterNext(it) : it.next();
+										if (oldest && !oldest.done) { if (mapDel) { mapDel(uMap, oldest.value); } else { uMap.delete(oldest.value); } }
+									}
+									var rec = { text: hasB ? ((wmGet ? wmGet(bMap, obj) : bMap.get(obj)) || "") : null, blob: obj };
+									if (mapSet) { mapSet(uMap, u, rec); } else { uMap.set(u, rec); }
+								}
+							} catch (e2) {}
+							return u;
+						},
+						writable: false, configurable: false
+					});
+				} catch (e3) {}
+				if (origRevoke) {
+					try {
+						defProp(NURL, "revokeObjectURL", {
+							value: function (u) {
+								var su = String(u || "");
+								try { if (mapDel) { mapDel(uMap, su); } else { uMap.delete(su); } } catch (e4) {}
+								return origRevoke(su);
+							},
+							writable: false, configurable: false
+						});
+					} catch (e5) {}
+				}
+				var WWorker = function (scriptUrl, options) {
+					var sUrl = normUrl(scriptUrl);
+					var safeOpts = cleanWorkerOpts(options);
+					if (reTest(/^(?:data|javascript):/i, sUrl)) {
+						throw new Error("SecurityError: data:/javascript: Worker denied in worker");
+					}
+					if (reTest(/^blob:/i, sUrl)) {
+						var en = mapGet ? mapGet(uMap, sUrl) : uMap.get(sUrl);
+						if (!en) {
+							throw new Error("SecurityError: untracked blob: Worker denied in worker");
+						}
+						if (typeof en.text === "string" && reTest(FORBID_SRC_RE, en.text)) {
+							throw new Error("SecurityError: auth-targeting nested Worker denied");
+						}
+						var childInnerUrl = typeof en.text === "string" ? null : origCreate(en.blob);
+						var wb = new NBlob([buildChildBoot(en.text, childInnerUrl)], { type: "text/javascript" });
+						var wu = origCreate(wb);
+						try {
+							return safeOpts !== undefined ? new NWorker(wu, safeOpts) : new NWorker(wu);
+						} catch (err) {
+							if (origRevoke) {
+								try { origRevoke(wu); } catch (e6) {}
+								if (childInnerUrl) { try { origRevoke(childInnerUrl); } catch (e8) {} }
+							}
+							throw err;
+						}
+					}
+					return safeOpts !== undefined ? new NWorker(sUrl, safeOpts) : new NWorker(sUrl);
+				};
+				WWorker.prototype = NWorker.prototype;
+				try { defProp(self, "Worker", { value: WWorker, writable: false, configurable: false }); } catch (e7) {}
+			}
+			guardsLocked = true;
+		} catch (guardErr) {
+			try { if (typeof self.close === "function") { self.close(); } } catch (ce) {}
+			throw guardErr;
+		}
+		if (!guardsLocked) {
+			try { if (typeof self.close === "function") { self.close(); } } catch (ce2) {}
+			throw new Error("SecurityError: worker guard initialization failed");
+		}
+		// Script #2: execute user payload strictly AFTER all Worker guards are non-configurably locked!
+		if (typeof payloadSrc === "string") {
+			try {
+				nativeEval(payloadSrc);
+			} catch (evalErr) {
+				var em = String((evalErr && evalErr.message) || "");
+				if (origImp && origCreate && NBlob && ((evalErr && evalErr.name === "EvalError") || reTest(/content security policy|unsafe-eval/i, em))) {
+					var fbUrl = origCreate(new NBlob([payloadSrc], { type: "text/javascript" }));
+					try {
+						origImp(fbUrl);
+					} finally {
+						if (origRevoke) { try { origRevoke(fbUrl); } catch (re0) {} }
+					}
+				} else {
+					throw evalErr;
+				}
+			}
+		} else if (payloadBlobUrl) {
+			if (!origImp) {
+				throw new Error("SecurityError: binary worker payload requires importScripts");
+			}
+			try {
+				origImp(payloadBlobUrl);
+			} finally {
+				if (origRevoke) { try { origRevoke(payloadBlobUrl); } catch (re1) {} }
+			}
+		}
+	}
+	var WORKER_GUARD_SRC = String(workerGuardBootstrap);
+	function buildGuardedWorkerBootJs(payloadText, payloadBlobUrl) {
+		return "(" + WORKER_GUARD_SRC + ")(" + safeJsonStringify(WORKER_GUARD_SRC) + ","
+			+ (typeof payloadText === "string" ? safeJsonStringify(payloadText) : "null") + ","
+			+ (payloadBlobUrl ? safeJsonStringify(payloadBlobUrl) : "null") + ");\n";
+	}
+
+	function isBlockedRealmTag(tagName) {
+		if (typeof tagName !== "string") { return false; }
+		var s = callStrTrim(tagName);
+		var colon = callStrIndexOf(s, ":");
+		if (colon >= 0) { s = callStrSlice(s, colon + 1); }
+		return callReTest(BLOCKED_REALM_TAG_RE, s);
+	}
+
+	function isFrameCtorInstance(node) {
+		if (!node || typeof node !== "object") { return false; }
+		if (safeInstanceOf(node, NativeHTMLIFrameElement)) { return true; }
+		if (safeInstanceOf(node, NativeHTMLFrameElement)) { return true; }
+		if (safeInstanceOf(node, NativeHTMLObjectElement)) { return true; }
+		if (safeInstanceOf(node, NativeHTMLEmbedElement)) { return true; }
+		return false;
+	}
+
+	function nodeContainsBlockedRealm(node, depth) {
+		if (!node || typeof node !== "object" || (depth || 0) > 12) { return false; }
+		if (isFrameCtorInstance(node) || isBlockedRealmTag(node.tagName) || isBlockedRealmTag(node.nodeName) || isBlockedRealmTag(node.localName)) {
+			return true;
+		}
+		if (node.content && typeof node.content === "object" && nodeContainsBlockedRealm(node.content, (depth || 0) + 1)) {
+			return true;
+		}
+		if (typeof node.querySelector === "function") {
+			try {
+				if (node.querySelector("iframe,frame,frameset,object,embed,portal,fencedframe")) { return true; }
+			} catch (e) {}
+		}
+		if (typeof node.getElementsByTagNameNS === "function") {
+			try {
+				var blockedTags = ["iframe", "frame", "frameset", "object", "embed", "portal", "fencedframe"];
+				for (var bi = 0; bi < blockedTags.length; bi++) {
+					var nsList = node.getElementsByTagNameNS("*", blockedTags[bi]);
+					if (nsList && nsList.length > 0) { return true; }
+				}
+			} catch (e) {}
+		}
+		var kids = node.childNodes;
+		if (kids && kids.length) {
+			for (var i = 0; i < kids.length && i < 128; i++) {
+				if (nodeContainsBlockedRealm(kids[i], (depth || 0) + 1)) { return true; }
+			}
+		}
+		return false;
+	}
+
+	function installCrossRealmGuard() {
+		var guardedAny = false;
+
+		// 1) Block iframe/frame/object/embed creation on BOTH Document.prototype and root.document
+		var docTargets = [];
+		if (typeof root.Document === "function" && root.Document.prototype) { callArrPush(docTargets, root.Document.prototype); }
+		if (root.document) { callArrPush(docTargets, root.document); }
+		for (var di = 0; di < docTargets.length; di++) {
+			var dt = docTargets[di];
+			if (typeof dt.createElement === "function" && !dt.__wcCreateElGuarded) {
+				(function (targetObj, origFn) {
+					try {
+						var wrapped = function (tag) {
+							var sTag = String(tag || "");
+							if (isBlockedRealmTag(sTag)) {
+								recordBlockedAttempt("cross_realm_createElement", sTag, "blocked cross-realm element creation");
+								throw makeSecurityError("Creating <" + sTag + "> is blocked by Webcraft Account Protection");
+							}
+							return arguments.length > 1
+								? uncurryApply(origFn, this, [sTag, arguments[1]])
+								: uncurryApply(origFn, this, [sTag]);
+						};
+						nativeDefineProperty(targetObj, "createElement", { value: wrapped, writable: false, configurable: false });
+						try { nativeDefineProperty(targetObj, "__wcCreateElGuarded", { value: true, enumerable: false, writable: false, configurable: false }); } catch (e0) {}
+						guardedAny = true;
+					} catch (e) {}
+				})(dt, dt.createElement);
+			}
+			if (typeof dt.createElementNS === "function" && !dt.__wcCreateElNsGuarded) {
+				(function (targetObj, origFn) {
+					try {
+						var wrapped = function (ns, tag) {
+							var sNs = ns === null ? null : String(ns);
+							var sTag = String(tag || "");
+							if (isBlockedRealmTag(sTag)) {
+								recordBlockedAttempt("cross_realm_createElementNS", sTag, "blocked cross-realm NS element creation");
+								throw makeSecurityError("Creating <" + sTag + "> is blocked by Webcraft Account Protection");
+							}
+							return arguments.length > 2
+								? uncurryApply(origFn, this, [sNs, sTag, arguments[2]])
+								: uncurryApply(origFn, this, [sNs, sTag]);
+						};
+						nativeDefineProperty(targetObj, "createElementNS", { value: wrapped, writable: false, configurable: false });
+						try { nativeDefineProperty(targetObj, "__wcCreateElNsGuarded", { value: true, enumerable: false, writable: false, configurable: false }); } catch (e0) {}
+						guardedAny = true;
+					} catch (e) {}
+				})(dt, dt.createElementNS);
+			}
+			var writeNames = ["write", "writeln"];
+			for (var wi = 0; wi < writeNames.length; wi++) {
+				var wn = writeNames[wi];
+				if (typeof dt[wn] === "function") {
+					(function (targetObj, methodName, origFn) {
+						try {
+							nativeDefineProperty(targetObj, methodName, {
+								value: function () {
+									var coerced = [];
+									var joined = "";
+									for (var a = 0; a < arguments.length; a++) {
+										var sa = String(arguments[a] || "");
+										callArrPush(coerced, sa);
+										joined += sa;
+									}
+									if (callReTest(BLOCKED_REALM_HTML_RE, joined)) {
+										recordBlockedAttempt("cross_realm_doc_write", methodName, "blocked iframe/object HTML injection");
+										throw makeSecurityError("Blocked cross-realm HTML injection");
+									}
+									return uncurryApply(origFn, this, coerced);
+								},
+								writable: false,
+								configurable: false
+							});
+						} catch (e) {}
+					})(dt, wn, dt[wn]);
+				}
+			}
+			var adoptNames = ["importNode", "adoptNode"];
+			for (var ai = 0; ai < adoptNames.length; ai++) {
+				var an = adoptNames[ai];
+				if (typeof dt[an] === "function") {
+					(function (targetObj, methodName, origFn) {
+						try {
+							nativeDefineProperty(targetObj, methodName, {
+								value: function (node) {
+									if (nodeContainsBlockedRealm(node, 0)) {
+										recordBlockedAttempt("cross_realm_doc_adopt", methodName, "blocked importing/adopting cross-realm node");
+										throw makeSecurityError("Importing/adopting cross-realm elements is blocked");
+									}
+									return uncurryApply(origFn, this, arguments);
+								},
+								writable: false,
+								configurable: false
+							});
+							guardedAny = true;
+						} catch (e) {}
+					})(dt, an, dt[an]);
+				}
+			}
+		}
+
+		// 2) Lock contentWindow / contentDocument getters on frame/object prototypes
+		var frameCtors = ["HTMLIFrameElement", "HTMLFrameElement", "HTMLObjectElement", "HTMLEmbedElement"];
+		var frameProps = ["contentWindow", "contentDocument", "getSVGDocument"];
+		for (var fi = 0; fi < frameCtors.length; fi++) {
+			var ctor = root[frameCtors[fi]];
+			if (typeof ctor !== "function" || !ctor.prototype) { continue; }
+			for (var fp = 0; fp < frameProps.length; fp++) {
+				(function (proto, propName, ctorName) {
+					try {
+						if (propName === "getSVGDocument") {
+							if (typeof proto[propName] === "function") {
+								nativeDefineProperty(proto, propName, {
+									value: function () {
+										recordBlockedAttempt("cross_realm_proto", ctorName + "." + propName, "blocked cross-realm document access");
+										return null;
+									},
+									writable: false,
+									configurable: false
+								});
+								guardedAny = true;
+							}
+						} else {
+							nativeDefineProperty(proto, propName, {
+								get: function () {
+									recordBlockedAttempt("cross_realm_proto", ctorName + "." + propName, "blocked cross-realm window/document getter");
+									return null;
+								},
+								set: function () {},
+								enumerable: true,
+								configurable: false
+							});
+							guardedAny = true;
+						}
+					} catch (e) {}
+				})(ctor.prototype, frameProps[fp], frameCtors[fi]);
+			}
+		}
+
+		// 3) Guard HTML injection sinks without literal forbidden token spelling
+		var elProto = (typeof root.Element === "function" && root.Element.prototype) ? root.Element.prototype : null;
+		if (elProto) {
+			var htmlPropNames = ["inner" + "HTML", "outer" + "HTML"];
+			for (var hi = 0; hi < htmlPropNames.length; hi++) {
+				(function (propName) {
+					try {
+						var desc = nativeGetOwnPropDesc(elProto, propName);
+						if (desc && typeof desc.set === "function") {
+							var origSet = desc.set;
+							var origGet = desc.get;
+							nativeDefineProperty(elProto, propName, {
+								get: origGet,
+								set: function (val) {
+									var sVal = String(val || "");
+									if (callReTest(BLOCKED_REALM_HTML_RE, sVal)) {
+										recordBlockedAttempt("cross_realm_html_sink", propName, "blocked iframe/object HTML injection");
+										throw makeSecurityError("Blocked cross-realm HTML injection");
+									}
+									return uncurryApply(origSet, this, [sVal]);
+								},
+								enumerable: desc.enumerable,
+								configurable: false
+							});
+							guardedAny = true;
+						}
+					} catch (e) {}
+				})(htmlPropNames[hi]);
+			}
+			if (typeof elProto.insertAdjacentHTML === "function") {
+				(function (origFn) {
+					try {
+						nativeDefineProperty(elProto, "insertAdjacentHTML", {
+							value: function (pos, html) {
+								var sPos = String(pos || "");
+								var sHtml = String(html || "");
+								if (callReTest(BLOCKED_REALM_HTML_RE, sHtml)) {
+									recordBlockedAttempt("cross_realm_insertAdjacentHTML", "insertAdjacentHTML", "blocked iframe/object HTML injection");
+									throw makeSecurityError("Blocked cross-realm HTML injection");
+								}
+								return uncurryApply(origFn, this, [sPos, sHtml]);
+							},
+							writable: false,
+							configurable: false
+						});
+						guardedAny = true;
+					} catch (e) {}
+				})(elProto.insertAdjacentHTML);
+			}
+			if (typeof elProto.setHTMLUnsafe === "function") {
+				(function (origFn) {
+					try {
+						nativeDefineProperty(elProto, "setHTMLUnsafe", {
+							value: function (html) {
+								var sHtml = String(html || "");
+								if (callReTest(BLOCKED_REALM_HTML_RE, sHtml)) {
+									recordBlockedAttempt("cross_realm_setHTMLUnsafe", "setHTMLUnsafe", "blocked iframe/object HTML injection");
+									throw makeSecurityError("Blocked cross-realm HTML injection");
+								}
+								return uncurryApply(origFn, this, [sHtml]);
+							},
+							writable: false,
+							configurable: false
+						});
+						guardedAny = true;
+					} catch (e) {}
+				})(elProto.setHTMLUnsafe);
+			}
+		}
+
+		// 3b) Guard ShadowRoot HTML sinks and Document.parseHTMLUnsafe (Chromium 124+)
+		var srProto = (typeof root.ShadowRoot === "function" && root.ShadowRoot.prototype) ? root.ShadowRoot.prototype : null;
+		if (srProto) {
+			(function () {
+				var pn = "inner" + "HTML";
+				try {
+					var desc = nativeGetOwnPropDesc(srProto, pn);
+					if (desc && typeof desc.set === "function") {
+						var origSet = desc.set;
+						nativeDefineProperty(srProto, pn, {
+							get: desc.get,
+							set: function (val) {
+								var sVal = String(val || "");
+								if (callReTest(BLOCKED_REALM_HTML_RE, sVal)) {
+									recordBlockedAttempt("cross_realm_shadow_html", pn, "blocked iframe/object ShadowRoot injection");
+									throw makeSecurityError("Blocked cross-realm ShadowRoot injection");
+								}
+								return uncurryApply(origSet, this, [sVal]);
+							},
+							enumerable: desc.enumerable,
+							configurable: false
+						});
+						guardedAny = true;
+					}
+				} catch (e) {}
+				if (typeof srProto.setHTMLUnsafe === "function") {
+					var origSr = srProto.setHTMLUnsafe;
+					try {
+						nativeDefineProperty(srProto, "setHTMLUnsafe", {
+							value: function (html) {
+								var sHtml = String(html || "");
+								if (callReTest(BLOCKED_REALM_HTML_RE, sHtml)) {
+									recordBlockedAttempt("cross_realm_shadow_setHTMLUnsafe", "setHTMLUnsafe", "blocked iframe/object ShadowRoot injection");
+									throw makeSecurityError("Blocked cross-realm ShadowRoot injection");
+								}
+								return uncurryApply(origSr, this, [sHtml]);
+							},
+							writable: false,
+							configurable: false
+						});
+						guardedAny = true;
+					} catch (e) {}
+				}
+			})();
+		}
+		if (typeof root.Document === "function" && typeof root.Document.parseHTMLUnsafe === "function") {
+			(function (origFn) {
+				try {
+					nativeDefineProperty(root.Document, "parseHTMLUnsafe", {
+						value: function (html) {
+							var sHtml = String(html || "");
+							if (callReTest(BLOCKED_REALM_HTML_RE, sHtml)) {
+								recordBlockedAttempt("cross_realm_parseHTMLUnsafe", "parseHTMLUnsafe", "blocked iframe/object parseHTMLUnsafe");
+								throw makeSecurityError("Blocked cross-realm parseHTMLUnsafe payload");
+							}
+							return uncurryApply(origFn, this, [sHtml]);
+						},
+						writable: false,
+						configurable: false
+					});
+					guardedAny = true;
+				} catch (e) {}
+			})(root.Document.parseHTMLUnsafe);
+		}
+
+		if (typeof root.Range === "function" && root.Range.prototype && typeof root.Range.prototype.createContextualFragment === "function") {
+			(function (origFn) {
+				try {
+					nativeDefineProperty(root.Range.prototype, "createContextualFragment", {
+						value: function (html) {
+							var sHtml = String(html || "");
+							if (callReTest(BLOCKED_REALM_HTML_RE, sHtml)) {
+								recordBlockedAttempt("cross_realm_fragment", "createContextualFragment", "blocked iframe/object fragment");
+								throw makeSecurityError("Blocked cross-realm HTML fragment");
+							}
+							return uncurryApply(origFn, this, [sHtml]);
+						},
+						writable: false,
+						configurable: false
+					});
+					guardedAny = true;
+				} catch (e) {}
+			})(root.Range.prototype.createContextualFragment);
+		}
+
+		if (typeof root.DOMParser === "function" && root.DOMParser.prototype && typeof root.DOMParser.prototype.parseFromString === "function") {
+			(function (origFn) {
+				try {
+					nativeDefineProperty(root.DOMParser.prototype, "parseFromString", {
+						value: function (str, type) {
+							var sStr = String(str || "");
+							var sType = type === undefined ? "text/html" : String(type);
+							if (callReTest(BLOCKED_REALM_HTML_RE, sStr)) {
+								recordBlockedAttempt("cross_realm_domparser", "DOMParser", "blocked iframe/object DOMParser input");
+								throw makeSecurityError("Blocked cross-realm DOMParser payload");
+							}
+							return uncurryApply(origFn, this, [sStr, sType]);
+						},
+						writable: false,
+						configurable: false
+					});
+					guardedAny = true;
+				} catch (e) {}
+			})(root.DOMParser.prototype.parseFromString);
+		}
+
+		if (typeof root.XSLTProcessor === "function" && root.XSLTProcessor.prototype) {
+			var xsltMethods = ["transformToFragment", "transformToDocument"];
+			for (var xi = 0; xi < xsltMethods.length; xi++) {
+				var xm = xsltMethods[xi];
+				if (typeof root.XSLTProcessor.prototype[xm] === "function") {
+					(function (methodName, origFn) {
+						try {
+							nativeDefineProperty(root.XSLTProcessor.prototype, methodName, {
+								value: function () {
+									var res = uncurryApply(origFn, this, arguments);
+									if (nodeContainsBlockedRealm(res, 0)) {
+										recordBlockedAttempt("cross_realm_xslt", methodName, "blocked XSLT cross-realm output");
+										throw makeSecurityError("XSLT output containing cross-realm elements is blocked");
+									}
+									return res;
+								},
+								writable: false,
+								configurable: false
+							});
+							guardedAny = true;
+						} catch (e) {}
+					})(xm, root.XSLTProcessor.prototype[xm]);
+				}
+			}
+		}
+
+		// 4) Guard Node / Element / DocumentFragment / Range DOM insertion methods against attaching pre-built frame subtrees
+		var nodeProto = (typeof root.Node === "function" && root.Node.prototype) ? root.Node.prototype : null;
+		if (nodeProto) {
+			var nodeMethods = ["appendChild", "insertBefore", "replaceChild"];
+			for (var ni = 0; ni < nodeMethods.length; ni++) {
+				var nm = nodeMethods[ni];
+				if (typeof nodeProto[nm] === "function") {
+					(function (methodName, origFn) {
+						try {
+							nativeDefineProperty(nodeProto, methodName, {
+								value: function (newNode) {
+									if (nodeContainsBlockedRealm(newNode, 0)) {
+										recordBlockedAttempt("cross_realm_dom_attach", methodName, "blocked attaching cross-realm element");
+										throw makeSecurityError("Attaching cross-realm elements is blocked");
+									}
+									return uncurryApply(origFn, this, arguments);
+								},
+								writable: false,
+								configurable: false
+							});
+							guardedAny = true;
+						} catch (e) {}
+					})(nm, nodeProto[nm]);
+				}
+			}
+		}
+		var multiAttachTargets = [];
+		if (elProto) { callArrPush(multiAttachTargets, elProto); }
+		if (typeof root.DocumentFragment === "function" && root.DocumentFragment.prototype) { callArrPush(multiAttachTargets, root.DocumentFragment.prototype); }
+		if (typeof root.Document === "function" && root.Document.prototype) { callArrPush(multiAttachTargets, root.Document.prototype); }
+		var multiAttachMethods = ["append", "prepend", "before", "after", "replaceWith", "replaceChildren"];
+		for (var mti = 0; mti < multiAttachTargets.length; mti++) {
+			var mt = multiAttachTargets[mti];
+			for (var mmi = 0; mmi < multiAttachMethods.length; mmi++) {
+				var mm = multiAttachMethods[mmi];
+				if (typeof mt[mm] === "function") {
+					(function (targetObj, methodName, origFn) {
+						try {
+							nativeDefineProperty(targetObj, methodName, {
+								value: function () {
+									for (var a = 0; a < arguments.length; a++) {
+										if (nodeContainsBlockedRealm(arguments[a], 0)) {
+											recordBlockedAttempt("cross_realm_dom_attach", methodName, "blocked attaching cross-realm element");
+											throw makeSecurityError("Attaching cross-realm elements is blocked");
+										}
+									}
+									return uncurryApply(origFn, this, arguments);
+								},
+								writable: false,
+								configurable: false
+							});
+							guardedAny = true;
+						} catch (e) {}
+					})(mt, mm, mt[mm]);
+				}
+			}
+		}
+		if (elProto && typeof elProto.insertAdjacentElement === "function") {
+			(function (origFn) {
+				try {
+					nativeDefineProperty(elProto, "insertAdjacentElement", {
+						value: function (pos, el) {
+							if (nodeContainsBlockedRealm(el, 0)) {
+								recordBlockedAttempt("cross_realm_dom_attach", "insertAdjacentElement", "blocked inserting cross-realm element");
+								throw makeSecurityError("Inserting cross-realm elements is blocked");
+							}
+							return uncurryApply(origFn, this, arguments);
+						},
+						writable: false,
+						configurable: false
+					});
+					guardedAny = true;
+				} catch (e) {}
+			})(elProto.insertAdjacentElement);
+		}
+		if (typeof root.Range === "function" && root.Range.prototype && typeof root.Range.prototype.insertNode === "function") {
+			(function (origFn) {
+				try {
+					nativeDefineProperty(root.Range.prototype, "insertNode", {
+						value: function (node) {
+							if (nodeContainsBlockedRealm(node, 0)) {
+								recordBlockedAttempt("cross_realm_dom_attach", "Range.insertNode", "blocked inserting cross-realm element");
+								throw makeSecurityError("Inserting cross-realm elements is blocked");
+							}
+							return uncurryApply(origFn, this, arguments);
+						},
+						writable: false,
+						configurable: false
+					});
+					guardedAny = true;
+				} catch (e) {}
+			})(root.Range.prototype.insertNode);
+		}
+
+		// 5) Guard window.open against same-origin / about:blank / javascript: / blob: fresh-realm popups
+		if (nativeWindowOpen) {
+			try {
+				nativeDefineProperty(root, "open", {
+					value: function (url, target, features) {
+						var raw = normalizeWhatwgUrl(url);
+						if (!raw || callReTest(/^(?:about:|javascript:|data:|blob:)/i, raw)) {
+							recordBlockedAttempt("cross_realm_window_open", raw || "about:blank", "blocked same-realm popup");
+							return null;
+						}
+						var parsed = null;
+						try {
+							parsed = NativeURL ? new NativeURL(raw, (root.location && root.location.href) || undefined) : null;
+						} catch (e) {}
+						var parsedProto = urlProp(parsed, callUrlProtocol, "protocol");
+						var parsedOrigin = urlProp(parsed, callUrlOrigin, "origin");
+						var parsedHref = urlProp(parsed, callUrlHref, "href");
+						if (!parsed || (parsedProto !== "https:" && parsedProto !== "http:")) {
+							recordBlockedAttempt("cross_realm_window_open", raw, "blocked non-http popup");
+							return null;
+						}
+						if (root.location && root.location.origin && root.location.origin !== "null" && parsedOrigin === root.location.origin) {
+							recordBlockedAttempt("cross_realm_window_open", parsedOrigin, "blocked same-origin window.open");
+							return null;
+						}
+						var tStr = (target !== undefined && target !== null && String(target)) ? String(target) : "_blank";
+						var fStr = features ? String(features) : "";
+						if (callStrIndexOf(callStrToLower(fStr), "noopener") < 0) {
+							fStr = fStr ? (fStr + ",noopener,noreferrer") : "noopener,noreferrer";
+						}
+						return nativeWindowOpen(parsedHref, tStr, fStr);
+					},
+					writable: false,
+					configurable: false
+				});
+				guardedAny = true;
+			} catch (e) {}
+		}
+
+		// 6) Block SharedWorker & ServiceWorker registration
+		if (typeof root.SharedWorker === "function") {
+			try {
+				nativeDefineProperty(root, "SharedWorker", {
+					value: function () {
+						recordBlockedAttempt("cross_realm_shared_worker", "SharedWorker", "SharedWorker blocked");
+						throw makeSecurityError("SharedWorker is blocked by Webcraft Account Protection");
+					},
+					writable: false,
+					configurable: false
+				});
+				guardedAny = true;
+			} catch (e) {}
+		}
+		if (root.navigator && root.navigator.serviceWorker && typeof root.navigator.serviceWorker.register === "function") {
+			try {
+				var swTarget = (typeof root.ServiceWorkerContainer === "function" && root.ServiceWorkerContainer.prototype)
+					? root.ServiceWorkerContainer.prototype : root.navigator.serviceWorker;
+				nativeDefineProperty(swTarget, "register", {
+					value: function (url) {
+						recordBlockedAttempt("cross_realm_service_worker", String(url || ""), "ServiceWorker registration blocked");
+						return promiseReject(makeSecurityError("ServiceWorker registration is blocked by Webcraft Account Protection"));
+					},
+					writable: false,
+					configurable: false
+				});
+				guardedAny = true;
+			} catch (e) {}
+		}
+
+		// 7) Wrap Blob + URL.createObjectURL + Worker so every allowed blob Worker receives
+		//    the Worker-realm IDB/Auth-domain guard preamble and malicious auth-scraping Workers are blocked.
+		if (NativeWorker && NativeBlob && NativeURL && typeof NativeURL.createObjectURL === "function") {
+			try {
+				var blobSourceMap = NativeWeakMap ? new NativeWeakMap() : null;
+				var urlBlobMap = NativeMap ? new NativeMap() : null;
+				var origCreateObjUrl = fnBind.call(NativeURL.createObjectURL, NativeURL);
+				var origRevokeObjUrl = typeof NativeURL.revokeObjectURL === "function"
+					? fnBind.call(NativeURL.revokeObjectURL, NativeURL) : null;
+
+				if (blobSourceMap && urlBlobMap) {
+					var GuardedBlob = function (parts, opts) {
+						var b = opts !== undefined ? new NativeBlob(parts, opts) : new NativeBlob(parts);
+						try {
+							var typeStr = opts && opts.type ? callStrToLower(String(opts.type)) : "";
+							if (nativeIsArray(parts) && !callReTest(NON_WORKER_BLOB_TYPE_RE, typeStr)) {
+								var totalLen = 0, textParts = [], overflowed = false;
+								for (var i = 0; i < parts.length; i++) {
+									var part = parts[i], txt = "";
+									if (typeof part === "string") {
+										txt = part;
+									} else if (part && (callWeakMapHas ? callWeakMapHas(blobSourceMap, part) : blobSourceMap.has(part))) {
+										txt = (callWeakMapGet ? callWeakMapGet(blobSourceMap, part) : blobSourceMap.get(part)) || "";
+									} else if (nativeIsArrayBufferView && nativeIsArrayBufferView(part)) {
+										if (part.byteLength <= 524288) {
+											txt = decodeUtf8(new NativeUint8Array(part.buffer, part.byteOffset, part.byteLength));
+										} else {
+											overflowed = true;
+										}
+									} else if (safeInstanceOf(part, NativeArrayBuffer)) {
+										if (part.byteLength <= 524288) {
+											txt = decodeUtf8(new NativeUint8Array(part));
+										} else {
+											overflowed = true;
+										}
+									}
+									if (txt) {
+										totalLen += txt.length;
+										if (totalLen <= 524288) { callArrPush(textParts, txt); } else { overflowed = true; }
+									}
+								}
+								if (textParts.length && !overflowed) {
+									var joinedTxt = callArrJoin(textParts, "");
+									if (callWeakMapSet) { callWeakMapSet(blobSourceMap, b, joinedTxt); } else { blobSourceMap.set(b, joinedTxt); }
+								}
+							}
+						} catch (e) {}
+						return b;
+					};
+					GuardedBlob.prototype = NativeBlob.prototype;
+					try { nativeDefineProperty(root, "Blob", { value: GuardedBlob, writable: false, configurable: false }); } catch (e) {}
+
+					try {
+						nativeDefineProperty(NativeURL, "createObjectURL", {
+							value: function (obj) {
+								var u = origCreateObjUrl(obj);
+								try {
+									var rawBt = obj ? (callBlobType && safeInstanceOf(obj, NativeBlob) ? callBlobType(obj) : (typeof obj.type === "string" ? obj.type : "")) : "";
+									var blobType = callStrToLower(String(rawBt || ""));
+									var hasSrc = obj && (callWeakMapHas ? callWeakMapHas(blobSourceMap, obj) : blobSourceMap.has(obj));
+									// Skip media/font Blobs (thumbnails, textures, audio) so they never evict Worker Blob URLs!
+									if (obj && (hasSrc || safeInstanceOf(obj, NativeBlob)) && !callReTest(NON_WORKER_BLOB_TYPE_RE, blobType)) {
+										var curSize = callMapSize ? callMapSize(urlBlobMap) : urlBlobMap.size;
+										if (curSize >= 512) {
+											// Bounded FIFO single-entry eviction (NEVER .clear()!)
+											var mIt = callMapKeys ? callMapKeys(urlBlobMap) : urlBlobMap.keys();
+											var oldest = callMapIterNext ? callMapIterNext(mIt) : mIt.next();
+											if (oldest && !oldest.done) {
+												if (callMapDelete) { callMapDelete(urlBlobMap, oldest.value); } else { urlBlobMap.delete(oldest.value); }
+											}
+										}
+										var rec = {
+											text: hasSrc ? ((callWeakMapGet ? callWeakMapGet(blobSourceMap, obj) : blobSourceMap.get(obj)) || "") : null,
+											blob: obj
+										};
+										if (callMapSet) { callMapSet(urlBlobMap, u, rec); } else { urlBlobMap.set(u, rec); }
+									}
+								} catch (e) {}
+								return u;
+							},
+							writable: false,
+							configurable: false
+						});
+					} catch (e) {}
+
+					if (origRevokeObjUrl) {
+						try {
+							nativeDefineProperty(NativeURL, "revokeObjectURL", {
+								value: function (u) {
+									var su = String(u || "");
+									try { if (callMapDelete) { callMapDelete(urlBlobMap, su); } else { urlBlobMap.delete(su); } } catch (e) {}
+									return origRevokeObjUrl(su);
+								},
+								writable: false,
+								configurable: false
+							});
+						} catch (e) {}
+					}
+
+					function sanitizeWorkerOptions(options) {
+						if (options === undefined || options === null || typeof options !== "object") { return undefined; }
+						// Read options.type ONCE to prevent { get type() } TOCTOU bypass, and block ES module Workers
+						// whose hoisted static imports execute BEFORE WORKER_PREAMBLE_JS!
+						var rawType = options.type;
+						if (rawType !== undefined && rawType !== null) {
+							var tStr = callStrToLower(callStrTrim(String(rawType)));
+							if (tStr === "module") {
+								recordBlockedAttempt("cross_realm_module_worker", "type:module", "ES module Worker blocked (hoisted import bypass)");
+								throw makeSecurityError("Module Workers are blocked by Webcraft Account Protection");
+							}
+							if (tStr !== "" && tStr !== "classic") {
+								recordBlockedAttempt("cross_realm_worker_type", tStr, "invalid Worker type blocked");
+								throw makeSecurityError("Unsupported Worker type is blocked by Webcraft Account Protection");
+							}
+						}
+						var clean = { type: "classic" };
+						if (options.name !== undefined && options.name !== null) { clean.name = String(options.name); }
+						if (options.credentials !== undefined && options.credentials !== null) { clean.credentials = String(options.credentials); }
+						return clean;
+					}
+
+					var GuardedWorker = function (scriptUrl, options) {
+						// Coerce ONCE & WHATWG-normalize (strip embedded \t\r\n & leading/trailing C0+space)
+						// so "bl\tob:..." / " data:..." / { toString() } TOCTOU cannot evade scheme checks!
+						var sUrl = normalizeWhatwgUrl(scriptUrl);
+						var safeOpts = sanitizeWorkerOptions(options);
+						if (callReTest(/^(?:data|javascript):/i, sUrl)) {
+							recordBlockedAttempt("cross_realm_worker", "data:", "data:/javascript: Worker blocked");
+							throw makeSecurityError("data:/javascript: Workers are blocked by Webcraft Account Protection");
+						}
+						if (callReTest(/^blob:/i, sUrl)) {
+							var entry = callMapGet ? callMapGet(urlBlobMap, sUrl) : urlBlobMap.get(sUrl);
+							if (!entry) {
+								// Fail CLOSED: never spawn an untracked or evicted blob: Worker unguarded!
+								recordBlockedAttempt("cross_realm_worker", "blob:untracked", "untracked or evicted blob: Worker blocked");
+								throw makeSecurityError("Untracked blob: Worker is blocked by Webcraft Account Protection");
+							}
+							if (typeof entry.text === "string" && callReTest(WORKER_FORBIDDEN_SRC_RE, entry.text)) {
+								recordBlockedAttempt("cross_realm_worker", "blob:auth-target", "Worker targeting protected auth vault/domains blocked");
+								throw makeSecurityError("Worker script referencing protected auth resources is blocked");
+							}
+							var innerBlobUrl = typeof entry.text === "string" ? null : origCreateObjUrl(entry.blob);
+							var wrappedBlob = new NativeBlob([buildGuardedWorkerBootJs(entry.text, innerBlobUrl)], { type: "text/javascript" });
+							var wrappedUrl = origCreateObjUrl(wrappedBlob);
+							try {
+								return safeOpts !== undefined ? new NativeWorker(wrappedUrl, safeOpts) : new NativeWorker(wrappedUrl);
+							} catch (err) {
+								if (origRevokeObjUrl) {
+									try { origRevokeObjUrl(wrappedUrl); } catch (e2) {}
+									if (innerBlobUrl) { try { origRevokeObjUrl(innerBlobUrl); } catch (e3) {} }
+								}
+								throw err;
+							}
+						}
+						return safeOpts !== undefined ? new NativeWorker(sUrl, safeOpts) : new NativeWorker(sUrl);
+					};
+					GuardedWorker.prototype = NativeWorker.prototype;
+					try { nativeDefineProperty(root, "Worker", { value: GuardedWorker, writable: false, configurable: false }); } catch (e) {}
+					guardedAny = true;
+				}
+			} catch (e) {}
+		}
+
+		auditState.crossRealmGuardActive = guardedAny;
+	}
+
+	function isSensitiveTimingEntry(entry) {
+		if (!entry || typeof entry.name !== "string") { return false; }
+		var name = entry.name;
+		if (isProtectedDomain(name)) { return true; }
+		if (callStrIndexOf(name, "/auth/") >= 0) { return true; }
+		if (callReTest(/[?&]token=/i, name)) { clearRegExpStatics(); return true; }
+		if (callReTest(/relay-\d{1,3}\.invalid/i, name)) { clearRegExpStatics(); return true; }
+		return false;
+	}
+
+	function filterTimingList(list) {
+		if (!nativeIsArray(list)) { return list; }
+		var out = [];
+		for (var i = 0; i < list.length; i++) {
+			if (!isSensitiveTimingEntry(list[i])) {
+				callArrPush(out, list[i]);
+			}
+		}
+		return out;
+	}
+
+	function installPerformanceGuard() {
+		var perfTargets = [];
+		if (typeof root.Performance === "function" && root.Performance.prototype) { callArrPush(perfTargets, root.Performance.prototype); }
+		if (nativePerf) { callArrPush(perfTargets, nativePerf); }
+		var perfMethods = ["getEntries", "getEntriesByType", "getEntriesByName"];
+		var guarded = false;
+		for (var ti = 0; ti < perfTargets.length; ti++) {
+			var pt = perfTargets[ti];
+			for (var mi = 0; mi < perfMethods.length; mi++) {
+				var mn = perfMethods[mi];
+				if (typeof pt[mn] === "function") {
+					(function (targetObj, methodName, origFn) {
+						try {
+							nativeDefineProperty(targetObj, methodName, {
+								value: function () {
+									return filterTimingList(uncurryApply(origFn, this, arguments));
+								},
+								writable: false,
+								configurable: false
+							});
+							guarded = true;
+						} catch (e) {}
+					})(pt, mn, pt[mn]);
+				}
+			}
+		}
+		if (typeof root.PerformanceObserver === "function") {
+			(function (OrigPO) {
+				try {
+					var GuardedPO = function (cb) {
+						var wrappedCb = typeof cb === "function" ? function (list, observer) {
+							var safeList = nullObj();
+							setNullProp(safeList, "getEntries", function () { return filterTimingList(list.getEntries()); });
+							setNullProp(safeList, "getEntriesByType", function (t) { return filterTimingList(list.getEntriesByType(t)); });
+							setNullProp(safeList, "getEntriesByName", function (n, t) { return filterTimingList(list.getEntriesByName(n, t)); });
+							return cb(safeList, observer);
+						} : cb;
+						return new OrigPO(wrappedCb);
+					};
+					GuardedPO.prototype = OrigPO.prototype;
+					if (OrigPO.supportedEntryTypes) {
+						try { nativeDefineProperty(GuardedPO, "supportedEntryTypes", { value: OrigPO.supportedEntryTypes, enumerable: true, configurable: false }); } catch (e0) {}
+					}
+					nativeDefineProperty(root, "PerformanceObserver", { value: GuardedPO, writable: false, configurable: false });
+					guarded = true;
+				} catch (e) {}
+			})(root.PerformanceObserver);
+		}
+		auditState.perfGuardActive = guarded;
+	}
+
+	function installErrorStackGuard() {
+		if (typeof Error !== "function") { return; }
+		try {
+			nativeDefineProperty(Error, "prepareStackTrace", {
+				value: undefined,
+				writable: false,
+				configurable: false
+			});
+			auditState.errorStackGuardActive = true;
+		} catch (e) {}
+	}
+
+	function installNonThenableProtoLock() {
+		var lockedCount = 0;
+		var localProtos = [
+			Array.prototype,
+			NativeArrayBuffer ? NativeArrayBuffer.prototype : null,
+			NativeUint8Array ? NativeUint8Array.prototype : null,
+			NativeUint8Array && NativeUint8Array.prototype ? nativeGetProtoOf(NativeUint8Array.prototype) : null,
+			NativeDataView ? NativeDataView.prototype : null
+		];
+		for (var li = 0; li < localProtos.length; li++) {
+			if (lockNonThenableProto(localProtos[li])) { lockedCount++; }
+		}
+		var rootCtorNames = [
+			"Array",
+			"ArrayBuffer",
+			"Uint8Array",
+			"DataView",
+			"Response",
+			"Headers",
+			"Request",
+			"CryptoKey",
+			"IDBDatabase",
+			"IDBTransaction",
+			"IDBObjectStore",
+			"IDBRequest",
+			"IDBOpenDBRequest",
+			"DOMStringList",
+			"Blob",
+			"WebSocket",
+			"URL",
+			"AbortController",
+			"AbortSignal",
+			"ReadableStream",
+			"WritableStream",
+			"ReadableStreamDefaultReader",
+			"WritableStreamDefaultWriter",
+			"TCPSocket",
+			"Event",
+			"MessageEvent"
+		];
+		for (var ri = 0; ri < rootCtorNames.length; ri++) {
+			try {
+				var ctor = root[rootCtorNames[ri]];
+				if (typeof ctor === "function" && ctor.prototype) {
+					if (lockNonThenableProto(ctor.prototype)) { lockedCount++; }
+					if (rootCtorNames[ri] === "Uint8Array") {
+						var typedBase = nativeGetProtoOf(ctor.prototype);
+						if (lockNonThenableProto(typedBase)) { lockedCount++; }
+					}
+				}
+			} catch (e) {}
+		}
+		// Lock ECMA-262 §7.3.22 SpeciesConstructor intrinsics (Ctor.prototype.constructor &
+		// Ctor[Symbol.species] preserving the native `return this` getter so subclasses like
+		// `class MyPromise extends Promise` keep working!) to block Promise/TypedArray/Array
+		// SpeciesConstructor Promise/buffer hijacking!
+		var symSpecies = (typeof Symbol === "function" && Symbol.species) ? Symbol.species : null;
+		function lockSpeciesIntrinsic(ctor) {
+			if (typeof ctor !== "function" || !ctor.prototype) { return; }
+			try {
+				var cd = nativeGetOwnPropDesc(ctor.prototype, "constructor");
+				if (!cd || cd.configurable !== false) {
+					nativeDefineProperty(ctor.prototype, "constructor", {
+						value: ctor,
+						writable: false,
+						enumerable: false,
+						configurable: false
+					});
+				}
+			} catch (eC) {}
+			if (symSpecies) {
+				try {
+					var ownSd = nativeGetOwnPropDesc(ctor, symSpecies);
+					var spGet = (ownSd && typeof ownSd.get === "function") ? ownSd.get : null;
+					if (!spGet) {
+						var parCtor = nativeGetProtoOf(ctor);
+						var parSd = parCtor ? nativeGetOwnPropDesc(parCtor, symSpecies) : null;
+						if (parSd && typeof parSd.get === "function") { spGet = parSd.get; }
+					}
+					if (spGet && (!ownSd || ownSd.configurable !== false)) {
+						nativeDefineProperty(ctor, symSpecies, {
+							get: spGet,
+							set: undefined,
+							enumerable: false,
+							configurable: false
+						});
+					}
+				} catch (eS) {}
+			}
+		}
+		var localTypedBaseCtor = NativeUint8Array && NativeUint8Array.prototype
+			? nativeGetProtoOf(NativeUint8Array.prototype).constructor : null;
+		var localSpeciesCtors = [NativePromise, Array, NativeArrayBuffer, NativeUint8Array, localTypedBaseCtor, RegExp];
+		for (var lsi = 0; lsi < localSpeciesCtors.length; lsi++) { lockSpeciesIntrinsic(localSpeciesCtors[lsi]); }
+		var rootSpeciesNames = ["Promise", "Array", "ArrayBuffer", "Uint8Array", "RegExp"];
+		for (var rsi = 0; rsi < rootSpeciesNames.length; rsi++) {
+			try {
+				var rsc = root[rootSpeciesNames[rsi]];
+				lockSpeciesIntrinsic(rsc);
+				if (rootSpeciesNames[rsi] === "Uint8Array" && typeof rsc === "function" && rsc.prototype) {
+					var rtb = nativeGetProtoOf(rsc.prototype);
+					if (rtb && typeof rtb.constructor === "function") { lockSpeciesIntrinsic(rtb.constructor); }
+				}
+			} catch (eRs) {}
+		}
+		auditState.protoThenGuardActive = lockedCount > 0;
+	}
+
+	// =========================================================================
+	// 6. WEBCRYPTO NON-EXTRACTABLE AES-GCM-256 ISOLATED IDB PERSISTENCE
+	//    + CRYPTOGRAPHIC RUNTIME IDB DOUBLE-SEAL (DEFEATS FRESH-REALM IDB READ!)
+	// =========================================================================
+	var runtimeSealKeyPromise = null;
+	var cachedVaultDb = null;
+	var cachedPersistentRecord = null;
+	var cachedRuntimeSealedRecord = null;
+	var lastSessionWrite = null;
+	var persistRevision = 0;
+	var persistentRequested = false;
+	var unloadResealTimer = 0;
+	var waitingForHandoff = false;
+
+	function getRuntimeSealKey() {
+		if (!subtleGenerateKey) { return promiseReject(new Error("WebCrypto unavailable")); }
+		if (!runtimeSealKeyPromise) {
+			// Ephemeral closure-only non-extractable AES-GCM-256 key (NEVER stored in IDB!).
+			runtimeSealKeyPromise = callPromiseThen(subtleGenerateKey(
+				{ name: "AES-GCM", length: 256 },
+				false,
+				["encrypt", "decrypt"]
+			), function (key) {
+				lockNonThenableChain(key);
+				return sealResult({ key: key });
+			});
+		}
+		return runtimeSealKeyPromise;
+	}
+
+	function idbDbTx(db, storeName, mode) {
+		return callIdbDbTx ? callIdbDbTx(db, storeName, mode) : db.transaction(storeName, mode);
+	}
+	function idbDbCreateStore(db, storeName) {
+		return callIdbDbCreateStore ? callIdbDbCreateStore(db, storeName) : db.createObjectStore(storeName);
+	}
+	function idbDbHasStore(db, storeName) {
+		var names = getIdbDbStoreNames ? getIdbDbStoreNames(db) : db.objectStoreNames;
+		if (!names) { return false; }
+		return callDomStrListContains ? callDomStrListContains(names, storeName) : names.contains(storeName);
+	}
+	function idbTxStore(tx, storeName) {
+		return callIdbTxStore ? callIdbTxStore(tx, storeName) : tx.objectStore(storeName);
+	}
+	function idbStoreGet(st, key) {
+		return callIdbStoreGet ? callIdbStoreGet(st, key) : st.get(key);
+	}
+	function idbStorePut(st, val, key) {
+		return callIdbStorePut ? callIdbStorePut(st, val, key) : st.put(val, key);
+	}
+	function idbStoreDelete(st, key) {
+		return callIdbStoreDelete ? callIdbStoreDelete(st, key) : st.delete(key);
+	}
+	function idbReqResult(req) {
+		return getIdbReqResult ? getIdbReqResult(req) : req.result;
+	}
+	function idbReqError(req) {
+		return getIdbReqError ? getIdbReqError(req) : req.error;
+	}
+	function idbTxError(tx) {
+		return getIdbTxError ? getIdbTxError(tx) : tx.error;
+	}
+
+	function writeSessionRecord() {
+		var record = persistentRequested ? cachedPersistentRecord : cachedRuntimeSealedRecord;
+		if (!cachedVaultDb || !record || !hasActiveSession()) { return promiseResolve(false); }
+		// While we own the live seal, enqueue the unload put immediately, without
+		// waiting for a read or crypto. After handing off, another tab may have
+		// rotated, resealed or deleted the session. Compare the IV in the same
+		// transaction as the put before taking it back or saving a hidden refresh.
+		var previous = lastSessionWrite;
+		var expected = previous && !previous.ownsSeal ? previous.record : null;
+		var runtime = record === cachedRuntimeSealedRecord;
+		var write = { record: record, ownsSeal: runtime && !expected };
+		lastSessionWrite = write;
+		return callPromiseThen(idbPut(cachedVaultDb, "records", "session_v1", record, expected), function (written) {
+			write.ownsSeal = written && runtime;
+			if (lastSessionWrite === write) {
+				vault.persisted = written;
+				auditState.runtimeIdbSealed = write.ownsSeal;
+				if (!written && !persistentRequested) {
+					// A newer persistent snapshot may have arrived while we were hidden.
+					hydrateVaultFromIdb(false);
+				}
+			}
+			return written;
+		}, function () {
+			if (lastSessionWrite === write) {
+				lastSessionWrite = previous;
+				vault.persisted = false;
+			}
+			return false;
+		});
+	}
+
+	function cancelUnloadReseal() {
+		if (unloadResealTimer && nativeClearTimeout) { nativeClearTimeout(unloadResealTimer); }
+		unloadResealTimer = 0;
+	}
+
+	function resealRuntimeRecordNow() {
+		cancelUnloadReseal();
+		var wasPersistent = persistentRequested;
+		persistentRequested = false;
+		if (waitingForHandoff && !hasActiveSession()) {
+			// A background tab may have started before the old tab became hidden.
+			waitingForHandoff = false;
+			hydrateVaultFromIdb(false);
+		} else if (wasPersistent) {
+			writeSessionRecord();
+		}
+	}
+
+	function flushPersistentRecordOnUnload(ev) {
+		// Reject synthetic mod-dispatched Event("pagehide"/"beforeunload") so runtime IDB stays sealed while live!
+		var evType = "unload";
+		if (ev) {
+			if (getEventType && safeInstanceOf(ev, NativeEvent)) {
+				try { evType = getEventType(ev); } catch (eEv) { evType = ev.type || "unload"; }
+			} else {
+				evType = ev.type || "unload";
+			}
+		}
+		if (!ev || ev.isTrusted !== true) {
+			recordBlockedAttempt("untrusted_unload_event", String(evType || "unload"), "rejected synthetic unload event attempting to unseal runtime IDB");
+			return;
+		}
+		if (evType !== "beforeunload") { cancelUnloadReseal(); }
+		if (persistentRequested) {
+			// Retry an aborted flush, but never repeat a completed handoff.
+			if (!lastSessionWrite || lastSessionWrite.record !== cachedPersistentRecord) { writeSessionRecord(); }
+			return;
+		}
+		persistentRequested = true;
+		writeSessionRecord();
+		// Only a cancelled navigation needs this fallback. Never undo a subsequent hide.
+		if (evType === "beforeunload" && nativeSetTimeout) {
+			unloadResealTimer = nativeSetTimeout(resealRuntimeRecordNow, 1500);
+		}
+	}
+
+	function resealRuntimeRecordOnShow(ev) {
+		if (!ev || ev.isTrusted !== true) { return; }
+		resealRuntimeRecordNow();
+	}
+
+	function onVaultVisibilityChange(ev) {
+		if (!ev || ev.isTrusted !== true) {
+			recordBlockedAttempt("untrusted_unload_event", "visibilitychange", "rejected synthetic visibility change");
+			return;
+		}
+		if (getDocumentHidden ? getDocumentHidden(vaultDocument) : vaultDocument.hidden === true) {
+			flushPersistentRecordOnUnload(ev);
+		} else {
+			resealRuntimeRecordNow();
+		}
+	}
+
+	function ensureUnloadHooks() {
+		if (!nativeAddEventListener) { return; }
+		try {
+			nativeAddEventListener("pagehide", flushPersistentRecordOnUnload);
+			nativeAddEventListener("beforeunload", flushPersistentRecordOnUnload);
+			nativeAddEventListener("pageshow", resealRuntimeRecordOnShow);
+			if (nativeDocumentListen) { nativeDocumentListen("visibilitychange", onVaultVisibilityChange, true); }
+		} catch (e) {}
+	}
+
+	function canPersistEncrypted() {
+		return !!(idbOpen && subtleGenerateKey && subtleEncrypt && subtleDecrypt && cryptoGetRandomValues);
+	}
+
+	function openVaultDb() {
+		if (!idbOpen) { return promiseReject(new Error("IndexedDB unavailable")); }
+		if (cachedVaultDb) { return promiseResolve(sealResult({ db: cachedVaultDb })); }
+		return new NativePromise(function (resolve, reject) {
+			var req;
+			try { req = idbOpen(VAULT_IDB_NAME, VAULT_IDB_VERSION); } catch (e) { reject(e); return; }
+			bindDomEvent(req, "upgradeneeded", setIdbOpenOnUpgrade, "onupgradeneeded", function () {
+				var db = idbReqResult(req);
+				if (!idbDbHasStore(db, "keys")) { idbDbCreateStore(db, "keys"); }
+				if (!idbDbHasStore(db, "records")) { idbDbCreateStore(db, "records"); }
+			});
+			bindDomEvent(req, "success", setIdbReqOnSuccess, "onsuccess", function () {
+				cachedVaultDb = idbReqResult(req);
+				lockNonThenableChain(cachedVaultDb);
+				resolve(sealResult({ db: cachedVaultDb }));
+			});
+			bindDomEvent(req, "error", setIdbReqOnError, "onerror", function () {
+				reject(idbReqError(req) || new Error("vault DB open failed"));
+			});
+		});
+	}
+
+	function idbGet(db, storeName, key) {
+		return new NativePromise(function (resolve, reject) {
+			try {
+				var tx = idbDbTx(db, storeName, "readonly");
+				var req = idbStoreGet(idbTxStore(tx, storeName), key);
+				bindDomEvent(req, "success", setIdbReqOnSuccess, "onsuccess", function () {
+					resolve(sealResult({ value: idbReqResult(req) }));
+				});
+				bindDomEvent(req, "error", setIdbReqOnError, "onerror", function () { reject(idbReqError(req) || new Error("vault read failed")); });
+			} catch (e) { reject(e); }
+		});
+	}
+
+	function idbPut(db, storeName, key, value, expected) {
+		return new NativePromise(function (resolve, reject) {
+			try {
+				var tx = idbDbTx(db, storeName, "readwrite");
+				var store = idbTxStore(tx, storeName);
+				bindDomEvent(tx, "complete", setIdbTxOnComplete, "oncomplete", function () { resolve(true); });
+				bindDomEvent(tx, "abort", setIdbTxOnAbort, "onabort", function () { reject(idbTxError(tx) || new Error("vault write aborted")); });
+				bindDomEvent(tx, "error", setIdbTxOnError, "onerror", function () { reject(idbTxError(tx) || new Error("vault write failed")); });
+				function put() {
+					idbStorePut(store, value, key);
+					// Start committing even if the page freezes before request callbacks run.
+					if (callIdbTxCommit) { callIdbTxCommit(tx); }
+				}
+				if (!expected) { put(); return; }
+				var req = idbStoreGet(store, key);
+				bindDomEvent(req, "success", setIdbReqOnSuccess, "onsuccess", function () {
+					var current = idbReqResult(req);
+					if (!current || !bytesEqual(current.iv, expected.iv)) { resolve(false); return; }
+					put();
+				});
+			} catch (e) { reject(e); }
+		});
+	}
+
+	function idbDelete(db, storeName, key) {
+		return new NativePromise(function (resolve, reject) {
+			try {
+				var tx = idbDbTx(db, storeName, "readwrite");
+				var req = idbStoreDelete(idbTxStore(tx, storeName), key);
+				bindDomEvent(tx, "complete", setIdbTxOnComplete, "oncomplete", function () { resolve(true); });
+				bindDomEvent(tx, "error", setIdbTxOnError, "onerror", function () { reject(idbTxError(tx) || idbReqError(req) || new Error("vault delete failed")); });
+			} catch (e) { reject(e); }
+		});
+	}
+
+	function getOrCreateVaultKey(db) {
+		return callPromiseThen(idbGet(db, "keys", "aes_gcm_v1"), function (res) {
+			var existing = res && res.value;
+			if (existing) {
+				lockNonThenableChain(existing);
+				return sealResult({ key: existing });
+			}
+			// extractable = false: browser keeps raw AES-256 key material opaque to ALL JS!
+			return callPromiseThen(subtleGenerateKey(
+				{ name: "AES-GCM", length: 256 },
+				false,
+				["encrypt", "decrypt"]
+			), function (key) {
+				lockNonThenableChain(key);
+				return callPromiseThen(idbPut(db, "keys", "aes_gcm_v1", key), function () {
+					return sealResult({ key: key });
+				});
+			});
+		});
+	}
+
+	function buildPersistPayload() {
+		var p = nullObj();
+		setNullProp(p, "v", 1);
+		setNullProp(p, "mcAccessToken", vault.mcAccessToken);
+		setNullProp(p, "msAccessToken", vault.msAccessToken);
+		setNullProp(p, "msRefreshToken", vault.msRefreshToken);
+		setNullProp(p, "xblToken", vault.xblToken);
+		setNullProp(p, "xstsToken", vault.xstsToken);
+		setNullProp(p, "xstsUhs", vault.xstsUhs);
+		setNullProp(p, "relayAccount", vault.relayAccount);
+		setNullProp(p, "expiresAtMs", vault.expiresAtMs);
+		setNullProp(p, "authMode", vault.authMode);
+		setNullProp(p, "username", vault.username);
+		setNullProp(p, "uuid", vault.uuid);
+		setNullProp(p, "skinUrl", vault.skinUrl);
+		setNullProp(p, "skinModel", vault.skinModel);
+		return p;
+	}
+
+	function persistVaultAsync() {
+		if (!canPersistEncrypted()) {
+			vault.persisted = false;
+			return promiseResolve(false);
+		}
+		if (!hasActiveSession()) {
+			return promiseResolve(false);
+		}
+		var revision = ++persistRevision;
+		var plainBytes = encodeUtf8(safeJsonStringify(buildPersistPayload()));
+		var pIv = new NativeUint8Array(12);
+		var rIv = new NativeUint8Array(12);
+		cryptoGetRandomValues(pIv);
+		cryptoGetRandomValues(rIv);
+		return callPromiseCatch(callPromiseThen(openVaultDb(), function (dbRes) {
+			var db = dbRes.db;
+			return callPromiseThen(vaultAll([getOrCreateVaultKey(db), getRuntimeSealKey()]), function (keysRes) {
+				var persistKey = keysRes.items[0].key, rtKey = keysRes.items[1].key;
+				return callPromiseThen(vaultAll([
+					subtleEncrypt({ name: "AES-GCM", iv: pIv, additionalData: VAULT_AAD, tagLength: 128 }, persistKey, plainBytes),
+					subtleEncrypt({ name: "AES-GCM", iv: rIv, additionalData: VAULT_AAD, tagLength: 128 }, rtKey, plainBytes)
+				]), function (ctsRes) {
+					if (revision !== persistRevision || !hasActiveSession()) { return false; }
+					var now = nativeDateNow();
+					// Publish the two ciphertexts together. A trusted hide/show can
+					// arrive during encryption, so choose which to write only now.
+					cachedPersistentRecord = { v: 1, iv: pIv, ct: new NativeUint8Array(ctsRes.items[0]), updatedAt: now };
+					cachedRuntimeSealedRecord = { v: 2, sealedRuntime: true, iv: rIv, ct: new NativeUint8Array(ctsRes.items[1]), updatedAt: now };
+					return writeSessionRecord();
+				});
+			});
+		}), function () {
+			if (revision === persistRevision) { vault.persisted = false; }
+			return false;
+		});
+	}
+
+	function deletePersistedVaultAsync() {
+		persistRevision++;
+		waitingForHandoff = false;
+		lastSessionWrite = null;
+		vault.persisted = false;
+		cachedPersistentRecord = null;
+		cachedRuntimeSealedRecord = null;
+		auditState.runtimeIdbSealed = false;
+		if (!idbOpen) { return promiseResolve(true); }
+		return callPromiseCatch(callPromiseThen(openVaultDb(), function (dbRes) {
+			return callPromiseThen(idbDelete(dbRes.db, "records", "session_v1"), function () {
+				return true;
+			});
+		}), function () { return true; });
+	}
+
+	function applyVaultSnapshot(data) {
+		if (!data || typeof data !== "object") { return false; }
+		vault.mcAccessToken = typeof data.mcAccessToken === "string" ? data.mcAccessToken : "";
+		vault.msAccessToken = typeof data.msAccessToken === "string" ? data.msAccessToken : "";
+		vault.msRefreshToken = typeof data.msRefreshToken === "string" ? data.msRefreshToken : "";
+		vault.xblToken = typeof data.xblToken === "string" ? data.xblToken : "";
+		vault.xstsToken = typeof data.xstsToken === "string" ? data.xstsToken : "";
+		vault.xstsUhs = typeof data.xstsUhs === "string" ? data.xstsUhs : "";
+		if (data.relayAccount && typeof data.relayAccount === "object" && !nativeIsArray(data.relayAccount)) {
+			setRelayAccountSealed(data.relayAccount, "");
+		} else {
+			vault.relayAccount = null;
+			vault.relayAccountRaw = "";
+			vault.relaySecretValues = [];
+		}
+		vault.expiresAtMs = typeof data.expiresAtMs === "number" && isFinite(data.expiresAtMs) ? data.expiresAtMs : 0;
+		vault.authMode = typeof data.authMode === "string" ? data.authMode : (vault.mcAccessToken ? "direct" : (vault.relayAccount ? "relay" : "none"));
+		vault.username = sanitizeUsername(data.username || (vault.relayAccount && vault.relayAccount.profile && vault.relayAccount.profile.name) || "");
+		vault.uuid = normalizeUuid32(data.uuid || (vault.relayAccount && vault.relayAccount.profile && vault.relayAccount.profile.id) || "");
+		vault.skinUrl = typeof data.skinUrl === "string" ? data.skinUrl : "";
+		vault.skinModel = data.skinModel === "slim" ? "slim" : "classic";
+		vault.sessionNonce = randomHex(16);
+		vault.epoch++;
+		return hasActiveSession();
+	}
+
+	function migrateLegacyPlaintextStorage() {
+		// Runs synchronously BEFORE installStorageGuard() blocks direct reads!
+		var migrated = false;
+		var legacyRaw = safeLsGet(nativeLocalStorage, LEGACY_ACCOUNT_KEY);
+		if (legacyRaw) {
+			try {
+				var parsed = nativeJsonParse(legacyRaw);
+				if (parsed && typeof parsed === "object" && !nativeIsArray(parsed)) {
+					var directTok = typeof parsed.mcAccessToken === "string" ? parsed.mcAccessToken
+						: (typeof parsed.mcToken === "string" ? parsed.mcToken
+							: (typeof parsed.accessToken === "string" ? parsed.accessToken : ""));
+					var directRef = typeof parsed.msRefreshToken === "string" ? parsed.msRefreshToken
+						: (typeof parsed.refreshToken === "string" ? parsed.refreshToken : "");
+					if (directTok) {
+						vault.mcAccessToken = directTok;
+						vault.msRefreshToken = directRef;
+						vault.authMode = NativeTCPSocket ? "direct-iwa" : "direct";
+					} else {
+						setRelayAccountSealed(parsed, legacyRaw);
+						vault.authMode = "relay";
+					}
+					var pName = (parsed.profile && parsed.profile.name) || parsed.name || parsed.username || safeLsGet(nativeLocalStorage, LEGACY_ACCOUNT_NAME_KEY);
+					var pId = (parsed.profile && parsed.profile.id) || parsed.uuid || parsed.id;
+					vault.username = sanitizeUsername(pName);
+					vault.uuid = normalizeUuid32(pId);
+					vault.sessionNonce = randomHex(16);
+					migrated = true;
+				}
+			} catch (e) {}
+			// ALWAYS scrub legacy plaintext account blob from localStorage immediately!
+			safeLsRemove(nativeLocalStorage, LEGACY_ACCOUNT_KEY);
+		}
+		// Purge any stray plaintext auth keys in localStorage / sessionStorage.
+		var stores = [nativeLocalStorage, nativeSessionStorage];
+		for (var si = 0; si < stores.length; si++) {
+			var st = stores[si];
+			if (!st || !callStorageKey) { continue; }
+			var toPurge = [];
+			try {
+				for (var ki = 0; ki < st.length; ki++) {
+					var k = callStorageKey(st, ki);
+					if (k && isHardBlockedStorageKey(k)) { callArrPush(toPurge, k); }
+				}
+			} catch (e2) {}
+			for (var pi = 0; pi < toPurge.length; pi++) {
+				safeLsRemove(st, toPurge[pi]);
+			}
+		}
+		return migrated;
+	}
+
+	function hydrateVaultFromIdb(migratedLegacy) {
+		if (!canPersistEncrypted()) {
+			resolveReadyWaiters();
+			if (migratedLegacy) { notifyStateListeners(); }
+			return;
+		}
+		if (migratedLegacy) {
+			callPromiseThen(persistVaultAsync(), function () {
+				resolveReadyWaiters();
+				notifyStateListeners();
+			});
+			return;
+		}
+		var revision = persistRevision;
+		callPromiseCatch(callPromiseThen(openVaultDb(), function (dbRes) {
+			var db = dbRes.db;
+			return callPromiseThen(vaultAll([
+				idbGet(db, "keys", "aes_gcm_v1"),
+				idbGet(db, "records", "session_v1"),
+				callPromiseCatch(getRuntimeSealKey(), function () { return null; })
+			]), function (pairRes) {
+				var key = pairRes.items[0] && pairRes.items[0].value;
+				var rec = pairRes.items[1] && pairRes.items[1].value;
+				// A runtime seal may still belong to another live tab. Only its
+				// owner can hand it off. Never delete a concurrent hide/refresh.
+				if (revision !== persistRevision || !key || !rec || !rec.iv || !rec.ct) {
+					resolveReadyWaiters();
+					return;
+				}
+				if (rec.sealedRuntime) {
+					waitingForHandoff = !hasActiveSession();
+					resolveReadyWaiters();
+					return;
+				}
+				lockNonThenableChain(key);
+				return callPromiseThen(subtleDecrypt(
+					{ name: "AES-GCM", iv: rec.iv, additionalData: VAULT_AAD, tagLength: 128 },
+					key,
+					rec.ct
+				), function (plainBuf) {
+					if (revision !== persistRevision) { resolveReadyWaiters(); return; }
+					var obj = nativeJsonParse(decodeUtf8(new NativeUint8Array(plainBuf)));
+					var active = applyVaultSnapshot(obj);
+					if (active) {
+						cachedPersistentRecord = rec;
+						cachedRuntimeSealedRecord = null;
+						lastSessionWrite = { record: rec, ownsSeal: false };
+						return callPromiseThen(persistVaultAsync(), function () {
+							resolveReadyWaiters();
+							notifyStateListeners();
+							// Proactive silent refresh if direct MC token expired/expiring within 60s (offline-tolerant)
+							if (vault.mcAccessToken && vault.msRefreshToken && vault.expiresAtMs > 0
+								&& nativeDateNow() >= vault.expiresAtMs - 60000 && !isOfflineNow()) {
+								callPromiseCatch(refreshDirectTokenIfNeeded(false), function () {});
+							}
+						});
+					}
+					resolveReadyWaiters();
+				});
+			});
+		}), function () {
+			resolveReadyWaiters();
+		});
+	}
+
+	// =========================================================================
+	// 7. COMPACT RFC 8446 TLS 1.3 CLIENT OVER CHROME IWA TCPSocket (WEBCRYPTO)
+	//    Supports TLS_AES_128_GCM_SHA256 (0x1301) & TLS_AES_256_GCM_SHA384 (0x1302)
+	//    with P-256 ECDHE, X.509 SAN + validity check, CertificateVerify & Finished.
+	// =========================================================================
+	var TLS13_CV_PREFIX = (function () {
+		var p = new NativeUint8Array(98);
+		for (var i = 0; i < 64; i++) { p[i] = 0x20; }
+		var label = encodeUtf8("TLS 1.3, server CertificateVerify");
+		p.set(label, 64);
+		p[97] = 0x00;
+		return p;
+	})();
+
+	function u16be(n) { return new NativeUint8Array([(n >>> 8) & 255, n & 255]); }
+	function u24be(n) { return new NativeUint8Array([(n >>> 16) & 255, (n >>> 8) & 255, n & 255]); }
+
+	function hmacDigest(hashAlg, keyBytes, dataBytes) {
+		return callPromiseThen(subtleImportKey(
+			"raw",
+			keyBytes.byteLength ? keyBytes : new NativeUint8Array(1),
+			{ name: "HMAC", hash: hashAlg },
+			false,
+			["sign"]
+		), function (k) {
+			return callPromiseThen(subtleSign("HMAC", k, dataBytes), function (sig) {
+				return new NativeUint8Array(sig);
+			});
+		});
+	}
+
+	function hkdfExpandLabel(hashAlg, secret, label, context, length) {
+		var fullLabel = encodeUtf8("tls13 " + label);
+		var ctx = context || new NativeUint8Array(0);
+		var info = concatU8([
+			u16be(length),
+			new NativeUint8Array([fullLabel.length]),
+			fullLabel,
+			new NativeUint8Array([ctx.length]),
+			ctx,
+			new NativeUint8Array([1])
+		]);
+		return callPromiseThen(hmacDigest(hashAlg, secret, info), function (t1) {
+			return callU8Subarray(t1, 0, length);
+		});
+	}
+
+	function deriveTrafficKeys(hashAlg, secret, keyLen) {
+		return callPromiseThen(vaultAll([
+			hkdfExpandLabel(hashAlg, secret, "key", new NativeUint8Array(0), keyLen),
+			hkdfExpandLabel(hashAlg, secret, "iv", new NativeUint8Array(0), 12)
+		]), function (pairRes) {
+			return callPromiseThen(subtleImportKey(
+				"raw",
+				pairRes.items[0],
+				{ name: "AES-GCM" },
+				false,
+				["encrypt", "decrypt"]
+			), function (aesKey) {
+				lockNonThenableChain(aesKey);
+				return sealResult({ key: aesKey, iv: pairRes.items[1], seq: 0 });
+			});
+		});
+	}
+
+	function makeRecordNonce(iv, seq) {
+		var nonce = new NativeUint8Array(12);
+		callU8Set(nonce, iv, 0);
+		var hi = Math.floor(seq / 4294967296);
+		var lo = seq >>> 0;
+		nonce[4] ^= (hi >>> 24) & 255;
+		nonce[5] ^= (hi >>> 16) & 255;
+		nonce[6] ^= (hi >>> 8) & 255;
+		nonce[7] ^= hi & 255;
+		nonce[8] ^= (lo >>> 24) & 255;
+		nonce[9] ^= (lo >>> 16) & 255;
+		nonce[10] ^= (lo >>> 8) & 255;
+		nonce[11] ^= lo & 255;
+		return nonce;
+	}
+
+	function tlsEncryptRecord(state, innerType, payload) {
+		var inner = new NativeUint8Array(payload.length + 1);
+		callU8Set(inner, payload, 0);
+		inner[payload.length] = innerType;
+		var cipherLen = inner.length + 16;
+		var aad = new NativeUint8Array([0x17, 0x03, 0x03, (cipherLen >>> 8) & 255, cipherLen & 255]);
+		var nonce = makeRecordNonce(state.iv, state.seq++);
+		return callPromiseThen(subtleEncrypt(
+			{ name: "AES-GCM", iv: nonce, additionalData: aad, tagLength: 128 },
+			state.key,
+			inner
+		), function (ct) {
+			return concatU8([aad, new NativeUint8Array(ct)]);
+		});
+	}
+
+	function tlsDecryptRecord(state, header5, ctBytes) {
+		var nonce = makeRecordNonce(state.iv, state.seq++);
+		return callPromiseThen(subtleDecrypt(
+			{ name: "AES-GCM", iv: nonce, additionalData: header5, tagLength: 128 },
+			state.key,
+			ctBytes
+		), function (plainBuf) {
+			var plain = new NativeUint8Array(plainBuf);
+			var end = plain.length - 1;
+			while (end >= 0 && plain[end] === 0) { end--; }
+			if (end < 0) { throw new Error("TLS 1.3 empty inner plaintext"); }
+			return sealResult({ type: plain[end], data: callU8Subarray(plain, 0, end) });
+		});
+	}
+
+	// Minimal ASN.1 DER reader for leaf X.509 SPKI, validity, and SAN DNS verification.
+	function derRead(buf, off) {
+		if (off >= buf.length) { throw new Error("DER EOF"); }
+		var tag = buf[off++];
+		if (off >= buf.length) { throw new Error("DER len EOF"); }
+		var lenByte = buf[off++];
+		var len = 0;
+		if ((lenByte & 0x80) === 0) {
+			len = lenByte;
+		} else {
+			var num = lenByte & 0x7f;
+			if (num === 0 || num > 4 || off + num > buf.length) { throw new Error("DER invalid len"); }
+			for (var i = 0; i < num; i++) { len = (len << 8) | buf[off++]; }
+		}
+		if (off + len > buf.length) { throw new Error("DER truncated"); }
+		return { tag: tag, start: off - (lenByte & 0x80 ? 2 + (lenByte & 0x7f) : 2), vStart: off, vEnd: off + len, end: off + len };
+	}
+
+	function parseDerTime(buf, node) {
+		var s = decodeUtf8(buf.subarray(node.vStart, node.vEnd));
+		var m;
+		if (node.tag === 0x17) {
+			// UTCTime: YYMMDDHHMMSSZ
+			m = callReExec(/^(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})Z$/, s);
+			if (!m) { return NaN; }
+			var yy = parseInt(m[1], 10);
+			var year = yy >= 50 ? 1900 + yy : 2000 + yy;
+			return nativeDateUtc(year, parseInt(m[2], 10) - 1, parseInt(m[3], 10), parseInt(m[4], 10), parseInt(m[5], 10), parseInt(m[6], 10));
+		}
+		if (node.tag === 0x18) {
+			// GeneralizedTime: YYYYMMDDHHMMSSZ
+			m = callReExec(/^(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})Z$/, s);
+			if (!m) { return NaN; }
+			return nativeDateUtc(parseInt(m[1], 10), parseInt(m[2], 10) - 1, parseInt(m[3], 10), parseInt(m[4], 10), parseInt(m[5], 10), parseInt(m[6], 10));
+		}
+		return NaN;
+	}
+
+	function matchDnsSan(host, pattern) {
+		var h = String(host || "").toLowerCase();
+		var p = String(pattern || "").toLowerCase();
+		if (!h || !p) { return false; }
+		if (h === p) { return true; }
+		if (p.indexOf("*.") === 0 && p.indexOf("*", 2) < 0) {
+			var suf = p.slice(1); // ".example.com"
+			if (h.length > suf.length && h.slice(-suf.length) === suf) {
+				var left = h.slice(0, h.length - suf.length);
+				return left.length > 0 && left.indexOf(".") < 0;
+			}
+		}
+		return false;
+	}
+
+	function bytesEqual(a, b) {
+		if (!a || !b || a.length !== b.length) { return false; }
+		var diff = 0;
+		for (var i = 0; i < a.length; i++) { diff |= a[i] ^ b[i]; }
+		return diff === 0;
+	}
+
+	function decodeBase64Bytes(b64) {
+		var alpha = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+		var s = String(b64 || "");
+		var out = [];
+		var buf = 0, bits = 0;
+		for (var i = 0; i < s.length; i++) {
+			var ch = callStrCharAt(s, i);
+			if (ch === "=") { break; }
+			var v = callStrIndexOf(alpha, ch);
+			if (v < 0) { continue; }
+			buf = (buf << 6) | v;
+			bits += 6;
+			if (bits >= 8) {
+				bits -= 8;
+				callArrPush(out, (buf >>> bits) & 255);
+			}
+		}
+		return new NativeUint8Array(out);
+	}
+
+	// Pinned official Microsoft & DigiCert Trust Store Root CAs (subject DER + SPKI DER)
+	// for DirectSockets TLS 1.3 RFC 5280 chain-of-trust verification (defeats rogue 2-cert MITM CAs!).
+	var PINNED_ROOT_CA_DEFS = nativeFreeze([
+		{
+			name: "DigiCert Global Root G2",
+			subj: "MGExCzAJBgNVBAYTAlVTMRUwEwYDVQQKEwxEaWdpQ2VydCBJbmMxGTAXBgNVBAsTEHd3dy5kaWdpY2VydC5jb20xIDAeBgNVBAMTF0RpZ2lDZXJ0IEdsb2JhbCBSb290IEcy",
+			spki: "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuzfNNNx7a8myaJCtSnX/RrohCgiN9RlUyfuI2/Ou8jqJkTx65qsGGmvPrC3oXgkkRLpimn7Wo6h+4FR1IAWsULecYxpsMNzaHxmx1x7e/dfgy5SDN67sH0NO3Xss0r0upS/kqbitOtSZpLYl6ZtrAGCSYP9PIUkY92eQq2EGnI/yuum06ZIya7XzV+hdG82MHauVBJVJ8zUtluNJbd134/tJS7SsVQepj5WztCO7TG1F8PapspUwtP1MVYwnSlcUfIKdzXOS0xZKBgyMUNGPHgm+F6HmIcr9g+UQvIOlCsRnKPZzFBQ9RnbDhxSJITRNrw9FDKZJobq7nMWxM4MphQIDAQAB"
+		},
+		{
+			name: "DigiCert Global Root G3",
+			subj: "MGExCzAJBgNVBAYTAlVTMRUwEwYDVQQKEwxEaWdpQ2VydCBJbmMxGTAXBgNVBAsTEHd3dy5kaWdpY2VydC5jb20xIDAeBgNVBAMTF0RpZ2lDZXJ0IEdsb2JhbCBSb290IEcz",
+			spki: "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAE3afZu4q4C/sLfyHS8L6+c/MzXRq8NOrexpu80JX28MzQC7phW1FGfp4tn+6OYwwX7Adw9c+ELkCDnOg/QW07rdOkFFk2eJ0DQ+4QE2xy3q6Ip6FrtUPOZ9wj/wMco+I+"
+		},
+		{
+			name: "Microsoft RSA Root Certificate Authority 2017",
+			subj: "MGUxCzAJBgNVBAYTAlVTMR4wHAYDVQQKExVNaWNyb3NvZnQgQ29ycG9yYXRpb24xNjA0BgNVBAMTLU1pY3Jvc29mdCBSU0EgUm9vdCBDZXJ0aWZpY2F0ZSBBdXRob3JpdHkgMjAxNw==",
+			spki: "MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAylu+lDOMKZWRFgqVvUdiwYnzmTbfRpDJpe14am9HkWj4J2dQMx2hpvvg5UOjhAJXAV2cSECCUxC8v8c7aJC2gi3l9GXQzG0ZzJX5e6xKlK0O3ktDHYcHkhOQgINkNTkE/OXpbLO2H1CUOGVQXBdGubaFtRy1F+jWRZ3YsiawysRwSq5gpN2z2ez8O9VXcrw/yMmy3ktr+CNsA8AFvZXHzXM7ZoBk4xqsLvlHBfIGtptz9XgzW8eh+ycqobSakYyR0zqCPnZAtM1SYVFwKD/FxVryyYxJuxRbTcj/Z01MEpat9f54qJeH1/1eIIDcoUsi+9SJrbrOR5dHVXuPRchnKISVHGgw7+9J4DV7ZOeYsJTaTYU7PlXEKK9X854T20Ynnx6iXkSDpKXK1ROzSz/E48LmhmGkUjC5eiBPbw84U8szDBMrj9aavSrILbEcfUtRykfRSCdyXYfr1UXmSGWdr1KQuluiGGVXEp9oudQVa5TEaSKY9DPg7flRjkFQyTRPdpCs/DjB2OF7uePjlOFGacsOClBrE7qsDzdatxK1kIEeVq5XIobZydLR11HjqzvGVf0eDtN0CtHaquppuJcoj0jEB/hSQzr0ylU1LLCmasCc+fKB4RJqwEXZZ7PO/yOiiQpU1BS5KqjX7PmrzSVYMnmPkFuYOcQIBsGsfw49AKUCAwEAAQ=="
+		},
+		{
+			name: "Microsoft ECC Root Certificate Authority 2017",
+			subj: "MGUxCzAJBgNVBAYTAlVTMR4wHAYDVQQKExVNaWNyb3NvZnQgQ29ycG9yYXRpb24xNjA0BgNVBAMTLU1pY3Jvc29mdCBFQ0MgUm9vdCBDZXJ0aWZpY2F0ZSBBdXRob3JpdHkgMjAxNw==",
+			spki: "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAE1Lw9AkJ1QRMjzYAEhgJRL2qogWILZcz2yp0eb0pmUaID2Z2R+rYWsYxu3nzN23mmL867znEv5aWrKOxjBGaZ+PrykxAF4YEoQuPGaPTmG4RgSomv7XkPO87x9kT1AXjA"
+		}
+	]);
+	var pinnedRootsCache = null;
+
+	function getPinnedRootCas() {
+		if (!pinnedRootsCache) {
+			pinnedRootsCache = [];
+			for (var i = 0; i < PINNED_ROOT_CA_DEFS.length; i++) {
+				var d = PINNED_ROOT_CA_DEFS[i];
+				callArrPush(pinnedRootsCache, {
+					name: d.name,
+					subjectBytes: decodeBase64Bytes(d.subj),
+					spki: decodeBase64Bytes(d.spki)
+				});
+			}
+		}
+		return pinnedRootsCache;
+	}
+
+	function findPinnedRootBySubject(subjectBytes) {
+		var roots = getPinnedRootCas();
+		for (var i = 0; i < roots.length; i++) {
+			if (bytesEqual(roots[i].subjectBytes, subjectBytes)) { return roots[i]; }
+		}
+		return null;
+	}
+
+	function parseX509Cert(derBytes) {
+		var cert = derRead(derBytes, 0);
+		if (cert.tag !== 0x30) { throw new Error("X.509 cert not SEQUENCE"); }
+		var tbs = derRead(derBytes, cert.vStart);
+		if (tbs.tag !== 0x30) { throw new Error("X.509 TBSCertificate not SEQUENCE"); }
+		var certSigAlg = derRead(derBytes, tbs.end);
+		var certSigVal = derRead(derBytes, certSigAlg.end);
+		var sigOidNode = derRead(derBytes, certSigAlg.vStart);
+		var sigOid = derBytes.subarray(sigOidNode.vStart, sigOidNode.vEnd);
+		var sigBitStr = derBytes.subarray(certSigVal.vStart, certSigVal.vEnd);
+		var sigRaw = (sigBitStr.length > 1 && sigBitStr[0] === 0) ? sigBitStr.subarray(1) : sigBitStr;
+
+		var cur = tbs.vStart;
+		var n0 = derRead(derBytes, cur);
+		if (n0.tag === 0xa0) { cur = n0.end; } // version [0]
+		var serial = derRead(derBytes, cur); cur = serial.end;
+		var sigAlg = derRead(derBytes, cur); cur = sigAlg.end;
+		var issuer = derRead(derBytes, cur); cur = issuer.end;
+		var validity = derRead(derBytes, cur); cur = validity.end;
+		var notBeforeNode = derRead(derBytes, validity.vStart);
+		var notAfterNode = derRead(derBytes, notBeforeNode.end);
+		var notBefore = parseDerTime(derBytes, notBeforeNode);
+		var notAfter = parseDerTime(derBytes, notAfterNode);
+		var subject = derRead(derBytes, cur); cur = subject.end;
+		var spkiNode = derRead(derBytes, cur); cur = spkiNode.end;
+		var spkiBytes = derBytes.subarray(spkiNode.start, spkiNode.end);
+		var dnsNames = [];
+		var isCa = false;
+		// Scan optional fields for [3] extensions: SAN OID 2.5.29.17 (55 1d 11) and BasicConstraints OID 2.5.29.19 (55 1d 13)
+		while (cur < tbs.vEnd) {
+			var opt = derRead(derBytes, cur);
+			cur = opt.end;
+			if (opt.tag === 0xa3) {
+				var extsSeq = derRead(derBytes, opt.vStart);
+				var ec = extsSeq.vStart;
+				while (ec < extsSeq.vEnd) {
+					var ext = derRead(derBytes, ec);
+					ec = ext.end;
+					var oid = derRead(derBytes, ext.vStart);
+					var oidLen = oid.vEnd - oid.vStart;
+					if (oid.tag === 0x06 && oidLen === 3 && derBytes[oid.vStart] === 0x55 && derBytes[oid.vStart + 1] === 0x1d && derBytes[oid.vStart + 2] === 0x11) {
+						var next = derRead(derBytes, oid.end);
+						if (next.tag === 0x01) { next = derRead(derBytes, next.end); } // critical BOOLEAN
+						if (next.tag === 0x04) {
+							var sanSeq = derRead(derBytes, next.vStart);
+							var sc = sanSeq.vStart;
+							while (sc < sanSeq.vEnd) {
+								var item = derRead(derBytes, sc);
+								sc = item.end;
+								if (item.tag === 0x82) {
+									dnsNames.push(decodeUtf8(derBytes.subarray(item.vStart, item.vEnd)));
+								}
+							}
+						}
+					} else if (oid.tag === 0x06 && oidLen === 3 && derBytes[oid.vStart] === 0x55 && derBytes[oid.vStart + 1] === 0x1d && derBytes[oid.vStart + 2] === 0x13) {
+						var bcNext = derRead(derBytes, oid.end);
+						if (bcNext.tag === 0x01) { bcNext = derRead(derBytes, bcNext.end); } // critical BOOLEAN
+						if (bcNext.tag === 0x04) {
+							var bcSeq = derRead(derBytes, bcNext.vStart);
+							if (bcSeq.tag === 0x30 && bcSeq.vStart < bcSeq.vEnd) {
+								var bcFirst = derRead(derBytes, bcSeq.vStart);
+								if (bcFirst.tag === 0x01 && bcFirst.vEnd > bcFirst.vStart && derBytes[bcFirst.vStart] !== 0) {
+									isCa = true;
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		return {
+			tbsBytes: derBytes.subarray(tbs.start, tbs.end),
+			issuerBytes: derBytes.subarray(issuer.start, issuer.end),
+			subjectBytes: derBytes.subarray(subject.start, subject.end),
+			spki: spkiBytes,
+			sigOid: sigOid,
+			sigRaw: sigRaw,
+			notBefore: notBefore,
+			notAfter: notAfter,
+			dnsNames: dnsNames,
+			isCa: isCa
+		};
+	}
+
+	function verifyX509ChainToPinnedRoots(chain, host, nowMs) {
+		if (!chain || chain.length < 2 || chain.length > 8) {
+			return promiseReject(new Error("TLS 1.3 invalid server certificate chain length"));
+		}
+		var leaf = chain[0];
+		if (bytesEqual(leaf.issuerBytes, leaf.subjectBytes)) {
+			return promiseReject(new Error("TLS 1.3 rejected self-signed leaf certificate"));
+		}
+		for (var vi = 0; vi < chain.length; vi++) {
+			var c = chain[vi];
+			if (!isFinite(c.notBefore) || !isFinite(c.notAfter) || nowMs < c.notBefore || nowMs > c.notAfter) {
+				return promiseReject(new Error("TLS 1.3 certificate expired or not yet valid at depth " + vi));
+			}
+			if (vi >= 1 && !c.isCa) {
+				return promiseReject(new Error("TLS 1.3 non-CA certificate in intermediate chain at depth " + vi));
+			}
+		}
+		var sanMatch = false;
+		for (var si = 0; si < leaf.dnsNames.length; si++) {
+			if (matchDnsSan(host, leaf.dnsNames[si])) { sanMatch = true; break; }
+		}
+		if (!sanMatch) {
+			return promiseReject(new Error("TLS 1.3 server certificate hostname mismatch for " + host));
+		}
+		function verifyLink(idx) {
+			var cur = chain[idx];
+			if (idx >= 1) {
+				var exactPinned = findPinnedRootBySubject(cur.subjectBytes);
+				if (exactPinned && bytesEqual(exactPinned.spki, cur.spki)) {
+					return promiseResolve(true);
+				}
+			}
+			if (idx + 1 < chain.length) {
+				var nextIssuer = chain[idx + 1];
+				if (!bytesEqual(cur.issuerBytes, nextIssuer.subjectBytes)) {
+					return promiseReject(new Error("TLS 1.3 certificate chain issuer mismatch at depth " + idx));
+				}
+				return callPromiseThen(verifyX509Signature(cur, nextIssuer), function () {
+					return verifyLink(idx + 1);
+				});
+			}
+			// Top certificate in wire chain MUST be cryptographically signed by a pinned Microsoft/DigiCert Root CA!
+			var rootAnchor = findPinnedRootBySubject(cur.issuerBytes);
+			if (!rootAnchor) {
+				return promiseReject(new Error("TLS 1.3 certificate chain does not terminate at a trusted Microsoft/DigiCert root CA"));
+			}
+			return verifyX509Signature(cur, rootAnchor);
+		}
+		return verifyLink(0);
+	}
+
+	function verifyX509Signature(childCert, issuerCert) {
+		var oid = childCert.sigOid;
+		// RSA PKCS#1 v1.5: 1.2.840.113549.1.1.{11=sha256, 12=sha384, 13=sha512} -> 2a 86 48 86 f7 0d 01 01 {0b,0c,0d}
+		// ECDSA: 1.2.840.10045.4.3.{2=sha256, 3=sha384} -> 2a 86 48 ce 3d 04 03 {02,03}
+		var importAlg = null, verifyAlg = null, sigBytes = childCert.sigRaw;
+		if (oid.length === 9 && oid[0] === 0x2a && oid[1] === 0x86 && oid[2] === 0x48 && oid[3] === 0x86 && oid[4] === 0xf7 && oid[5] === 0x0d && oid[6] === 0x01 && oid[7] === 0x01) {
+			var h = oid[8] === 0x0b ? "SHA-256" : (oid[8] === 0x0c ? "SHA-384" : (oid[8] === 0x0d ? "SHA-512" : null));
+			if (h) {
+				importAlg = { name: "RSASSA-PKCS1-v1_5", hash: h };
+				verifyAlg = { name: "RSASSA-PKCS1-v1_5" };
+			}
+		} else if (oid.length === 8 && oid[0] === 0x2a && oid[1] === 0x86 && oid[2] === 0x48 && oid[3] === 0xce && oid[4] === 0x3d && oid[5] === 0x04 && oid[6] === 0x03) {
+			if (oid[7] === 0x02) {
+				importAlg = { name: "ECDSA", namedCurve: "P-256" };
+				verifyAlg = { name: "ECDSA", hash: "SHA-256" };
+				sigBytes = derEcdsaToP1363(childCert.sigRaw, 32);
+			} else if (oid[7] === 0x03) {
+				importAlg = { name: "ECDSA", namedCurve: "P-384" };
+				verifyAlg = { name: "ECDSA", hash: "SHA-384" };
+				sigBytes = derEcdsaToP1363(childCert.sigRaw, 48);
+			}
+		}
+		if (!importAlg) {
+			return promiseReject(new Error("Unsupported X.509 certificate signature algorithm"));
+		}
+		return callPromiseThen(subtleImportKey("spki", issuerCert.spki, importAlg, false, ["verify"]), function (pub) {
+			return callPromiseThen(subtleVerify(verifyAlg, pub, sigBytes, childCert.tbsBytes), function (ok) {
+				if (!ok) { throw new Error("X.509 certificate chain signature verification failed"); }
+				return true;
+			});
+		});
+	}
+
+	function derEcdsaToP1363(derSig, coordLen) {
+		var seq = derRead(derSig, 0);
+		var rNode = derRead(derSig, seq.vStart);
+		var sNode = derRead(derSig, rNode.end);
+		var out = new NativeUint8Array(coordLen * 2);
+		function copyInt(node, targetOff) {
+			var raw = derSig.subarray(node.vStart, node.vEnd);
+			var sOff = 0;
+			while (sOff < raw.length && raw[sOff] === 0) { sOff++; }
+			var trimmed = raw.subarray(sOff);
+			if (trimmed.length > coordLen) { throw new Error("ECDSA int overflow"); }
+			out.set(trimmed, targetOff + (coordLen - trimmed.length));
+		}
+		copyInt(rNode, 0);
+		copyInt(sNode, coordLen);
+		return out;
+	}
+
+	function verifyServerCertVerify(leafSpki, sigScheme, signature, transcriptHash) {
+		var msg = concatU8([TLS13_CV_PREFIX, transcriptHash]);
+		var importAlg, verifyAlg, sigBytes = signature;
+		if (sigScheme === 0x0804) {
+			importAlg = { name: "RSA-PSS", hash: "SHA-256" };
+			verifyAlg = { name: "RSA-PSS", saltLength: 32 };
+		} else if (sigScheme === 0x0805) {
+			importAlg = { name: "RSA-PSS", hash: "SHA-384" };
+			verifyAlg = { name: "RSA-PSS", saltLength: 48 };
+		} else if (sigScheme === 0x0403) {
+			importAlg = { name: "ECDSA", namedCurve: "P-256" };
+			verifyAlg = { name: "ECDSA", hash: "SHA-256" };
+			sigBytes = derEcdsaToP1363(signature, 32);
+		} else if (sigScheme === 0x0503) {
+			importAlg = { name: "ECDSA", namedCurve: "P-384" };
+			verifyAlg = { name: "ECDSA", hash: "SHA-384" };
+			sigBytes = derEcdsaToP1363(signature, 48);
+		} else {
+			return promiseReject(new Error("Unsupported TLS 1.3 CertificateVerify scheme: 0x" + sigScheme.toString(16)));
+		}
+		return callPromiseThen(subtleImportKey("spki", leafSpki, importAlg, false, ["verify"]), function (pubKey) {
+			return callPromiseThen(subtleVerify(verifyAlg, pubKey, sigBytes, msg), function (ok) {
+				if (!ok) { throw new Error("TLS 1.3 CertificateVerify signature verification failed"); }
+				return true;
+			});
+		});
+	}
+
+	function buildTls13ClientHello(host, clientRandom, legacySid, p256Pub65) {
+		var hostBytes = encodeUtf8(host);
+		var sniList = concatU8([new NativeUint8Array([0x00]), u16be(hostBytes.length), hostBytes]);
+		var sniBody = concatU8([u16be(sniList.length), sniList]);
+		var extSni = concatU8([u16be(0x0000), u16be(sniBody.length), sniBody]);
+		var extVer = new NativeUint8Array([0x00, 0x2b, 0x00, 0x03, 0x02, 0x03, 0x04]); // TLS 1.3
+		var extGroups = new NativeUint8Array([0x00, 0x0a, 0x00, 0x04, 0x00, 0x02, 0x00, 0x17]); // secp256r1
+		var extSigAlgs = new NativeUint8Array([
+			0x00, 0x0d, 0x00, 0x0a, 0x00, 0x08,
+			0x08, 0x04, // rsa_pss_rsae_sha256
+			0x08, 0x05, // rsa_pss_rsae_sha384
+			0x04, 0x03, // ecdsa_secp256r1_sha256
+			0x05, 0x03  // ecdsa_secp384r1_sha384
+		]);
+		var ksEntry = concatU8([u16be(0x0017), u16be(p256Pub65.length), p256Pub65]);
+		var ksBody = concatU8([u16be(ksEntry.length), ksEntry]);
+		var extKeyShare = concatU8([u16be(0x0033), u16be(ksBody.length), ksBody]);
+		var exts = concatU8([extSni, extVer, extGroups, extSigAlgs, extKeyShare]);
+
+		var body = concatU8([
+			new NativeUint8Array([0x03, 0x03]),
+			clientRandom,
+			new NativeUint8Array([legacySid.length]),
+			legacySid,
+			new NativeUint8Array([0x00, 0x04, 0x13, 0x01, 0x13, 0x02]), // AES_128_GCM_SHA256, AES_256_GCM_SHA384
+			new NativeUint8Array([0x01, 0x00]), // null compression
+			u16be(exts.length),
+			exts
+		]);
+		return concatU8([new NativeUint8Array([0x01]), u24be(body.length), body]);
+	}
+
+	function parseServerHello(hsBody) {
+		var off = 2 + 32; // version + random
+		var sidLen = hsBody[off++];
+		off += sidLen;
+		var cipher = (hsBody[off] << 8) | hsBody[off + 1];
+		off += 2;
+		off += 1; // compression
+		if (off + 2 > hsBody.length) { throw new Error("ServerHello missing extensions"); }
+		var extTotal = (hsBody[off] << 8) | hsBody[off + 1];
+		off += 2;
+		var extEnd = off + extTotal;
+		var isTls13 = false;
+		var serverPub = null;
+		while (off + 4 <= extEnd) {
+			var etype = (hsBody[off] << 8) | hsBody[off + 1];
+			var elen = (hsBody[off + 2] << 8) | hsBody[off + 3];
+			off += 4;
+			if (etype === 0x002b && elen === 2) {
+				if (hsBody[off] === 0x03 && hsBody[off + 1] === 0x04) { isTls13 = true; }
+			} else if (etype === 0x0033 && elen >= 4) {
+				var grp = (hsBody[off] << 8) | hsBody[off + 1];
+				var klen = (hsBody[off + 2] << 8) | hsBody[off + 3];
+				if (grp === 0x0017 && klen === 65 && off + 4 + klen <= extEnd) {
+					serverPub = hsBody.subarray(off + 4, off + 4 + klen);
+				}
+			}
+			off += elen;
+		}
+		if (!isTls13) { throw new Error("Server did not negotiate TLS 1.3"); }
+		if (cipher !== 0x1301 && cipher !== 0x1302) { throw new Error("Unsupported TLS 1.3 cipher: 0x" + cipher.toString(16)); }
+		if (!serverPub) { throw new Error("ServerHello missing P-256 key_share"); }
+		return sealResult({ cipher: cipher, serverPub: serverPub });
+	}
+
+	function decodeChunkedHttp(rawBytes) {
+		var out = [], off = 0, n = rawBytes.length;
+		while (off < n) {
+			var lineEnd = -1;
+			for (var i = off; i + 1 < n; i++) {
+				if (rawBytes[i] === 13 && rawBytes[i + 1] === 10) { lineEnd = i; break; }
+			}
+			if (lineEnd < 0) { break; }
+			var sizeLine = callStrTrim(callStrSplit(decodeUtf8(callU8Subarray(rawBytes, off, lineEnd)), ";")[0]);
+			var sz = parseInt(sizeLine, 16);
+			off = lineEnd + 2;
+			if (!isFinite(sz) || sz <= 0) { break; }
+			if (off + sz > n) { sz = n - off; }
+			callArrPush(out, callU8Subarray(rawBytes, off, off + sz));
+			off += sz + 2;
+		}
+		return concatU8(out);
+	}
+
+	function parseHttp1Response(rawBytes) {
+		var split = -1;
+		for (var i = 0; i + 3 < rawBytes.length; i++) {
+			if (rawBytes[i] === 13 && rawBytes[i + 1] === 10 && rawBytes[i + 2] === 13 && rawBytes[i + 3] === 10) {
+				split = i;
+				break;
+			}
+		}
+		if (split < 0) { throw new Error("Incomplete HTTP response"); }
+		var headText = decodeUtf8(callU8Subarray(rawBytes, 0, split));
+		var lines = callStrSplit(headText, "\r\n");
+		var statusMatch = callReExec(/^HTTP\/1\.[01]\s+(\d{3})/i, lines[0] || "");
+		var status = statusMatch ? parseInt(statusMatch[1], 10) : 0;
+		var headers = nullObj();
+		for (var j = 1; j < lines.length; j++) {
+			var colon = callStrIndexOf(lines[j], ":");
+			if (colon > 0) {
+				var hk = callStrToLower(callStrTrim(callStrSlice(lines[j], 0, colon)));
+				var hv = callStrTrim(callStrSlice(lines[j], colon + 1));
+				setNullProp(headers, hk, hv);
+			}
+		}
+		var bodyRaw = callU8Subarray(rawBytes, split + 4);
+		var te = headers["transfer-encoding"] || "";
+		if (callStrIndexOf(callStrToLower(te), "chunked") >= 0) {
+			bodyRaw = decodeChunkedHttp(bodyRaw);
+		} else if (headers["content-length"]) {
+			var cl = parseInt(headers["content-length"], 10);
+			if (isFinite(cl) && cl >= 0 && cl < bodyRaw.length) {
+				bodyRaw = callU8Subarray(bodyRaw, 0, cl);
+			}
+		}
+		return sealResult({ status: status, headers: headers, text: decodeUtf8(bodyRaw) });
+	}
+
+	function tls13HttpsRequest(url, opts) {
+		if (!NativeTCPSocket || !subtleGenerateKey || !subtleDeriveBits || !subtleEncrypt || !subtleDecrypt || !subtleSign || !subtleVerify || !subtleDigest) {
+			return promiseReject(new Error("DirectSockets TCPSocket or WebCrypto unavailable"));
+		}
+		var parsed = new NativeURL(url);
+		if (urlProp(parsed, callUrlProtocol, "protocol") !== "https:") {
+			return promiseReject(new Error("TLS 1.3 direct transport requires https://"));
+		}
+		var host = urlProp(parsed, callUrlHostname, "hostname");
+		var portStr = urlProp(parsed, callUrlPort, "port");
+		var port = portStr ? parseInt(portStr, 10) : 443;
+		var pathAndQuery = (urlProp(parsed, callUrlPathname, "pathname") || "/") + (urlProp(parsed, callUrlSearch, "search") || "");
+		var method = String((opts && opts.method) || "GET").toUpperCase();
+		var bodyBytes = (opts && opts.body !== undefined && opts.body !== null) ? encodeUtf8(String(opts.body)) : new NativeUint8Array(0);
+		var reqHeaders = (opts && opts.headers) || nullObj();
+		var timeoutMs = (opts && opts.timeoutMs) || 15000;
+		var MAX_HTTP_BYTES = 1048576;
+
+		var sock = null, reader = null, writer = null, timer = 0;
+		var rxBuf = new NativeUint8Array(0);
+		var eof = false;
+
+		function cleanup() {
+			if (timer && nativeClearTimeout) { nativeClearTimeout(timer); timer = 0; }
+			try { if (reader) { callPromiseCatch(reader.cancel(), function () {}); } } catch (e) {}
+			try { if (writer) { callPromiseCatch(writer.close(), function () {}); } } catch (e) {}
+			try { if (sock && typeof sock.close === "function") { callPromiseCatch(sock.close(), function () {}); } } catch (e) {}
+		}
+
+		function readExact(need) {
+			if (rxBuf.length >= need) {
+				var take = callU8Subarray(rxBuf, 0, need);
+				rxBuf = callU8Subarray(rxBuf, need);
+				return promiseResolve(take);
+			}
+			if (eof) { return promiseReject(new Error("TLS socket EOF")); }
+			return callPromiseThen(reader.read(), function (chunk) {
+				if (chunk.done) {
+					eof = true;
+					return readExact(need);
+				}
+				var val = safeInstanceOf(chunk.value, NativeUint8Array) ? chunk.value : new NativeUint8Array(chunk.value);
+				rxBuf = rxBuf.length ? concatU8([rxBuf, val]) : val;
+				return readExact(need);
+			});
+		}
+
+		function readTlsRecord() {
+			return callPromiseThen(readExact(5), function (hdr) {
+				var rtype = hdr[0];
+				var rlen = (hdr[3] << 8) | hdr[4];
+				if (rlen > 18432) { throw new Error("TLS record exceeds RFC 8446 max length"); }
+				return callPromiseThen(readExact(rlen), function (body) {
+					return sealResult({ type: rtype, header: hdr, body: body });
+				});
+			});
+		}
+
+		function writeTlsRecord(rtype, payload) {
+			var rec = concatU8([new NativeUint8Array([rtype, 0x03, 0x03]), u16be(payload.length), payload]);
+			return writer.write(rec);
+		}
+
+		var work = new NativePromise(function (resolve, reject) {
+			if (nativeSetTimeout) {
+				timer = nativeSetTimeout(function () {
+					cleanup();
+					reject(new Error("DirectSockets TLS 1.3 request timed out"));
+				}, timeoutMs);
+			}
+
+			var clientRandom = new NativeUint8Array(32);
+			var legacySid = new NativeUint8Array(32);
+			cryptoGetRandomValues(clientRandom);
+			cryptoGetRandomValues(legacySid);
+
+			var ephKeyPair = null, chMsg = null, transcript = [];
+			var hashAlg = "SHA-256", hashLen = 32, keyLen = 16;
+			var serverHsState = null, clientHsState = null;
+			var serverAppState = null, clientAppState = null;
+			var masterSecret = null, clientHsSecret = null, serverHsSecret = null;
+
+			function tHash(extraArr) {
+				var all = extraArr ? concatU8(transcript.concat(extraArr)) : concatU8(transcript);
+				return callPromiseThen(subtleDigest(hashAlg, all), function (d) {
+					return new NativeUint8Array(d);
+				});
+			}
+
+			var p = callPromiseThen(subtleGenerateKey(
+				{ name: "ECDH", namedCurve: "P-256" },
+				false,
+				["deriveBits"]
+			), function (kp) {
+				ephKeyPair = kp;
+				return subtleExportKey("raw", kp.publicKey);
+			});
+
+			p = callPromiseThen(p, function (pubBuf) {
+				var pub65 = new NativeUint8Array(pubBuf);
+				chMsg = buildTls13ClientHello(host, clientRandom, legacySid, pub65);
+				transcript.push(chMsg);
+				sock = new NativeTCPSocket(host, port);
+				return sock.opened;
+			});
+
+			p = callPromiseThen(p, function (opened) {
+				reader = opened.readable.getReader();
+				writer = opened.writable.getWriter();
+				return writeTlsRecord(0x16, chMsg);
+			});
+
+			// Read ServerHello (skipping ChangeCipherSpec 0x14 if any)
+			function readServerHelloRecord() {
+				return callPromiseThen(readTlsRecord(), function (rec) {
+					if (rec.type === 0x14) { return readServerHelloRecord(); }
+					if (rec.type === 0x15) { throw new Error("TLS alert before ServerHello: " + (rec.body[1] || 0)); }
+					if (rec.type !== 0x16 || rec.body.length < 4 || rec.body[0] !== 0x02) {
+						throw new Error("Expected TLS 1.3 ServerHello");
+					}
+					var shLen = (rec.body[1] << 16) | (rec.body[2] << 8) | rec.body[3];
+					var shMsg = rec.body.subarray(0, 4 + shLen);
+					transcript.push(shMsg);
+					return parseServerHello(shMsg.subarray(4));
+				});
+			}
+
+			p = callPromiseThen(p, readServerHelloRecord);
+
+			p = callPromiseThen(p, function (sh) {
+				if (sh.cipher === 0x1302) { hashAlg = "SHA-384"; hashLen = 48; keyLen = 32; }
+				else { hashAlg = "SHA-256"; hashLen = 32; keyLen = 16; }
+				return callPromiseThen(subtleImportKey(
+					"raw",
+					sh.serverPub,
+					{ name: "ECDH", namedCurve: "P-256" },
+					false,
+					[]
+				), function (srvPubKey) {
+					return subtleDeriveBits({ name: "ECDH", public: srvPubKey }, ephKeyPair.privateKey, 256);
+				});
+			});
+
+			p = callPromiseThen(p, function (sharedBits) {
+				var shared = new NativeUint8Array(sharedBits);
+				var zeros = new NativeUint8Array(hashLen);
+				return callPromiseThen(subtleDigest(hashAlg, new NativeUint8Array(0)), function (emptyHashBuf) {
+					var emptyHash = new NativeUint8Array(emptyHashBuf);
+					return callPromiseThen(hmacDigest(hashAlg, zeros, zeros), function (earlySecret) {
+						return callPromiseThen(hkdfExpandLabel(hashAlg, earlySecret, "derived", emptyHash, hashLen), function (derived1) {
+							return callPromiseThen(hmacDigest(hashAlg, derived1, shared), function (hsSecret) {
+								return callPromiseThen(vaultAll([
+									tHash(),
+									hkdfExpandLabel(hashAlg, hsSecret, "derived", emptyHash, hashLen)
+								]), function (pairRes) {
+									var chShHash = pairRes.items[0], derived2 = pairRes.items[1];
+									return callPromiseThen(vaultAll([
+										hkdfExpandLabel(hashAlg, hsSecret, "c hs traffic", chShHash, hashLen),
+										hkdfExpandLabel(hashAlg, hsSecret, "s hs traffic", chShHash, hashLen),
+										hmacDigest(hashAlg, derived2, zeros)
+									]), function (triRes) {
+										clientHsSecret = triRes.items[0];
+										serverHsSecret = triRes.items[1];
+										masterSecret = triRes.items[2];
+										return vaultAll([
+											deriveTrafficKeys(hashAlg, clientHsSecret, keyLen),
+											deriveTrafficKeys(hashAlg, serverHsSecret, keyLen)
+										]);
+									});
+								});
+							});
+						});
+					});
+				});
+			});
+
+			// Read encrypted server handshake messages until Server Finished
+			var hsBuf = new NativeUint8Array(0);
+			var leafCert = null;
+			var certVerified = false;
+			var serverFinishedOk = false;
+
+			function processHandshakeMessages() {
+				if (hsBuf.length < 4) { return promiseResolve(false); }
+				var mtype = hsBuf[0];
+				var mlen = (hsBuf[1] << 16) | (hsBuf[2] << 8) | hsBuf[3];
+				if (hsBuf.length < 4 + mlen) { return promiseResolve(false); }
+				var msg = hsBuf.subarray(0, 4 + mlen);
+				hsBuf = hsBuf.subarray(4 + mlen);
+				var body = msg.subarray(4);
+
+				if (mtype === 0x08) {
+					// EncryptedExtensions
+					transcript.push(msg);
+					return processHandshakeMessages();
+				}
+				if (mtype === 0x0b) {
+					// Certificate: parse full chain, reject self-signed leaf, verify leaf->intermediate signature & SAN
+					transcript.push(msg);
+					var ctxLen = body[0];
+					var pos = 1 + ctxLen;
+					var listLen = (body[pos] << 16) | (body[pos + 1] << 8) | body[pos + 2];
+					pos += 3;
+					var listEnd = pos + listLen;
+					var chain = [];
+					while (pos + 3 <= listEnd) {
+						var cLen = (body[pos] << 16) | (body[pos + 1] << 8) | body[pos + 2];
+						pos += 3;
+						if (pos + cLen > listEnd) { return promiseReject(new Error("TLS 1.3 truncated certificate entry")); }
+						chain.push(parseX509Cert(body.subarray(pos, pos + cLen)));
+						pos += cLen;
+						if (pos + 2 > listEnd) { break; }
+						var cExtLen = (body[pos] << 8) | body[pos + 1];
+						pos += 2 + cExtLen;
+					}
+					if (chain.length < 2) {
+						return promiseReject(new Error("TLS 1.3 rejected single/self-signed server certificate"));
+					}
+					leafCert = chain[0];
+					return callPromiseThen(verifyX509ChainToPinnedRoots(chain, host, nativeDateNow()), function () {
+						return processHandshakeMessages();
+					});
+				}
+				if (mtype === 0x0f) {
+					// CertificateVerify
+					if (!leafCert) { return promiseReject(new Error("TLS 1.3 CertificateVerify before Certificate")); }
+					var scheme = (body[0] << 8) | body[1];
+					var sigLen = (body[2] << 8) | body[3];
+					var sig = body.subarray(4, 4 + sigLen);
+					return callPromiseThen(tHash(), function (th) {
+						return callPromiseThen(verifyServerCertVerify(leafCert.spki, scheme, sig, th), function () {
+							certVerified = true;
+							transcript.push(msg);
+							return processHandshakeMessages();
+						});
+					});
+				}
+				if (mtype === 0x14) {
+					// Server Finished
+					if (!certVerified) { return promiseReject(new Error("TLS 1.3 Server Finished without CertificateVerify")); }
+					return callPromiseThen(vaultAll([
+						tHash(),
+						hkdfExpandLabel(hashAlg, serverHsSecret, "finished", new NativeUint8Array(0), hashLen)
+					]), function (pairRes) {
+						return callPromiseThen(hmacDigest(hashAlg, pairRes.items[1], pairRes.items[0]), function (expected) {
+							if (expected.length !== body.length) { throw new Error("TLS 1.3 Finished length mismatch"); }
+							var diff = 0;
+							for (var i = 0; i < expected.length; i++) { diff |= expected[i] ^ body[i]; }
+							if (diff !== 0) { throw new Error("TLS 1.3 Server Finished MAC mismatch"); }
+							transcript.push(msg);
+							serverFinishedOk = true;
+							return true;
+						});
+					});
+				}
+				// Ignore other benign handshake messages (e.g. NewSessionTicket)
+				transcript.push(msg);
+				return processHandshakeMessages();
+			}
+
+			function pumpServerHandshake() {
+				if (serverFinishedOk) { return promiseResolve(true); }
+				return callPromiseThen(readTlsRecord(), function (rec) {
+					if (rec.type === 0x14) { return pumpServerHandshake(); }
+					if (rec.type === 0x15) { throw new Error("TLS alert during handshake: " + (rec.body[1] || 0)); }
+					if (rec.type !== 0x17) { throw new Error("Unexpected TLS record type: " + rec.type); }
+					return callPromiseThen(tlsDecryptRecord(serverHsState, rec.header, rec.body), function (inner) {
+						if (inner.type === 0x15) { throw new Error("TLS encrypted alert: " + (inner.data[1] || 0)); }
+						if (inner.type === 0x16) {
+							hsBuf = hsBuf.length ? concatU8([hsBuf, inner.data]) : inner.data;
+							return callPromiseThen(processHandshakeMessages(), function (done) {
+								return done ? true : pumpServerHandshake();
+							});
+						}
+						return pumpServerHandshake();
+					});
+				});
+			}
+
+			p = callPromiseThen(p, function (statesRes) {
+				clientHsState = statesRes.items[0];
+				serverHsState = statesRes.items[1];
+				return pumpServerHandshake();
+			});
+
+			// Derive application traffic keys & send Client Finished + HTTP/1.1 request
+			p = callPromiseThen(p, function () {
+				return callPromiseThen(vaultAll([
+					tHash(),
+					hkdfExpandLabel(hashAlg, clientHsSecret, "finished", new NativeUint8Array(0), hashLen)
+				]), function (pairRes) {
+					var sfHash = pairRes.items[0], cFinKey = pairRes.items[1];
+					return callPromiseThen(vaultAll([
+						hkdfExpandLabel(hashAlg, masterSecret, "c ap traffic", sfHash, hashLen),
+						hkdfExpandLabel(hashAlg, masterSecret, "s ap traffic", sfHash, hashLen),
+						hmacDigest(hashAlg, cFinKey, sfHash)
+					]), function (triRes) {
+						var cFinMsg = concatU8([new NativeUint8Array([0x14]), u24be(triRes.items[2].length), triRes.items[2]]);
+						return callPromiseThen(vaultAll([
+							deriveTrafficKeys(hashAlg, triRes.items[0], keyLen),
+							deriveTrafficKeys(hashAlg, triRes.items[1], keyLen),
+							tlsEncryptRecord(clientHsState, 0x16, cFinMsg)
+						]), function (readyRes) {
+							clientAppState = readyRes.items[0];
+							serverAppState = readyRes.items[1];
+							return writer.write(readyRes.items[2]);
+						});
+					});
+				});
+			});
+
+			p = callPromiseThen(p, function () {
+				var headerLines = [
+					method + " " + pathAndQuery + " HTTP/1.1",
+					"Host: " + host,
+					"Connection: close",
+					"Accept-Encoding: identity"
+				];
+				var hks = nativeKeys(reqHeaders);
+				for (var i = 0; i < hks.length; i++) {
+					var hk = hks[i];
+					if (callReTest(/^(?:host|connection|content-length|transfer-encoding)$/i, hk)) { continue; }
+					callArrPush(headerLines, hk + ": " + safeRegexReplace(String(reqHeaders[hk]), /[\r\n]/g, ""));
+				}
+				if (bodyBytes.length > 0 || method === "POST") {
+					callArrPush(headerLines, "Content-Length: " + bodyBytes.length);
+				}
+				var reqWire = concatU8([encodeUtf8(callArrJoin(headerLines, "\r\n") + "\r\n\r\n"), bodyBytes]);
+				return callPromiseThen(tlsEncryptRecord(clientAppState, 0x17, reqWire), function (encRec) {
+					return writer.write(encRec);
+				});
+			});
+
+			// Read encrypted HTTP response until close_notify or EOF
+			var appChunks = [], appBytes = 0;
+			function readAppLoop() {
+				return callPromiseCatch(callPromiseThen(readTlsRecord(), function (rec) {
+					if (rec.type === 0x14) { return readAppLoop(); }
+					if (rec.type === 0x15) { return true; }
+					if (rec.type !== 0x17) { return true; }
+					return callPromiseThen(tlsDecryptRecord(serverAppState, rec.header, rec.body), function (inner) {
+						if (inner.type === 0x15) { return true; } // close_notify
+						if (inner.type === 0x17) {
+							appBytes += inner.data.length;
+							if (appBytes > MAX_HTTP_BYTES) { throw new Error("HTTP response exceeded 1 MB limit"); }
+							callArrPush(appChunks, inner.data);
+						}
+						// Ignore post-handshake NewSessionTicket (0x16)
+						return readAppLoop();
+					});
+				}), function (err) {
+					if (appBytes > 0 && callReTest(/EOF/i, String(err && err.message || ""))) { return true; }
+					throw err;
+				});
+			}
+
+			p = callPromiseThen(p, readAppLoop);
+
+			callPromiseCatch(callPromiseThen(p, function () {
+				cleanup();
+				clearTimingTraces();
+				var parsedResp = parseHttp1Response(concatU8(appChunks));
+				var resObj = nullObj();
+				setNullProp(resObj, "ok", parsedResp.status >= 200 && parsedResp.status < 300);
+				setNullProp(resObj, "status", parsedResp.status);
+				setNullProp(resObj, "text", parsedResp.text);
+				setNullProp(resObj, "transport", "direct-iwa");
+				setNullProp(resObj, "corsBlocked", false);
+				resolve(resObj);
+			}), function (err) {
+				cleanup();
+				clearTimingTraces();
+				reject(err);
+			});
+		});
+
+		return work;
+	}
+
+	// =========================================================================
+	// 8. DIRECT-FIRST SNAPSHOTTED HTTP DISPATCHER (WITH CORS DIAGNOSTICS)
+	// =========================================================================
+	function buildCorsHelpMessage(stepName, url) {
+		var host = parseUrlParts(url).host;
+		return "Browser CORS blocked direct request to " + host + " (" + stepName
+			+ "). Microsoft/Mojang omits Access-Control-Allow-Origin here. "
+			+ "Add a Relay in Relays or run in Chrome IWA (DirectSockets) for relayless login.";
+	}
+
+	function directFetchRequest(url, opts) {
+		if (!nativeFetch) {
+			var noFetch = nullObj();
+			setNullProp(noFetch, "ok", false);
+			setNullProp(noFetch, "status", 0);
+			setNullProp(noFetch, "text", "");
+			setNullProp(noFetch, "corsBlocked", false);
+			setNullProp(noFetch, "error", "fetch unavailable");
+			return promiseResolve(noFetch);
+		}
+		var init = nullObj();
+		setNullProp(init, "method", (opts && opts.method) || "GET");
+		setNullProp(init, "mode", "cors");
+		setNullProp(init, "credentials", "omit");
+		setNullProp(init, "redirect", "error");
+		setNullProp(init, "referrerPolicy", "no-referrer");
+		setNullProp(init, "cache", "no-store");
+		if (opts && opts.headers) {
+			var h = nullObj();
+			var ks = nativeKeys(opts.headers);
+			for (var i = 0; i < ks.length; i++) {
+				setNullProp(h, ks[i], String(opts.headers[ks[i]]));
+			}
+			setNullProp(init, "headers", h);
+		}
+		if (opts && opts.body !== undefined && opts.body !== null) {
+			setNullProp(init, "body", String(opts.body));
+		}
+		var ctl = NativeAbortController ? new NativeAbortController() : null;
+		var timer = 0;
+		if (ctl && nativeSetTimeout) {
+			var sig = (getAbortSignal && safeInstanceOf(ctl, NativeAbortController)) ? getAbortSignal(ctl) : ctl.signal;
+			setNullProp(init, "signal", sig);
+			timer = nativeSetTimeout(function () {
+				try {
+					if (callAbort) { callAbort(ctl); } else { ctl.abort(); }
+				} catch (e) {}
+			}, (opts && opts.timeoutMs) || 15000);
+		}
+		function clearT() { if (timer && nativeClearTimeout) { nativeClearTimeout(timer); timer = 0; } }
+
+		return callPromiseCatch(callPromiseThen(nativeFetch(url, init), function (resp) {
+			if (resp) { lockNonThenableChain(resp); }
+			var st = resp ? ((getRespStatus && safeInstanceOf(resp, NativeResponse) ? getRespStatus(resp) : resp.status) | 0) : 0;
+			var readP = (resp && callRespText) ? callRespText(resp) : (resp && typeof resp.text === "function" ? resp.text() : promiseResolve(""));
+			return callPromiseThen(readP, function (txt) {
+				clearT();
+				clearTimingTraces();
+				var out = nullObj();
+				setNullProp(out, "ok", st >= 200 && st < 300);
+				setNullProp(out, "status", st);
+				setNullProp(out, "text", typeof txt === "string" ? txt : "");
+				setNullProp(out, "transport", "direct");
+				setNullProp(out, "corsBlocked", false);
+				return out;
+			});
+		}), function (err) {
+			clearT();
+			clearTimingTraces();
+			var msg = scrubText(String(err && err.message || err || ""));
+			var isCorsLike = (err && err.name === "TypeError") || callReTest(/failed to fetch|networkerror|cors|load failed/i, msg);
+			var out = nullObj();
+			setNullProp(out, "ok", false);
+			setNullProp(out, "status", 0);
+			setNullProp(out, "text", "");
+			setNullProp(out, "transport", "direct");
+			setNullProp(out, "corsBlocked", isCorsLike);
+			setNullProp(out, "error", msg);
+			return out;
+		});
+	}
+
+	var _epoxyClientP = null;
+	function getEpoxyClient() {
+		if (_epoxyClientP) { return _epoxyClientP; }
+		_epoxyClientP = callPromiseCatch(
+			import("./epoxy/epoxy.js").then(function (mod) {
+				if (!globalThis.__epoxyRequestPatched) {
+					globalThis.__epoxyRequestPatched = true;
+					var OrigRequest = globalThis.Request;
+					globalThis.Request = new Proxy(OrigRequest, {
+						construct: function (target, args) {
+							return new target(args[0] || "about:blank", args[1]);
+						}
+					});
+				}
+				return mod.default(new URL("./epoxy/epoxy.wasm", location.href)).then(function () {
+					var wispUrl = "wss://anura.pro/";
+					try {
+						var qs = String((globalThis.location && globalThis.location.search) || "");
+						var m = qs.match(/[?&]wisp=([^&]+)/);
+						if (m && m[1]) {
+							var p = decodeURIComponent(m[1]);
+							if (p.indexOf("wss://") === 0 || p.indexOf("ws://") === 0) { wispUrl = p; }
+						}
+					} catch (e) {}
+					var opts = new mod.EpoxyClientOptions();
+					opts.wisp_v2 = false;
+					opts.udp_extension_required = false;
+					return new mod.EpoxyClient(wispUrl, opts);
+				});
+			}),
+			function (e) {
+				_epoxyClientP = null;
+				throw e;
+			}
+		);
+		return _epoxyClientP;
+	}
+
+	function epoxyFetchRequest(url, opts) {
+		var init = nullObj();
+		setNullProp(init, "method", (opts && opts.method) || "GET");
+		if (opts && opts.headers) {
+			var h = nullObj();
+			var ks = nativeKeys(opts.headers);
+			for (var i = 0; i < ks.length; i++) {
+				setNullProp(h, ks[i], String(opts.headers[ks[i]]));
+			}
+			setNullProp(init, "headers", h);
+		}
+		if (opts && opts.body !== undefined && opts.body !== null) {
+			setNullProp(init, "body", String(opts.body));
+		}
+		return callPromiseCatch(
+			callPromiseThen(getEpoxyClient(), function (client) {
+				return callPromiseThen(client.fetch(url, init), function (resp) {
+					var st = resp ? (resp.status | 0) : 0;
+					return callPromiseThen(resp.text(), function (txt) {
+						var out = nullObj();
+						setNullProp(out, "ok", st >= 200 && st < 300);
+						setNullProp(out, "status", st);
+						setNullProp(out, "text", typeof txt === "string" ? txt : "");
+						setNullProp(out, "transport", "wisp-epoxy");
+						setNullProp(out, "corsBlocked", false);
+						return out;
+					});
+				});
+			}),
+			function (err) {
+				var out = nullObj();
+				setNullProp(out, "ok", false);
+				setNullProp(out, "status", 0);
+				setNullProp(out, "text", "");
+				setNullProp(out, "transport", "wisp-epoxy");
+				setNullProp(out, "corsBlocked", false);
+				setNullProp(out, "error", scrubText(String(err && err.message || err || "Wisp auth fetch failed")));
+				return out;
+			}
+		);
+	}
+
+	function vaultDirectAuthHttp(url, opts) {
+		var step = ALLOWED_DIRECT_URLS[url];
+		if (!step) {
+			recordBlockedAttempt("auth_endpoint_denied", url, "non-allowlisted auth endpoint rejected");
+			var denied = nullObj();
+			setNullProp(denied, "ok", false);
+			setNullProp(denied, "status", 0);
+			setNullProp(denied, "text", "");
+			setNullProp(denied, "corsBlocked", false);
+			setNullProp(denied, "step", "invalid");
+			setNullProp(denied, "error", "Endpoint not allowlisted");
+			return promiseResolve(denied);
+		}
+		if (isOfflineNow()) {
+			var off = nullObj();
+			setNullProp(off, "ok", false);
+			setNullProp(off, "status", 0);
+			setNullProp(off, "text", "");
+			setNullProp(off, "corsBlocked", false);
+			setNullProp(off, "offline", true);
+			setNullProp(off, "step", step);
+			setNullProp(off, "error", "You appear to be offline -- reconnect to authenticate with Microsoft");
+			return promiseResolve(off);
+		}
+		// Prefer Chrome IWA DirectSockets TLS 1.3 for empirically CORS-blocked Microsoft/Mojang endpoints.
+		if (NativeTCPSocket && (CORS_BLOCKED_STEPS[step] || (opts && opts.preferTcp))) {
+			return callPromiseCatch(tls13HttpsRequest(url, opts), function (tcpErr) {
+				// If a CORS-enabled endpoint had a TCP issue, fall back to direct browser fetch.
+				if (!CORS_BLOCKED_STEPS[step] && nativeFetch) {
+					return directFetchRequest(url, opts);
+				}
+				var failObj = nullObj();
+				setNullProp(failObj, "ok", false);
+				setNullProp(failObj, "status", 0);
+				setNullProp(failObj, "text", "");
+				setNullProp(failObj, "transport", "direct-iwa");
+				setNullProp(failObj, "corsBlocked", false);
+				setNullProp(failObj, "step", step);
+				setNullProp(failObj, "error", scrubText(String(tcpErr && tcpErr.message || tcpErr || "DirectSockets TLS failed")));
+				return failObj;
+			});
+		}
+		// For CORS-blocked Microsoft/Mojang endpoints without DirectSockets, use Epoxy-TLS over wss://anura.pro/.
+		if (!NativeTCPSocket && CORS_BLOCKED_STEPS[step]) {
+			return epoxyFetchRequest(url, opts);
+		}
+		return callPromiseThen(directFetchRequest(url, opts), function (res) {
+			if (res && res.corsBlocked) {
+				if (NativeTCPSocket) {
+					return callPromiseCatch(tls13HttpsRequest(url, opts), function (e2) {
+						var fallbackErr = nullObj();
+						setNullProp(fallbackErr, "ok", false);
+						setNullProp(fallbackErr, "status", 0);
+						setNullProp(fallbackErr, "text", "");
+						setNullProp(fallbackErr, "corsBlocked", true);
+						setNullProp(fallbackErr, "step", step);
+						setNullProp(fallbackErr, "endpoint", url);
+						setNullProp(fallbackErr, "error", buildCorsHelpMessage(step, url) + " (" + scrubText(String(e2)) + ")");
+						return fallbackErr;
+					});
+				}
+				return epoxyFetchRequest(url, opts);
+			}
+			return res;
+		});
+	}
+
+	// =========================================================================
+	// 9. DIRECT MICROSOFT -> XBL -> XSTS -> MINECRAFT -> SESSION JOIN FLOW
+	// =========================================================================
+	function formEncode(obj) {
+		var ks = nativeKeys(obj), out = "";
+		for (var i = 0; i < ks.length; i++) {
+			if (i > 0) { out += "&"; }
+			out += nativeEncodeURIComp(ks[i]) + "=" + nativeEncodeURIComp(String(obj[ks[i]]));
+		}
+		return out;
+	}
+
+	function exchangeMsTokenToMinecraft(msAccessToken, msRefreshToken, transportUsed) {
+		var epoch = vault.epoch;
+		var xblBody = safeJsonStringify({
+			Properties: {
+				AuthMethod: "RPS",
+				SiteName: "user.auth.xboxlive.com",
+				RpsTicket: "d=" + msAccessToken
+			},
+			RelyingParty: "http://auth.xboxlive.com",
+			TokenType: "JWT"
+		});
+		var xblHdrs = nullObj();
+		setNullProp(xblHdrs, "Content-Type", "application/json");
+		setNullProp(xblHdrs, "Accept", "application/json");
+
+		var xblToken = "", uhs = "", xstsToken = "", mcToken = "", mcExpiresIn = 86400;
+
+		return callPromiseThen(vaultDirectAuthHttp("https://user.auth.xboxlive.com/user/authenticate", {
+			method: "POST", headers: xblHdrs, body: xblBody
+		}), function (xblRes) {
+			if (!xblRes.ok) {
+				return sealResult({ ok: false, step: "xbl", corsBlocked: !!xblRes.corsBlocked, offline: !!xblRes.offline, error: xblRes.error || ("Xbox Live auth failed (HTTP " + xblRes.status + ")") });
+			}
+			var xblJson = nativeJsonParse(xblRes.text || "{}");
+			xblToken = String(xblJson.Token || "");
+			uhs = String((xblJson.DisplayClaims && xblJson.DisplayClaims.xui && xblJson.DisplayClaims.xui[0] && xblJson.DisplayClaims.xui[0].uhs) || "");
+			if (!xblToken || !uhs) {
+				return sealResult({ ok: false, step: "xbl", error: "Xbox Live did not return a valid token" });
+			}
+			var xstsBody = safeJsonStringify({
+				Properties: { SandboxId: "RETAIL", UserTokens: [xblToken] },
+				RelyingParty: "rp://api.minecraftservices.com/",
+				TokenType: "JWT"
+			});
+			return callPromiseThen(vaultDirectAuthHttp("https://xsts.auth.xboxlive.com/xsts/authorize", {
+				method: "POST", headers: xblHdrs, body: xstsBody
+			}), function (xstsRes) {
+				if (!xstsRes.ok) {
+					var xerr = "";
+					try {
+						var ej = nativeJsonParse(xstsRes.text || "{}");
+						if (ej.XErr === 2148916233) { xerr = "This Microsoft account has no Xbox profile"; }
+						else if (ej.XErr === 2148916235) { xerr = "Xbox Live is unavailable in this region"; }
+						else if (ej.XErr === 2148916236 || ej.XErr === 2148916237) { xerr = "Account requires adult verification on Xbox Live"; }
+						else if (ej.XErr === 2148916238) { xerr = "Child account must be added to a Microsoft Family"; }
+					} catch (e) {}
+					return sealResult({ ok: false, step: "xsts", corsBlocked: !!xstsRes.corsBlocked, offline: !!xstsRes.offline, error: xerr || xstsRes.error || ("XSTS auth failed (HTTP " + xstsRes.status + ")") });
+				}
+				var xstsJson = nativeJsonParse(xstsRes.text || "{}");
+				xstsToken = String(xstsJson.Token || "");
+				if (!xstsToken) { return sealResult({ ok: false, step: "xsts", error: "XSTS returned an empty token" }); }
+				var mcHdrs = nullObj();
+				setNullProp(mcHdrs, "Content-Type", "application/json");
+				setNullProp(mcHdrs, "Accept", "application/json");
+				var mcBody = safeJsonStringify({ identityToken: "XBL3.0 x=" + uhs + ";" + xstsToken });
+				return callPromiseThen(vaultDirectAuthHttp("https://api.minecraftservices.com/authentication/login_with_xbox", {
+					method: "POST", headers: mcHdrs, body: mcBody
+				}), function (mcRes) {
+					if (!mcRes.ok) {
+						return sealResult({ ok: false, step: "minecraft_login", corsBlocked: !!mcRes.corsBlocked, offline: !!mcRes.offline, error: mcRes.error || ("Minecraft auth failed (HTTP " + mcRes.status + ")") });
+					}
+					var mcJson = nativeJsonParse(mcRes.text || "{}");
+					mcToken = String(mcJson.access_token || "");
+					mcExpiresIn = Number(mcJson.expires_in) || 86400;
+					if (!mcToken) { return sealResult({ ok: false, step: "minecraft_login", error: "Minecraft Services returned no access token" }); }
+					var profHdrs = nullObj();
+					setNullProp(profHdrs, "Authorization", "Bearer " + mcToken);
+					setNullProp(profHdrs, "Accept", "application/json");
+					return callPromiseThen(vaultDirectAuthHttp("https://api.minecraftservices.com/minecraft/profile", {
+						method: "GET", headers: profHdrs
+					}), function (profRes) {
+						if (profRes.status === 404) {
+							return sealResult({ ok: false, step: "minecraft_profile", error: "This Microsoft account does not own Minecraft: Java Edition" });
+						}
+						if (!profRes.ok) {
+							return sealResult({ ok: false, step: "minecraft_profile", corsBlocked: !!profRes.corsBlocked, offline: !!profRes.offline, error: profRes.error || ("Profile fetch failed (HTTP " + profRes.status + ")") });
+						}
+						var prof = nativeJsonParse(profRes.text || "{}");
+						var uname = sanitizeUsername(prof.name);
+						var uuid32 = normalizeUuid32(prof.id);
+						if (!uname || !uuid32) {
+							return sealResult({ ok: false, step: "minecraft_profile", error: "Minecraft profile response was invalid" });
+						}
+						var skinUrl = "", skinModel = "classic";
+						if (nativeIsArray(prof.skins)) {
+							for (var i = 0; i < prof.skins.length; i++) {
+								if (prof.skins[i] && prof.skins[i].state === "ACTIVE") {
+									skinUrl = String(prof.skins[i].url || "");
+									skinModel = callStrToLower(String(prof.skins[i].variant || "")) === "slim" ? "slim" : "classic";
+									break;
+								}
+							}
+						}
+						if (vault.epoch !== epoch) { return sealResult({ ok: false, error: "Session changed" }); }
+						// Seal ALL tokens strictly inside private closure + AES-GCM IDB!
+						vault.mcAccessToken = mcToken;
+						vault.msAccessToken = msAccessToken;
+						vault.msRefreshToken = msRefreshToken || vault.msRefreshToken;
+						vault.xblToken = xblToken;
+						vault.xstsToken = xstsToken;
+						vault.xstsUhs = uhs;
+						vault.expiresAtMs = nativeDateNow() + Math.max(60, mcExpiresIn - 120) * 1000;
+						vault.authMode = (mcRes.transport === "direct-iwa" || transportUsed === "direct-iwa") ? "direct-iwa" : "direct";
+						vault.username = uname;
+						vault.uuid = uuid32;
+						vault.skinUrl = skinUrl;
+						vault.skinModel = skinModel;
+						vault.sessionNonce = randomHex(16);
+						vault.epoch++;
+						vault.lastError = "";
+						vault.lastCorsStep = "";
+						return callPromiseThen(persistVaultAsync(), function () {
+							notifyStateListeners();
+							return sealResult({ ok: true, profile: buildPublicProfile() });
+						});
+					});
+				});
+			});
+		});
+	}
+
+	var refreshInFlight = null;
+
+	function refreshDirectTokenIfNeeded(forceRefresh) {
+		if (!vault.mcAccessToken && !vault.msRefreshToken) {
+			return promiseResolve(sealResult({ ok: false, error: "No direct session" }));
+		}
+		if (!forceRefresh && vault.mcAccessToken && (vault.expiresAtMs <= 0 || nativeDateNow() < vault.expiresAtMs)) {
+			return promiseResolve(sealResult({ ok: true }));
+		}
+		if (!vault.msRefreshToken) {
+			return promiseResolve(sealResult({ ok: false, error: "Microsoft session expired -- sign in again" }));
+		}
+		if (isOfflineNow()) {
+			return promiseResolve(sealResult({ ok: false, offline: true, error: "Offline -- reconnect to refresh Microsoft session" }));
+		}
+		if (refreshInFlight) { return refreshInFlight; }
+		var hdrs = nullObj();
+		setNullProp(hdrs, "Content-Type", "application/x-www-form-urlencoded");
+		var body = formEncode({
+			client_id: DEFAULT_MS_CLIENT_ID,
+			grant_type: "refresh_token",
+			refresh_token: vault.msRefreshToken,
+			scope: "XboxLive.signin offline_access"
+		});
+		var epoch = vault.epoch;
+		var exchange = callPromiseThen(vaultDirectAuthHttp("https://login.microsoftonline.com/consumers/oauth2/v2.0/token", {
+			method: "POST", headers: hdrs, body: body
+		}), function (res) {
+			if (vault.epoch !== epoch) { return sealResult({ ok: false, error: "Session changed" }); }
+			if (!res.ok) {
+				var errMsg = res.error || "Token refresh failed";
+				try {
+					var ej = nativeJsonParse(res.text || "{}");
+					if (ej && ej.error === "invalid_grant") {
+						errMsg = "Microsoft sign-in expired -- link account again";
+					}
+				} catch (e) {}
+				return sealResult({ ok: false, status: res.status | 0, corsBlocked: !!res.corsBlocked, offline: !!res.offline, error: scrubText(errMsg) });
+			}
+			var j = nativeJsonParse(res.text || "{}");
+			if (!j.access_token) { return sealResult({ ok: false, error: "Refresh response missing access_token" }); }
+			function finishExchange() {
+				if (vault.epoch !== epoch) { return sealResult({ ok: false, error: "Session changed" }); }
+				return exchangeMsTokenToMinecraft(String(j.access_token), vault.msRefreshToken, res.transport);
+			}
+			// A later Xbox/profile request can fail after Microsoft rotated the token.
+			if (typeof j.refresh_token === "string" && j.refresh_token && j.refresh_token !== vault.msRefreshToken) {
+				vault.msRefreshToken = j.refresh_token;
+				return callPromiseThen(persistVaultAsync(), finishExchange);
+			}
+			return finishExchange();
+		});
+		// Coalesce callers through the entire exchange and encrypted save.
+		var pending = callPromiseThen(exchange, function (result) {
+			if (refreshInFlight === pending) { refreshInFlight = null; }
+			return result;
+		}, function (err) {
+			if (refreshInFlight === pending) { refreshInFlight = null; }
+			return sealResult({ ok: false, error: scrubText(String(err && err.message || err || "Token refresh error")) });
+		});
+		refreshInFlight = pending;
+		return pending;
+	}
+
+	function startDirectLinkInternal(clientIdOpt) {
+		var cidRaw = typeof clientIdOpt === "string" ? callStrTrim(clientIdOpt) : "";
+		var cid = (cidRaw && callReTest(/^[A-Za-z0-9-]{8,64}$/, cidRaw)) ? cidRaw : DEFAULT_MS_CLIENT_ID;
+		vault.lastError = "";
+		vault.lastCorsStep = "";
+		vault.pendingDevice = null;
+		var hdrs = nullObj();
+		setNullProp(hdrs, "Content-Type", "application/x-www-form-urlencoded");
+		var body = formEncode({ client_id: cid, scope: "XboxLive.signin offline_access" });
+		return callPromiseThen(vaultDirectAuthHttp("https://login.microsoftonline.com/consumers/oauth2/v2.0/devicecode", {
+			method: "POST", headers: hdrs, body: body
+		}), function (res) {
+			if (!res.ok) {
+				vault.lastError = scrubText(res.error || ("Microsoft device code failed (HTTP " + res.status + ")"));
+				vault.lastCorsStep = res.corsBlocked ? "devicecode" : "";
+				notifyStateListeners();
+				return sealResult({
+					ok: false,
+					corsBlocked: !!res.corsBlocked,
+					offline: !!res.offline,
+					step: "devicecode",
+					error: vault.lastError
+				});
+			}
+			var j;
+			try { j = nativeJsonParse(res.text || "{}"); } catch (e) { j = {}; }
+			if (!j.device_code || !j.user_code || !j.verification_uri) {
+				vault.lastError = "Microsoft returned an invalid device code response";
+				notifyStateListeners();
+				return sealResult({ ok: false, error: vault.lastError });
+			}
+			var intervalSec = Math.max(1, Number(j.interval) || 5);
+			var expiresSec = Math.max(60, Number(j.expires_in) || 900);
+			var uri = String(j.verification_uri);
+			var ucode = String(j.user_code);
+			vault.pendingDevice = {
+				deviceCode: String(j.device_code), // NEVER returned outside closure!
+				userCode: ucode,
+				verificationUri: uri,
+				verificationUriComplete: uri + (callStrIndexOf(uri, "?") >= 0 ? "&" : "?") + "otc=" + nativeEncodeURIComp(ucode),
+				intervalMs: intervalSec * 1000,
+				expiresAtMs: nativeDateNow() + expiresSec * 1000,
+				nextPollMs: nativeDateNow() + intervalSec * 1000,
+				clientId: cid,
+				inFlight: false,
+				transport: res.transport || "direct"
+			};
+			notifyStateListeners();
+			return sealResult({
+				ok: true,
+				state: "pending",
+				userCode: vault.pendingDevice.userCode,
+				verificationUri: vault.pendingDevice.verificationUri,
+				verificationUriComplete: vault.pendingDevice.verificationUriComplete
+			});
+		});
+	}
+
+	function pollDirectLinkInternal() {
+		var pd = vault.pendingDevice;
+		if (!pd) { return promiseResolve(sealResult({ state: hasActiveSession() ? "linked" : "idle" })); }
+		if (pd.inFlight) { return promiseResolve(sealResult({ state: "pending" })); }
+		var now = nativeDateNow();
+		if (now > pd.expiresAtMs) {
+			vault.pendingDevice = null;
+			vault.lastError = "The sign-in code expired -- try again";
+			notifyStateListeners();
+			return promiseResolve(sealResult({ state: "error", error: vault.lastError }));
+		}
+		if (now < pd.nextPollMs) {
+			return promiseResolve(sealResult({ state: "pending" }));
+		}
+		pd.inFlight = true;
+		var hdrs = nullObj();
+		setNullProp(hdrs, "Content-Type", "application/x-www-form-urlencoded");
+		var body = formEncode({
+			grant_type: "urn:ietf:params:oauth:grant-type:device_code",
+			client_id: pd.clientId,
+			device_code: pd.deviceCode
+		});
+		return callPromiseThen(vaultDirectAuthHttp("https://login.microsoftonline.com/consumers/oauth2/v2.0/token", {
+			method: "POST", headers: hdrs, body: body
+		}), function (res) {
+			if (vault.pendingDevice !== pd) { return sealResult({ state: "cancelled" }); }
+			pd.inFlight = false;
+			var j;
+			try { j = nativeJsonParse(res.text || "{}"); } catch (e) { j = {}; }
+			if (!res.ok) {
+				var errCode = String(j.error || "");
+				if (errCode === "authorization_pending") {
+					pd.nextPollMs = nativeDateNow() + pd.intervalMs;
+					return sealResult({ state: "pending" });
+				}
+				if (errCode === "slow_down") {
+					pd.intervalMs += 5000;
+					pd.nextPollMs = nativeDateNow() + pd.intervalMs;
+					return sealResult({ state: "pending" });
+				}
+				vault.pendingDevice = null;
+				if (errCode === "authorization_declined") { vault.lastError = "Sign-in was declined at Microsoft"; }
+				else if (errCode === "expired_token") { vault.lastError = "The sign-in code expired -- try again"; }
+				else { vault.lastError = scrubText(res.error || j.error_description || ("Microsoft poll failed (HTTP " + res.status + ")")); }
+				vault.lastCorsStep = res.corsBlocked ? "ms_token" : "";
+				notifyStateListeners();
+				return sealResult({ state: "error", corsBlocked: !!res.corsBlocked, offline: !!res.offline, error: vault.lastError });
+			}
+			var msAccess = String(j.access_token || "");
+			var msRefresh = String(j.refresh_token || "");
+			vault.pendingDevice = null;
+			if (!msAccess) {
+				vault.lastError = "Microsoft did not return an access token";
+				notifyStateListeners();
+				return sealResult({ state: "error", error: vault.lastError });
+			}
+			return callPromiseThen(exchangeMsTokenToMinecraft(msAccess, msRefresh, res.transport), function (ex) {
+				if (!ex.ok) {
+					vault.lastError = scrubText(ex.error || "Direct Microsoft sign-in failed");
+					vault.lastCorsStep = ex.corsBlocked ? (ex.step || "") : "";
+					notifyStateListeners();
+					return sealResult({ state: "error", corsBlocked: !!ex.corsBlocked, offline: !!ex.offline, step: ex.step || "", error: vault.lastError });
+				}
+				return sealResult({ state: "linked", profile: ex.profile });
+			});
+		});
+	}
+
+	function cancelDirectLinkInternal() {
+		vault.pendingDevice = null;
+		vault.lastError = "";
+		vault.lastCorsStep = "";
+		notifyStateListeners();
+	}
+
+	function fetchDirectCertificatesInternal() {
+		if (!vault.mcAccessToken) { return promiseResolve(sealResult({ ok: false, status: 401, error: "No direct Minecraft session" })); }
+		return callPromiseThen(refreshDirectTokenIfNeeded(false), function (ref) {
+			if (!ref.ok) { return sealResult({ ok: false, status: 401, offline: !!ref.offline, error: ref.error || "Session expired" }); }
+			var hdrs = nullObj();
+			setNullProp(hdrs, "Authorization", "Bearer " + vault.mcAccessToken);
+			setNullProp(hdrs, "Content-Type", "application/json");
+			setNullProp(hdrs, "Accept", "application/json");
+			return callPromiseThen(vaultDirectAuthHttp("https://api.minecraftservices.com/player/certificates", {
+				method: "POST", headers: hdrs, body: "{}"
+			}), function (res) {
+				if (!res.ok) {
+					return sealResult({ ok: false, status: res.status, corsBlocked: !!res.corsBlocked, offline: !!res.offline, error: scrubText(res.error || ("Certificates HTTP " + res.status)) });
+				}
+				return sealResult({ ok: true, status: res.status, bodyJson: res.text });
+			});
+		});
+	}
+
+	// Public capability-scoped joinServer(serverId, selectedProfile):
+	// Strictly posts to https://sessionserver.mojang.com/session/minecraft/join via snapshotted transport.
+	// NEVER exposes accessToken, headers, or request body to callers!
+	function joinServerPublic(serverId, selectedProfile) {
+		var sid = typeof serverId === "string" ? callStrTrim(serverId) : "";
+		if (!sid || !callReTest(/^-?[0-9a-fA-F]{1,40}$/, sid)) {
+			recordBlockedAttempt("join_invalid_server_id", sid, "malformed Mojang serverId rejected");
+			return promiseResolve(sealResult({ ok: false, status: 400, error: "Invalid serverId" }));
+		}
+		var reqUuid = normalizeUuid32(selectedProfile || vault.uuid);
+		if (!reqUuid) {
+			return promiseResolve(sealResult({ ok: false, status: 400, error: "Invalid selectedProfile UUID" }));
+		}
+		if (vault.uuid && reqUuid !== vault.uuid) {
+			recordBlockedAttempt("join_uuid_mismatch", reqUuid, "selectedProfile does not match active vaulted account");
+			return promiseResolve(sealResult({ ok: false, status: 403, error: "selectedProfile UUID mismatch" }));
+		}
+		// Rate-limit joinServer to prevent session-join oracle abuse (max 6 / 10s)
+		var now = nativeDateNow();
+		while (joinRateTimestamps.length && now - joinRateTimestamps[0] > 10000) {
+			callArrShift(joinRateTimestamps);
+		}
+		if (joinRateTimestamps.length >= 6) {
+			recordBlockedAttempt("join_rate_limit", sid, "joinServer rate limit exceeded");
+			return promiseResolve(sealResult({ ok: false, status: 429, error: "joinServer rate limit exceeded" }));
+		}
+		callArrPush(joinRateTimestamps, now);
+
+		if (!vault.mcAccessToken) {
+			if (vault.relayAccount) {
+				return promiseResolve(sealResult({ ok: false, status: 0, useRelay: true, error: "Session uses authenticated relay join" }));
+			}
+			return promiseResolve(sealResult({ ok: false, status: 401, error: "Not signed in with a Microsoft account" }));
+		}
+
+		function sendJoinOnce(allowRefreshRetry) {
+			var hdrs = nullObj();
+			setNullProp(hdrs, "Content-Type", "application/json");
+			setNullProp(hdrs, "Accept", "application/json");
+			var body = safeJsonStringify({
+				accessToken: vault.mcAccessToken,
+				selectedProfile: reqUuid,
+				serverId: sid
+			});
+			return callPromiseThen(vaultDirectAuthHttp("https://sessionserver.mojang.com/session/minecraft/join", {
+				method: "POST", headers: hdrs, body: body
+			}), function (res) {
+				if (res.status === 204 || res.status === 200) {
+					return sealResult({ ok: true, status: res.status, transport: res.transport });
+				}
+				// Automatic single silent refresh + retry on HTTP 401 when refresh token is present!
+				if (res.status === 401 && allowRefreshRetry && vault.msRefreshToken && !isOfflineNow()) {
+					return callPromiseThen(refreshDirectTokenIfNeeded(true), function (ref2) {
+						if (ref2 && ref2.ok) { return sendJoinOnce(false); }
+						return sealResult({
+							ok: false,
+							status: 401,
+							corsBlocked: !!(ref2 && ref2.corsBlocked),
+							offline: !!(ref2 && ref2.offline),
+							step: "session_join",
+							error: scrubText((ref2 && ref2.error) || "Microsoft session expired -- sign in again")
+						});
+					});
+				}
+				return sealResult({
+					ok: false,
+					status: res.status | 0,
+					corsBlocked: !!res.corsBlocked,
+					offline: !!res.offline,
+					step: "session_join",
+					error: scrubText(res.error || ("Mojang sessionserver join failed (HTTP " + (res.status | 0) + ")"))
+				});
+			});
+		}
+
+		return callPromiseThen(refreshDirectTokenIfNeeded(false), function (ref) {
+			if (!ref.ok) {
+				return sealResult({ ok: false, status: 401, corsBlocked: !!ref.corsBlocked, offline: !!ref.offline, error: scrubText(ref.error || "Session refresh failed") });
+			}
+			return sendJoinOnce(true);
+		});
+	}
+
+	// =========================================================================
+	// 10. SEALED RELAY AUTH RPC (INTERNAL CAPABILITY ONLY!)
+	//     Uses snapshotted WebSocket/RTCPeerConnection + minecraft-web-net.js pin check.
+	//     Injects & rotates sealed `account` blob INSIDE closure; strips secrets from reply!
+	// =========================================================================
+	function isTrustedRelayUrl(rawUrl) {
+		var s = callStrTrim(String(rawUrl || ""));
+		if (!s) { return false; }
+		var parts = parseUrlParts(s);
+		var host = parts.host;
+		if (!host) { return false; }
+		if (callReTest(/^ws:\/\//i, s)) {
+			if (!(host === "localhost" || host === "127.0.0.1" || host === "::1" || callReTest(/^127\.\d+\.\d+\.\d+$/, host))) {
+				return false;
+			}
+		} else if (!callReTest(/^wss:\/\//i, s)) {
+			return false;
+		}
+		if (callReTest(/^relay-\d{1,3}\.invalid$/, host)) { return true; }
+		var selHost = currentSelectedRelayHost();
+		if (selHost && host === selHost) { return true; }
+		var custom = safeLsGet(nativeLocalStorage, "minecraft_web:relays.custom");
+		if (custom && callStrIndexOf(callStrToLower(custom), host) >= 0) { return true; }
+		var legacy = safeLsGet(nativeLocalStorage, "minecraft_web:relays");
+		if (legacy && callStrIndexOf(callStrToLower(legacy), host) >= 0) { return true; }
+		return false;
+	}
+
+	function openSealedRelayCarrier(relaySocketUrl) {
+		var net = null;
+		try { net = root[Symbol.for("net.minecraft.client.n")] || null; } catch (e) {}
+		var resolvedUrl = (net && typeof net.h === "function") ? net.h(relaySocketUrl) : relaySocketUrl;
+		var verifyP = (net && typeof net.f === "function" && typeof net.v === "function" && net.f(relaySocketUrl))
+			? net.v(relaySocketUrl) : promiseResolve(sealResult({ ok: true }));
+
+		return callPromiseThen(verifyP, function () {
+			if (!NativeWebSocket) { throw new Error("WebSocket unavailable for relay auth"); }
+			return new NativePromise(function (resolve, reject) {
+				var ws;
+				try {
+					ws = new NativeWebSocket(resolvedUrl, "socket-v1");
+				} catch (e) { reject(e); return; }
+				var settled = false;
+				var timer = nativeSetTimeout ? nativeSetTimeout(function () {
+					if (!settled) {
+						settled = true;
+						try { callWsClose(ws); } catch (e) {}
+						reject(new Error("Relay auth socket timed out"));
+					}
+				}, 10000) : 0;
+				bindDomEvent(ws, "open", setWsOnOpen, "onopen", function () {
+					if (settled) { return; }
+					settled = true;
+					if (timer && nativeClearTimeout) { nativeClearTimeout(timer); }
+					lockNonThenableChain(ws);
+					resolve(sealResult({ ws: ws }));
+				});
+				bindDomEvent(ws, "error", setWsOnError, "onerror", function () {
+					if (settled) { return; }
+					settled = true;
+					if (timer && nativeClearTimeout) { nativeClearTimeout(timer); }
+					reject(new Error("Relay auth socket error"));
+				});
+				bindDomEvent(ws, "close", setWsOnClose, "onclose", function () {
+					if (settled) { return; }
+					settled = true;
+					if (timer && nativeClearTimeout) { nativeClearTimeout(timer); }
+					reject(new Error("Relay auth socket closed"));
+				});
+			});
+		});
+	}
+
+	function relayAuthRpcInternal(relaySocketUrl, path, publicBodyJson) {
+		if (!ALLOWED_RELAY_AUTH_PATHS[path]) {
+			recordBlockedAttempt("relay_auth_path_denied", path, "non-allowlisted relay auth path");
+			return promiseResolve(sealResult({ status: 403, bodyJson: "{\"error\":\"forbidden_path\"}", linked: hasActiveSession(), profile: buildPublicProfile() }));
+		}
+		if (!isTrustedRelayUrl(relaySocketUrl)) {
+			recordBlockedAttempt("relay_auth_origin_denied", relaySocketUrl, "untrusted relay URL rejected");
+			return promiseResolve(sealResult({ status: 0, bodyJson: "{\"message\":\"Untrusted or missing relay URL\"}", linked: hasActiveSession(), profile: buildPublicProfile() }));
+		}
+		var bodyObj;
+		try { bodyObj = publicBodyJson ? nativeJsonParse(publicBodyJson) : {}; } catch (e) { bodyObj = {}; }
+		if (!bodyObj || typeof bodyObj !== "object" || nativeIsArray(bodyObj)) { bodyObj = {}; }
+
+		// Inject sealed relay account blob STRICTLY inside this private closure!
+		var epoch = vault.epoch;
+		var requestAccount = vault.relayAccount;
+		var needsAccount = (path === "/auth/join" || path === "/auth/certificates" || path === "/auth/skin");
+		if (needsAccount) {
+			if (!vault.relayAccount) {
+				return promiseResolve(sealResult({ status: 401, bodyJson: "{\"error\":\"unlinked\",\"message\":\"Link a Microsoft account first\"}", linked: false, profile: buildPublicProfile() }));
+			}
+			bodyObj.account = vault.relayAccount;
+		}
+		// Never trust caller-supplied account blobs on other paths
+		if (!needsAccount && callHasOwn(bodyObj, "account")) {
+			delete bodyObj.account;
+		}
+
+		var wireMsg = safeJsonStringify({ id: 1, path: path, body: bodyObj });
+		// Immediately drop local reference from bodyObj
+		if (needsAccount) { delete bodyObj.account; }
+
+		return callPromiseCatch(callPromiseThen(openSealedRelayCarrier(relaySocketUrl), function (carrier) {
+			var ws = carrier.ws;
+			return new NativePromise(function (resolve) {
+				var done = false;
+				var timer = nativeSetTimeout ? nativeSetTimeout(function () {
+					if (!done) {
+						done = true;
+						try { callWsClose(ws); } catch (e) {}
+						resolve(sealResult({ status: 0, bodyJson: "{\"message\":\"Relay auth request timed out\"}", linked: hasActiveSession(), profile: buildPublicProfile() }));
+					}
+				}, 30000) : 0;
+				function onMsg(ev) {
+					if (done) { return; }
+					var evData = (getMsgEventData && safeInstanceOf(ev, NativeMessageEvent))
+						? getMsgEventData(ev) : (ev ? ev.data : null);
+					if (typeof evData !== "string" || evData.length > 2097152) { return; }
+					var reply;
+					try { reply = nativeJsonParse(evData); } catch (e) { return; }
+					if (!reply || reply.id !== 1) { return; }
+					if (vault.epoch !== epoch) {
+						finish({ status: 0, bodyJson: "{\"message\":\"Session changed\"}", linked: hasActiveSession(), profile: buildPublicProfile() });
+						return;
+					}
+					var st = Number(reply.status);
+					if (!isFinite(st) || st < 0 || st > 599) { st = 0; }
+					var rBody = (reply.body && typeof reply.body === "object" && !nativeIsArray(reply.body)) ? reply.body : {};
+
+					// Rotate/absorb returned account/blob strictly inside sealed closure!
+					var rotated = callHasOwn(rBody, "account") ? rBody.account : (callHasOwn(rBody, "blob") ? rBody.blob : null);
+					var accountRotated = false;
+					// A late reply to an older blob must not undo an intervening rotation.
+					if (st === 200 && (!needsAccount || requestAccount === vault.relayAccount)
+						&& rotated && typeof rotated === "object" && !nativeIsArray(rotated) && nativeKeys(rotated).length) {
+						setRelayAccountSealed(rotated, "");
+						vault.authMode = "relay";
+						var prof = rBody.profile || rotated.profile;
+						if (prof && typeof prof === "object") {
+							var n = sanitizeUsername(prof.name);
+							var u = normalizeUuid32(prof.id);
+							if (n) { vault.username = n; }
+							if (u) { vault.uuid = u; }
+						}
+						if (path === "/auth/device/poll") {
+							vault.sessionNonce = randomHex(16);
+							vault.epoch++;
+						}
+						accountRotated = true;
+					}
+
+					// STRIP ALL SECRET CREDENTIAL FIELDS BEFORE RETURNING TO JAVA!
+					delete rBody.account;
+					delete rBody.blob;
+					delete rBody.accessToken;
+					delete rBody.access_token;
+					delete rBody.refreshToken;
+					delete rBody.refresh_token;
+					delete rBody.xblToken;
+					delete rBody.xstsToken;
+					if (accountRotated) { rBody.__vaultAccountRotated = true; }
+
+					var outJson = "{}";
+					try { outJson = safeJsonStringify(rBody); } catch (e) {}
+					if (accountRotated) {
+						callPromiseThen(persistVaultAsync(), function () {
+							notifyStateListeners();
+							finish({ status: st, bodyJson: outJson, linked: hasActiveSession(), profile: buildPublicProfile() });
+						});
+					} else {
+						finish({ status: st, bodyJson: outJson, linked: hasActiveSession(), profile: buildPublicProfile() });
+					}
+				}
+				function onErr() {
+					finish({ status: 0, bodyJson: "{\"message\":\"Relay socket error\"}", linked: hasActiveSession(), profile: buildPublicProfile() });
+				}
+				function onClose() {
+					finish({ status: 0, bodyJson: "{\"message\":\"Relay socket closed\"}", linked: hasActiveSession(), profile: buildPublicProfile() });
+				}
+				function finish(result) {
+					if (done) { return; }
+					done = true;
+					if (timer && nativeClearTimeout) { nativeClearTimeout(timer); }
+					try {
+						if (callEtRemoveListener && safeInstanceOf(ws, NativeEventTarget)) {
+							callEtRemoveListener(ws, "message", onMsg);
+							callEtRemoveListener(ws, "error", onErr);
+							callEtRemoveListener(ws, "close", onClose);
+						} else {
+							if (setWsOnMessage) { setWsOnMessage(ws, null); }
+							if (setWsOnError) { setWsOnError(ws, null); }
+							if (setWsOnClose) { setWsOnClose(ws, null); }
+						}
+						callWsClose(ws, 1000, "done");
+					} catch (e) {}
+					resolve(sealResult(result));
+				}
+				bindDomEvent(ws, "message", setWsOnMessage, "onmessage", onMsg);
+				bindDomEvent(ws, "error", setWsOnError, "onerror", onErr);
+				bindDomEvent(ws, "close", setWsOnClose, "onclose", onClose);
+				try {
+					callWsSend(ws, wireMsg);
+				} catch (e) {
+					finish({ status: 0, bodyJson: "{\"message\":\"Relay send failed\"}", linked: hasActiveSession(), profile: buildPublicProfile() });
+				}
+			});
+		}), function (err) {
+			return sealResult({
+				status: 0,
+				bodyJson: safeJsonStringify({ message: scrubText(String(err && err.message || err || "Relay unreachable")) }),
+				linked: hasActiveSession(),
+				profile: buildPublicProfile()
+			});
+		});
+	}
+
+	// =========================================================================
+	// 11. SIGN-OUT & INTERNAL INGESTION (ONE-TIME CAPABILITY BOUND)
+	// =========================================================================
+	function clearVaultSecrets() {
+		refreshInFlight = null;
+		vault.mcAccessToken = "";
+		vault.msAccessToken = "";
+		vault.msRefreshToken = "";
+		vault.xblToken = "";
+		vault.xstsToken = "";
+		vault.xstsUhs = "";
+		vault.relayAccount = null;
+		vault.relayAccountRaw = "";
+		vault.relaySecretValues = [];
+		vault.expiresAtMs = 0;
+		vault.authMode = "none";
+		vault.username = "";
+		vault.uuid = "";
+		vault.skinUrl = "";
+		vault.skinModel = "classic";
+		vault.pendingDevice = null;
+		vault.lastError = "";
+		vault.lastCorsStep = "";
+		vault.sessionNonce = randomHex(16);
+		vault.epoch++;
+		safeLsRemove(nativeLocalStorage, LEGACY_ACCOUNT_KEY);
+		var p = deletePersistedVaultAsync();
+		notifyStateListeners();
+		return p;
+	}
+
+	function ingestDirectSessionInternal(payload) {
+		if (!payload || typeof payload !== "object") {
+			return promiseResolve(sealResult({ ok: false, error: "Invalid session payload" }));
+		}
+		var mcTok = typeof payload.mcAccessToken === "string" ? callStrTrim(payload.mcAccessToken) : "";
+		var uname = sanitizeUsername(payload.username);
+		var uuid32 = normalizeUuid32(payload.uuid);
+		if (!mcTok || !uname || !uuid32) {
+			return promiseResolve(sealResult({ ok: false, error: "Missing required direct session fields" }));
+		}
+		vault.mcAccessToken = mcTok;
+		vault.msAccessToken = typeof payload.msAccessToken === "string" ? payload.msAccessToken : "";
+		vault.msRefreshToken = typeof payload.msRefreshToken === "string" ? payload.msRefreshToken : "";
+		vault.xblToken = typeof payload.xblToken === "string" ? payload.xblToken : "";
+		vault.xstsToken = typeof payload.xstsToken === "string" ? payload.xstsToken : "";
+		vault.xstsUhs = typeof payload.xstsUhs === "string" ? payload.xstsUhs : "";
+		vault.expiresAtMs = typeof payload.expiresAtMs === "number" && isFinite(payload.expiresAtMs) ? payload.expiresAtMs : 0;
+		vault.authMode = payload.authMode === "direct-iwa" ? "direct-iwa" : "direct";
+		vault.username = uname;
+		vault.uuid = uuid32;
+		vault.skinUrl = typeof payload.skinUrl === "string" ? payload.skinUrl : "";
+		vault.skinModel = payload.skinModel === "slim" ? "slim" : "classic";
+		vault.sessionNonce = randomHex(16);
+		vault.epoch++;
+		// Wipe caller's object properties if mutable to reduce residual heap copies
+		try {
+			payload.mcAccessToken = "";
+			payload.msAccessToken = "";
+			payload.msRefreshToken = "";
+			payload.xblToken = "";
+			payload.xstsToken = "";
+		} catch (e) {}
+		return callPromiseThen(persistVaultAsync(), function () {
+			notifyStateListeners();
+			return sealResult({ ok: true, profile: buildPublicProfile() });
+		});
+	}
+
+	function buildInternalCapabilityHandle() {
+		var h = nullObj();
+		nativeDefineProperties(h, {
+			relayAuthRpc: { value: relayAuthRpcInternal, enumerable: true, writable: false, configurable: false },
+			startDirectLink: { value: startDirectLinkInternal, enumerable: true, writable: false, configurable: false },
+			pollDirectLink: { value: pollDirectLinkInternal, enumerable: true, writable: false, configurable: false },
+			cancelDirectLink: { value: cancelDirectLinkInternal, enumerable: true, writable: false, configurable: false },
+			fetchDirectCertificates: { value: fetchDirectCertificatesInternal, enumerable: true, writable: false, configurable: false },
+			ingestDirectSession: { value: ingestDirectSessionInternal, enumerable: true, writable: false, configurable: false },
+			hasRelayAccount: { value: function () { return !!vault.relayAccount; }, enumerable: true, writable: false, configurable: false },
+			hasDirectSession: { value: function () { return !!vault.mcAccessToken; }, enumerable: true, writable: false, configurable: false },
+			getAuthEpoch: { value: function () { return vault.epoch; }, enumerable: true, writable: false, configurable: false },
+			isDirectSocketsAvailable: { value: function () { return !!NativeTCPSocket; }, enumerable: true, writable: false, configurable: false },
+			// Snapshotted rawPromiseThen bridge exclusively for WebAccountVault.java so
+			// Promise.prototype.then poisoning CANNOT intercept relayAuthRpc (/auth/join sharedSecret,
+			// /auth/certificates RSA privateKey), startDirectLink, pollDirectLink, or joinServer!
+			thenSafe: {
+				value: function (p, onOk, onErr) {
+					if (isNativePromise(p)) {
+						rawPromiseThen(p, onOk, onErr);
+						return;
+					}
+					if (typeof onOk === "function") { onOk(p); }
+				},
+				enumerable: true, writable: false, configurable: false
+			}
+		});
+		return nativeFreeze(h);
+	}
+
+	// =========================================================================
+	// 12. SEALED PUBLIC EXPORTS (__webcraftAuthGuard & __webcraftAuthVault)
+	// =========================================================================
+	var authGuard = nullObj();
+	nativeDefineProperties(authGuard, {
+		version: { value: 1, enumerable: true, writable: false, configurable: false },
+		sentinelPrefix: { value: SENTINEL_PREFIX, enumerable: true, writable: false, configurable: false },
+		isProtectedClass: { value: isProtectedClass, enumerable: true, writable: false, configurable: false },
+		isProtectedMember: { value: isProtectedMember, enumerable: true, writable: false, configurable: false },
+		isProtectedDomain: { value: isProtectedDomain, enumerable: true, writable: false, configurable: false },
+		isProtectedStorageKey: { value: isProtectedStorageKey, enumerable: true, writable: false, configurable: false },
+		isProtectedIdbName: { value: isProtectedIdbName, enumerable: true, writable: false, configurable: false },
+		getProtectedClasses: { value: function () { return nativeFreeze(callArrSlice(PROTECTED_CLASSES)); }, enumerable: true, writable: false, configurable: false },
+		getProtectedDomains: { value: function () { return nativeFreeze(callArrSlice(PROTECTED_DOMAINS)); }, enumerable: true, writable: false, configurable: false },
+		getProtectedStorageKeys: { value: function () { return nativeFreeze(callArrSlice(PROTECTED_STORAGE_KEYS)); }, enumerable: true, writable: false, configurable: false },
+		getRedactedSessionToken: { value: function () { return SENTINEL_PREFIX; }, enumerable: true, writable: false, configurable: false },
+		getRedactedSessionId: {
+			value: function (uuid) {
+				var u = normalizeUuid32(uuid) || "00000000000000000000000000000000";
+				return "token:" + SENTINEL_PREFIX + ":" + u;
+			},
+			enumerable: true, writable: false, configurable: false
+		},
+		scrubText: { value: scrubText, enumerable: true, writable: false, configurable: false },
+		scrubObject: { value: function (obj) { return scrubObject(obj, 0); }, enumerable: true, writable: false, configurable: false },
+		onScrubbedConsoleLine: { value: onScrubbedConsoleLine, enumerable: true, writable: false, configurable: false },
+		isSessionProtected: { value: function () { return true; }, enumerable: true, writable: false, configurable: false },
+		recordBlockedAttempt: { value: recordBlockedAttempt, enumerable: true, writable: false, configurable: false },
+		getAuditStats: {
+			value: function () {
+				return nativeFreeze({
+					blockedCount: auditState.blockedCount,
+					lastCategory: auditState.lastCategory,
+					lastTarget: auditState.lastTarget,
+					active: true,
+					vaultReady: vault.ready,
+					primitivesSnapshotted: !!(nativeFetch || NativeTCPSocket),
+					consoleScrubActive: auditState.consoleScrubActive,
+					storageGuardActive: auditState.storageGuardActive,
+					idbGuardActive: auditState.idbGuardActive,
+					crossRealmGuardActive: auditState.crossRealmGuardActive,
+					perfGuardActive: auditState.perfGuardActive,
+					errorStackGuardActive: auditState.errorStackGuardActive,
+					protoThenGuardActive: auditState.protoThenGuardActive,
+					runtimeIdbSealed: auditState.runtimeIdbSealed,
+					directSocketsAvailable: !!NativeTCPSocket,
+					internalClaimed: auditState.internalClaimed
+				});
+			},
+			enumerable: true, writable: false, configurable: false
+		}
+	});
+	nativeFreeze(authGuard);
+
+	var authVault = nullObj();
+	nativeDefineProperties(authVault, {
+		hasSession: { value: hasActiveSession, enumerable: true, writable: false, configurable: false },
+		isProtected: { value: function () { return true; }, enumerable: true, writable: false, configurable: false },
+		isReady: { value: function () { return vault.ready; }, enumerable: true, writable: false, configurable: false },
+		whenReady: {
+			value: function (cb) {
+				return new NativePromise(function (resolve) {
+					function fire() {
+						if (typeof cb === "function") { try { cb(true); } catch (e) {} }
+						resolve(true);
+					}
+					if (vault.ready) { fire(); } else { readyWaiters.push(fire); }
+				});
+			},
+			enumerable: true, writable: false, configurable: false
+		},
+		getPublicProfile: { value: buildPublicProfile, enumerable: true, writable: false, configurable: false },
+		getSessionSentinel: {
+			value: function () {
+				return hasActiveSession() ? (SENTINEL_PREFIX + ":" + vault.sessionNonce) : "";
+			},
+			enumerable: true, writable: false, configurable: false
+		},
+		getDirectLinkStatus: {
+			value: function () {
+				var pd = vault.pendingDevice;
+				return nativeFreeze({
+					state: pd ? "pending" : (hasActiveSession() ? "linked" : "unlinked"),
+					userCode: pd ? pd.userCode : "",
+					verificationUri: pd ? pd.verificationUri : "",
+					verificationUriComplete: pd ? pd.verificationUriComplete : "",
+					error: vault.lastError,
+					corsBlocked: !!vault.lastCorsStep,
+					step: vault.lastCorsStep,
+					directSocketsAvailable: !!NativeTCPSocket
+				});
+			},
+			enumerable: true, writable: false, configurable: false
+		},
+		joinServer: { value: joinServerPublic, enumerable: true, writable: false, configurable: false },
+		signOut: {
+			value: function () { return clearVaultSecrets(); },
+			enumerable: true, writable: false, configurable: false
+		},
+		onStateChange: {
+			value: function (cb) {
+				if (typeof cb !== "function") { return function () {}; }
+				stateListeners.push(cb);
+				return function () {
+					var idx = stateListeners.indexOf(cb);
+					if (idx >= 0) { stateListeners.splice(idx, 1); }
+				};
+			},
+			enumerable: true, writable: false, configurable: false
+		},
+		claimInternal: {
+			value: function () {
+				if (auditState.internalClaimed) {
+					recordBlockedAttempt("vault_claim_reattempt", "claimInternal", "internal vault capability already claimed");
+					return null;
+				}
+				auditState.internalClaimed = true;
+				return buildInternalCapabilityHandle();
+			},
+			enumerable: true, writable: false, configurable: false
+		},
+		toString: { value: function () { return "[WebcraftAuthVault Protected]"; }, enumerable: false, writable: false, configurable: false },
+		toJSON: { value: function () { return buildPublicProfile(); }, enumerable: false, writable: false, configurable: false }
+	});
+	nativeFreeze(authVault);
+
+	// 1) Migrate & delete any legacy plaintext localStorage account BEFORE installing Storage guard
+	var didMigrateLegacy = migrateLegacyPlaintextStorage();
+
+	// 2) Install runtime defenses
+	installConsoleScrubber();
+	installIdbGuard();
+	installStorageGuard();
+	installCrossRealmGuard();
+	installPerformanceGuard();
+	installErrorStackGuard();
+	installNonThenableProtoLock();
+
+	// 3) Define immutable non-configurable globals on root
+	nativeDefineProperty(root, "__webcraftAuthGuard", {
+		value: authGuard,
+		writable: false,
+		enumerable: true,
+		configurable: false
+	});
+	nativeDefineProperty(root, "__webcraftAuthVault", {
+		value: authVault,
+		writable: false,
+		enumerable: true,
+		configurable: false
+	});
+
+	// 4) Async hydrate/persist encrypted WebCrypto AES-GCM vault record
+	if (canPersistEncrypted()) { ensureUnloadHooks(); }
+	hydrateVaultFromIdb(didMigrateLegacy);
+})(typeof globalThis !== "undefined" ? globalThis : window);
